@@ -1,4 +1,4 @@
-Minimalista: store listing, English (en-US), the default listing. Updated 16 November 2026.
+Minimalista: store listing, English (en-US), the default listing. Updated 25 November 2026.
 Limits: app name 30, short description 80, full description 4000, each Premium benefit 40 characters.
 
 App name: Minimalista: Calm Launcher
@@ -10,9 +10,11 @@ Minimalista is a calm home screen for people who want to use their phone on purp
 THEMES, WALLPAPERS AND GLOW
 ━━━━━━━━━━━━━━━━━━━━
 Make it yours in one tap, and change it any time.
+• 5 homes: Classic, Daybook, Essential, Glow and Liquid
 • 47 themes: whole new home designs, not just new colours
 • 32 wallpapers made for Minimalista, or your own photo
 • Glow: frosted glass and colours that follow your day
+• Liquid: app droplets and a lens clock in liquid glass
 • Essential Mode: just the time and a few apps as plain text
 
 ━━━━━━━━━━━━━━━━━━━━

@@ -145,6 +145,32 @@
   .w .wv{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
   .w .ws{font-size:.78rem;color:var(--faint)}
 
+
+  /* Liquid look */
+  .liq-mock{position:relative;max-width:300px;margin:0 auto;aspect-ratio:9/18.5;border-radius:38px;padding:30px 18px 18px;overflow:hidden;
+    background:#060912;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;gap:16px}
+  .liq-mock::before{content:"";position:absolute;inset:-20%;pointer-events:none;
+    background:radial-gradient(40% 30% at 22% 16%,rgba(195,245,60,.55),transparent 70%),radial-gradient(40% 30% at 88% 38%,rgba(60,200,220,.45),transparent 70%),
+      radial-gradient(45% 32% at 26% 84%,rgba(200,90,200,.42),transparent 70%),radial-gradient(40% 30% at 80% 78%,rgba(240,110,120,.4),transparent 70%);
+    animation:liqdrift 14s ease-in-out infinite alternate}
+  @keyframes liqdrift{to{transform:translate(4%,-3%) rotate(6deg)}}
+  @media (prefers-reduced-motion:reduce){.liq-mock::before{animation:none}}
+  .liq-mock > *{position:relative}
+  .lq-glass{background:linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.06) 55%,rgba(255,255,255,.12));border:1px solid rgba(255,255,255,.4);border-bottom-color:rgba(255,255,255,.12);
+    box-shadow:0 14px 30px -14px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.35)}
+  .lq-lens{width:150px;height:150px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;
+    outline:2px solid rgba(195,245,60,.85);outline-offset:6px}
+  .lq-lens small{font-size:.6rem;opacity:.85}
+  .lq-lens b{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:2.6rem;line-height:1}
+  .lq-card{width:100%;border-radius:22px;padding:10px;display:flex;gap:10px;align-items:center;color:#fff;font-size:.68rem}
+  .lq-art{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#c3f53c,#3a5d8f)}
+  .lq-card small{display:block;opacity:.75;font-size:.58rem}
+  .lq-wave{display:flex;gap:2px;align-items:flex-end;height:12px;margin-top:4px}
+  .lq-wave i{display:block;width:3px;border-radius:2px;background:linear-gradient(#fff,#c3f53c)}
+  .lq-drops{position:relative;width:100%;flex:1}
+  .lq-drop{position:absolute;border-radius:50%}
+  .lq-dock{width:100%;height:40px;border-radius:999px}
+
   /* Glow look */
   .glow-mock{position:relative;max-width:300px;margin:0 auto;aspect-ratio:9/18.5;border-radius:38px;padding:22px 18px;overflow:hidden;
     background:#120f14;border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:14px}
@@ -224,6 +250,7 @@
       <a href="#home">Home</a>
       <a href="#widgets">Widgets</a>
       <a href="#glow">Glow</a>
+      <a href="#liquid">Liquid</a>
       <a href="#essential">Essential mode</a>
       <a href="#looks">Themes</a>
       <a href="#privacy">Privacy</a>
@@ -443,6 +470,41 @@
   </div>
 </section>
 
+<!-- LIQUID -->
+<section id="liquid">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">New · The fifth home</span>
+      <h2>Liquid: your home, under glass.</h2>
+      <p>A slow, flowing field of colour sits under liquid glass. Your clock is a lens, your music has a real card, and your favourite apps float as droplets you can push around. Liquid is part of Premium, and you can switch to it anytime in Look.</p>
+    </div>
+    <div class="showcase">
+      <div aria-hidden="true">
+        <div class="liq-mock">
+          <div class="lq-lens lq-glass"><small>Monday 23</small><b>4:49</b></div>
+          <div class="lq-card lq-glass"><span class="lq-art"></span><span style="flex:1"><b>Now playing</b><small>Your music app</small><span class="lq-wave"><i style="height:4px"></i><i style="height:9px"></i><i style="height:12px"></i><i style="height:7px"></i><i style="height:10px"></i><i style="height:5px"></i><i style="height:11px"></i><i style="height:8px"></i><i style="height:6px"></i><i style="height:12px"></i><i style="height:9px"></i><i style="height:4px"></i><i style="height:7px"></i><i style="height:10px"></i></span></span></div>
+          <div class="lq-drops">
+            <span class="lq-drop lq-glass" style="width:58px;height:58px;left:8%;top:6%"></span>
+            <span class="lq-drop lq-glass" style="width:48px;height:48px;left:64%;top:2%"></span>
+            <span class="lq-drop lq-glass" style="width:52px;height:52px;left:36%;top:44%"></span>
+            <span class="lq-drop lq-glass" style="width:42px;height:42px;left:76%;top:56%"></span>
+          </div>
+          <div class="lq-dock lq-glass"></div>
+        </div>
+      </div>
+      <div>
+        <ul class="flist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>A living backdrop</b>: soft lights drift slowly in your chosen colour. It pauses when "Remove animations" is on.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>A lens clock</b>: the minute ring fills in your accent colour and a bead marks the seconds. Tap it to open your clock.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>A music card</b>: cover art, a moving waveform, progress, and play, pause and skip for whatever is playing. When nothing is, a Today card takes its place.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>App droplets</b>: your favourites float as glass drops with large white icons. Drag one and it springs back; on Android 12 and later, drops that touch melt together.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Glass everywhere</b>: All apps with a letter rail you can slide along, plus widgets, Inbox, sheets and popups all turn to glass while Liquid is on.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ESSENTIAL MODE -->
 <section id="essential">
   <div class="wrap">
@@ -474,7 +536,7 @@
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Make it yours</span>
-      <h2>47 themes and 32 wallpapers. Pick your mood.</h2>
+      <h2>5 homes, 47 themes and 32 wallpapers. Pick your mood.</h2>
       <p>A theme is a whole new home design, not just new colours: a paper poster, a misty forest, a tiny rocket, a cat peeking up. Or keep the Classic home and give it a wallpaper made for Minimalista, or your own photo. Change it all in one place, Look.</p>
     </div>
 
@@ -493,6 +555,7 @@
           <span class="sw" style="background:linear-gradient(200deg,#0b0b0d,#1a2410 80%)"></span>
         </div>
         <ul class="flist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>5 homes</b> — Classic, Daybook, Essential, Glow and Liquid. Classic is free; the other four are Premium.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>47 themes</b> — whole new homes, from calm and minimal to bold and playful. Premium.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>32 premium wallpapers</b> — made for Minimalista, plus free generated styles and your own photo from the gallery.</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg><span><b>Colours</b> — Dark, Light, Sun, Focus, OLED and more retint the whole UI.</span></li>
@@ -573,7 +636,7 @@
   <div class="wrap in">
     <span class="eyebrow">Make the switch</span>
     <h2>Give your phone a quieter home.</h2>
-    <p>Minimalista is on Google Play now. It's free to use, and every new install starts with 7 days of Premium — the full widget board, every theme, wallpaper, font and clock, Glow, plus Essential Mode, Time budget, Grayscale at night, Mindful Open, Scroll Break, Quiet Digest and daily limits. No card, nothing to cancel.</p>
+    <p>Minimalista is on Google Play now. It's free to use, and every new install starts with 7 days of Premium — the full widget board, every theme, wallpaper, font and clock, the Glow and Liquid homes, plus Essential Mode, Time budget, Grayscale at night, Mindful Open, Scroll Break, Quiet Digest and daily limits. No card, nothing to cancel.</p>
     <div class="cta-row" style="justify-content:center;margin-top:28px">
       <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.minimalista.launcher" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3.5v17l14-8.5-14-8.5Z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
     </div>
@@ -588,6 +651,7 @@
     </div>
     <div style="display:grid;gap:8px">
       <a href="privacy-policy.html">Privacy policy</a>
+      <a href="terms.html">Terms of service</a>
       <a href="data-deletion.html">Data deletion</a>
       <a href="mailto:lunarsprintapps@gmail.com">lunarsprintapps@gmail.com</a>
     </div>

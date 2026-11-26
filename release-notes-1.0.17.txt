@@ -1,0 +1,209 @@
+<en-US>
+• Two new homes, Daybook and Liquid Glass: now 5 to choose from
+• New Inbox (Premium): all your chats in one calm list. Reply, or swipe to delete
+• New Modes: a home for each part of your day, by hand or on a schedule
+• New icon packs
+• A fresh welcome that shows what Minimalista can do
+• Rings: tap to learn what they show, long-press to choose them
+• Weather on more homes
+• Permission screens open right at Minimalista
+• Many layout fixes
+</en-US>
+<ar>
+• شاشتان رئيسيتان جديدتان، Daybook وLiquid Glass: أصبح لديك 5 للاختيار
+• جديد: البريد الموحد (Premium): كل محادثاتك في قائمة هادئة واحدة. رُدّ أو اسحب للحذف
+• جديد: الأوضاع: شاشة لكل جزء من يومك، يدويًا أو بجدول
+• حزم أيقونات جديدة
+• ترحيب جديد يعرض ما يمكن لـ Minimalista فعله
+• الحلقات: اضغط لتعرف ما تعرضه، واضغط مطولًا لاختيارها
+• الطقس في شاشات رئيسية أكثر
+• شاشات الأذونات تفتح مباشرة على Minimalista
+• إصلاحات كثيرة في التخطيط
+</ar>
+<de-DE>
+• Zwei neue Startbildschirme, Daybook und Liquid Glass: jetzt 5 zur Wahl
+• Neu: Inbox (Premium): alle Chats in einer ruhigen Liste. Antworten oder zum Löschen wischen
+• Neu: Modi: ein Startbildschirm für jeden Teil deines Tages, von Hand oder nach Zeitplan
+• Neue Icon-Pakete
+• Ein neuer Einstieg in Minimalista
+• Ringe: tippen für die Bedeutung, lange drücken zum Auswählen
+• Wetter auf mehr Startbildschirmen
+• Berechtigungen öffnen sich direkt bei Minimalista
+• Viele Layout-Fixes
+</de-DE>
+<es-ES>
+• Dos inicios nuevos, Daybook y Liquid Glass: ahora 5 para elegir
+• Nueva Bandeja (Premium): todos tus chats en una lista tranquila. Responde o desliza para borrar
+• Nuevos Modos: un inicio para cada parte del día, a mano o con horario
+• Nuevos paquetes de iconos
+• Una bienvenida nueva
+• Anillos: toca para ver qué muestran, mantén pulsado para elegirlos
+• El tiempo en más inicios
+• Los permisos se abren directamente en Minimalista
+• Muchos arreglos de diseño
+</es-ES>
+<fr-FR>
+• Deux nouveaux accueils, Daybook et Liquid Glass : 5 au choix
+• Nouvelle Boîte de réception (Premium) : tous vos chats dans une liste calme. Répondez ou balayez pour supprimer
+• Nouveaux Modes : un accueil pour chaque moment, à la main ou programmé
+• Nouveaux packs d'icônes
+• Une nouvelle bienvenue
+• Anneaux : touchez pour leur sens, appui long pour les choisir
+• La météo sur plus d'accueils
+• Les autorisations s'ouvrent sur Minimalista
+• Nombreuses corrections d'affichage
+</fr-FR>
+<hi-IN>
+• दो नए होम, Daybook और Liquid Glass: अब चुनने के लिए 5
+• नया इनबॉक्स (Premium): आपकी सभी चैट एक शांत सूची में। जवाब दें या हटाने के लिए स्वाइप करें
+• नए मोड: दिन के हर हिस्से के लिए एक होम, खुद चुनें या शेड्यूल करें
+• नए आइकन पैक
+• नया स्वागत, जो दिखाता है कि Minimalista क्या कर सकता है
+• रिंग: मतलब जानने के लिए टैप करें, चुनने के लिए देर तक दबाएं
+• ज़्यादा होम पर मौसम
+• अनुमति वाली स्क्रीन सीधे Minimalista पर खुलती हैं
+• लेआउट में कई सुधार
+</hi-IN>
+<id>
+• Dua beranda baru, Daybook dan Liquid Glass: kini ada 5 pilihan
+• Kotak masuk baru (Premium): semua obrolan dalam satu daftar tenang. Balas, atau geser untuk menghapus
+• Mode baru: beranda untuk tiap bagian hari, manual atau terjadwal
+• Paket ikon baru
+• Sambutan baru yang menunjukkan kemampuan Minimalista
+• Cincin: ketuk untuk tahu artinya, tekan lama untuk memilih
+• Cuaca di lebih banyak beranda
+• Layar izin langsung terbuka di Minimalista
+• Banyak perbaikan tata letak
+</id>
+<it-IT>
+• Due nuove home, Daybook e Liquid Glass: ora 5 tra cui scegliere
+• Nuova Inbox (Premium): tutte le chat in un'unica lista tranquilla. Rispondi o scorri per eliminare
+• Nuove Modalità: una home per ogni parte della giornata, a mano o programmata
+• Nuovi pacchetti di icone
+• Un nuovo benvenuto che mostra cosa sa fare Minimalista
+• Anelli: tocca per capirli, tieni premuto per sceglierli
+• Meteo su più home
+• I permessi si aprono direttamente su Minimalista
+• Tante correzioni di layout
+</it-IT>
+<ja-JP>
+• 新しいホーム、DaybookとLiquid Glass：選べるホームが5つに
+• 新しい受信トレイ（Premium）：すべてのチャットを1つの落ち着いたリストに。返信、またはスワイプで削除
+• 新しいモード：1日の時間帯ごとのホーム。手動またはスケジュールで
+• 新しいアイコンパック
+• Minimalistaでできることを紹介する新しいウェルカム画面
+• リング：タップで意味を表示、長押しで選択
+• より多くのホームで天気を表示
+• 権限の画面がMinimalistaの位置で直接開く
+• レイアウトの多数の修正
+</ja-JP>
+<ko-KR>
+• 새 홈 두 가지, Daybook과 Liquid Glass: 이제 5가지 중 선택
+• 새 받은편지함(Premium): 모든 채팅을 하나의 차분한 목록으로. 답장하거나 밀어서 삭제
+• 새 모드: 하루의 시간대마다 다른 홈, 직접 또는 일정으로
+• 새 아이콘 팩
+• Minimalista로 할 수 있는 것을 보여 주는 새 시작 화면
+• 링: 탭하면 의미를, 길게 누르면 선택
+• 더 많은 홈에서 날씨 표시
+• 권한 화면이 Minimalista 위치로 바로 열림
+• 다양한 레이아웃 수정
+</ko-KR>
+<nl-NL>
+• Twee nieuwe startschermen, Daybook en Liquid Glass: nu 5 om uit te kiezen
+• Nieuw: Inbox (Premium): al je chats in één rustige lijst. Antwoord, of veeg om te verwijderen
+• Nieuw: Modi: een startscherm voor elk deel van je dag, met de hand of op schema
+• Nieuwe icoonpakketten
+• Een nieuw welkom dat laat zien wat Minimalista kan
+• Ringen: tik voor uitleg, houd vast om ze te kiezen
+• Weer op meer startschermen
+• Toestemmingen openen direct bij Minimalista
+• Veel lay-outfixes
+</nl-NL>
+<pl-PL>
+• Dwa nowe ekrany, Daybook i Liquid Glass: teraz 5 do wyboru
+• Nowa Skrzynka (Premium): wszystkie czaty na jednej spokojnej liście. Odpowiedz lub przesuń, by usunąć
+• Nowe Tryby: ekran na każdą porę dnia, ręcznie lub według harmonogramu
+• Nowe pakiety ikon
+• Nowe powitanie, które pokazuje, co potrafi Minimalista
+• Pierścienie: stuknij, by poznać znaczenie, przytrzymaj, by wybrać
+• Pogoda na większej liczbie ekranów
+• Uprawnienia otwierają się od razu przy Minimalista
+• Wiele poprawek układu
+</pl-PL>
+<pt-BR>
+• Duas novas telas iniciais, Daybook e Liquid Glass: agora são 5 para escolher
+• Nova Caixa de entrada (Premium): todas as conversas em uma lista tranquila. Responda ou deslize para apagar
+• Novos Modos: uma tela para cada parte do dia, à mão ou com horário
+• Novos pacotes de ícones
+• Novas boas-vindas
+• Anéis: toque para entender, toque e segure para escolher
+• Clima em mais telas iniciais
+• As permissões abrem direto no Minimalista
+• Muitas correções de layout
+</pt-BR>
+<ru-RU>
+• Два новых экрана, Daybook и Liquid Glass: теперь на выбор 5
+• Новое: Входящие (Premium): все чаты в одном спокойном списке. Отвечайте или смахните, чтобы удалить
+• Новое: Режимы: свой экран для каждой части дня, вручную или по расписанию
+• Новые наборы значков
+• Новое приветствие, которое показывает возможности Minimalista
+• Кольца: нажмите, чтобы узнать смысл, удерживайте, чтобы выбрать
+• Погода на большем числе экранов
+• Разрешения открываются сразу на Minimalista
+• Много исправлений макета
+</ru-RU>
+<tr-TR>
+• İki yeni ana ekran, Daybook ve Liquid Glass: artık 5 seçenek
+• Yeni Gelen kutusu (Premium): tüm sohbetlerin tek sakin listede. Yanıtla ya da silmek için kaydır
+• Yeni Modlar: günün her bölümü için bir ana ekran, elle ya da zamanlanmış
+• Yeni simge paketleri
+• Minimalista'nın neler yaptığını gösteren yeni karşılama
+• Halkalar: anlamı için dokun, seçmek için basılı tut
+• Daha çok ana ekranda hava durumu
+• İzin ekranları doğrudan Minimalista'da açılıyor
+• Birçok düzen düzeltmesi
+</tr-TR>
+<uk>
+• Два нові екрани, Daybook і Liquid Glass: тепер на вибір 5
+• Нове: Вхідні (Premium): усі чати в одному спокійному списку. Відповідайте або проведіть, щоб видалити
+• Нове: Режими: свій екран для кожної частини дня, вручну або за розкладом
+• Нові набори значків
+• Нове привітання, що показує можливості Minimalista
+• Кільця: торкніться, щоб дізнатися зміст, утримуйте, щоб вибрати
+• Погода на більшій кількості екранів
+• Дозволи відкриваються одразу на Minimalista
+• Багато виправлень макета
+</uk>
+<vi>
+• Hai màn hình chính mới, Daybook và Liquid Glass: giờ có 5 lựa chọn
+• Hộp thư mới (Premium): mọi cuộc trò chuyện trong một danh sách yên tĩnh. Trả lời, hoặc vuốt để xóa
+• Chế độ mới: màn hình chính cho từng lúc trong ngày, chọn tay hoặc theo lịch
+• Gói biểu tượng mới
+• Màn hình chào mới cho thấy Minimalista làm được gì
+• Vòng: chạm để xem ý nghĩa, nhấn giữ để chọn
+• Thời tiết trên nhiều màn hình chính hơn
+• Màn hình cấp quyền mở thẳng tới Minimalista
+• Nhiều sửa lỗi bố cục
+</vi>
+<zh-CN>
+• 两款全新主屏 Daybook 和 Liquid Glass：现有 5 款可选
+• 全新收件箱（Premium）：所有聊天汇成一个安静的列表。可回复，或滑动删除
+• 全新模式：为一天中的每个时段准备一个主屏，可手动或定时切换
+• 全新图标包
+• 全新欢迎页，展示 Minimalista 能做什么
+• 圆环：轻点查看含义，长按进行选择
+• 更多主屏显示天气
+• 权限设置页直接定位到 Minimalista
+• 大量布局修复
+</zh-CN>
+<zh-TW>
+• 兩款全新主畫面 Daybook 和 Liquid Glass：現有 5 款可選
+• 全新收件匣（Premium）：所有聊天集中在一個安靜的清單。可回覆，或滑動刪除
+• 全新模式：為一天中的每個時段準備一個主畫面，可手動或排程切換
+• 全新圖示包
+• 全新歡迎頁，展示 Minimalista 能做什麼
+• 圓環：輕觸查看含義，長按進行選擇
+• 更多主畫面顯示天氣
+• 權限設定頁直接定位到 Minimalista
+• 大量版面修正
+</zh-TW>

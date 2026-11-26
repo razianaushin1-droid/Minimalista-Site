@@ -1,0 +1,171 @@
+<en-US>
+New
+• 47 themes: whole new home designs, not just new colours
+• 32 wallpapers made for Minimalista, or use your own photo
+• Pick themes, wallpapers and colours in one place: Settings › Look
+• Letter scroll: slide down the A to Z to jump to any app, with a soft click
+• All apps opens see-through over your blurred home
+• Search button in All apps
+</en-US>
+<ar>
+جديد
+• 47 سمة: تصاميم جديدة كليًا للشاشة الرئيسية، لا ألوان فقط
+• 32 خلفية مصممة لـ Minimalista، أو استخدم صورتك
+• اختر السمات والخلفيات والألوان من مكان واحد: الإعدادات › المظهر
+• تمرير الحروف: مرّر على الحروف من A إلى Z للوصول إلى أي تطبيق مع نقرة ناعمة
+• شاشة كل التطبيقات شفافة فوق شاشتك الرئيسية المموّهة
+• زر بحث في كل التطبيقات
+</ar>
+<de-DE>
+Neu
+• 47 Designs: komplett neue Startbildschirme, nicht nur neue Farben
+• 32 Hintergründe speziell für Minimalista, oder dein eigenes Foto
+• Designs, Hintergründe und Farben an einem Ort: Einstellungen › Aussehen
+• Buchstaben-Scroll: über A bis Z wischen und mit sanftem Klick zu jeder App springen
+• „Alle Apps“ öffnet sich durchsichtig über dem unscharfen Startbildschirm
+• Suchtaste in „Alle Apps“
+</de-DE>
+<es-ES>
+Novedades
+• 47 temas: diseños de inicio totalmente nuevos, no solo colores
+• 32 fondos hechos para Minimalista, o usa tu propia foto
+• Elige temas, fondos y colores en un solo lugar: Ajustes › Aspecto
+• Desplazamiento por letras: desliza por la A-Z para ir a cualquier app con un clic suave
+• Todas las apps se abre transparente sobre tu inicio difuminado
+• Botón de búsqueda en Todas las apps
+</es-ES>
+<fr-FR>
+Nouveautés
+• 47 thèmes : de vrais nouveaux écrans d'accueil, pas juste des couleurs
+• 32 fonds d'écran créés pour Minimalista, ou votre propre photo
+• Thèmes, fonds et couleurs au même endroit : Paramètres › Apparence
+• Défilement par lettre : glissez sur l'A-Z pour aller à n'importe quelle appli, avec un clic doux
+• Toutes les applis s'ouvre en transparence sur votre accueil flouté
+• Bouton Recherche dans Toutes les applis
+</fr-FR>
+<hi-IN>
+नया
+• 47 थीम: सिर्फ़ नए रंग नहीं, पूरी तरह नए होम डिज़ाइन
+• Minimalista के लिए बने 32 वॉलपेपर, या अपनी फ़ोटो लगाएं
+• थीम, वॉलपेपर और रंग एक ही जगह: सेटिंग्स › लुक
+• अक्षर स्क्रॉल: A से Z पर उंगली सरकाएं और हल्की क्लिक के साथ किसी भी ऐप पर पहुंचें
+• सभी ऐप्स आपकी धुंधली होम स्क्रीन पर पारदर्शी खुलता है
+• सभी ऐप्स में खोज बटन
+</hi-IN>
+<id>
+Baru
+• 47 tema: desain layar utama yang benar-benar baru, bukan sekadar warna
+• 32 wallpaper khusus Minimalista, atau pakai foto sendiri
+• Pilih tema, wallpaper, dan warna di satu tempat: Setelan › Tampilan
+• Gulir huruf: geser di A sampai Z untuk melompat ke aplikasi mana pun dengan klik lembut
+• Semua aplikasi terbuka transparan di atas layar utama yang buram
+• Tombol cari di Semua aplikasi
+</id>
+<it-IT>
+Novità
+• 47 temi: home completamente nuove, non solo nuovi colori
+• 32 sfondi creati per Minimalista, oppure una tua foto
+• Temi, sfondi e colori in un unico posto: Impostazioni › Aspetto
+• Scorrimento per lettere: scorri sulla A-Z per passare a qualsiasi app con un clic morbido
+• Tutte le app si apre trasparente sulla home sfocata
+• Pulsante Cerca in Tutte le app
+</it-IT>
+<ja-JP>
+新機能
+• 47のテーマ:色だけでなく、ホームのデザインそのものが変わります
+• Minimalistaのための32の壁紙。自分の写真も使えます
+• テーマ・壁紙・カラーをひとつの場所で:設定 › 見た目
+• 文字スクロール:A〜Zをなぞって、やさしいクリック音とともにアプリへジャンプ
+• すべてのアプリが、ぼかしたホームの上に透けて開きます
+• すべてのアプリに検索ボタン
+</ja-JP>
+<ko-KR>
+새로운 기능
+• 테마 47종: 색상만이 아니라 완전히 새로운 홈 디자인
+• Minimalista를 위한 배경화면 32종, 또는 내 사진 사용
+• 테마, 배경화면, 색상을 한곳에서: 설정 › 모양
+• 글자 스크롤: A~Z를 밀어 부드러운 클릭음과 함께 원하는 앱으로 이동
+• 모든 앱 화면이 흐려진 홈 위에 투명하게 열림
+• 모든 앱에 검색 버튼
+</ko-KR>
+<nl-NL>
+Nieuw
+• 47 thema's: compleet nieuwe startschermen, niet alleen nieuwe kleuren
+• 32 achtergronden gemaakt voor Minimalista, of je eigen foto
+• Thema's, achtergronden en kleuren op één plek: Instellingen › Uiterlijk
+• Letterscroll: veeg over A tot Z om met een zachte klik naar elke app te springen
+• Alle apps opent doorzichtig over je vervaagde startscherm
+• Zoekknop in Alle apps
+</nl-NL>
+<pl-PL>
+Nowości
+• 47 motywów: zupełnie nowe ekrany główne, nie tylko kolory
+• 32 tapety stworzone dla Minimalista lub własne zdjęcie
+• Motywy, tapety i kolory w jednym miejscu: Ustawienia › Wygląd
+• Przewijanie literami: przesuń po A–Z, by z delikatnym kliknięciem przejść do aplikacji
+• Wszystkie aplikacje otwierają się przezroczyście nad rozmytym ekranem
+• Przycisk wyszukiwania we Wszystkich aplikacjach
+</pl-PL>
+<pt-BR>
+Novidades
+• 47 temas: telas iniciais totalmente novas, não só cores
+• 32 papéis de parede feitos para o Minimalista, ou use sua foto
+• Temas, papéis de parede e cores num só lugar: Configurações › Visual
+• Rolagem por letras: deslize pelo A-Z para ir a qualquer app com um clique suave
+• Todos os apps abre transparente sobre a tela inicial desfocada
+• Botão de busca em Todos os apps
+</pt-BR>
+<ru-RU>
+Новое
+• 47 тем: совершенно новый главный экран, а не только цвета
+• 32 обоев, созданных для Minimalista, или ваше фото
+• Темы, обои и цвета в одном месте: Настройки › Вид
+• Прокрутка по буквам: проведите по A–Z, чтобы с мягким щелчком перейти к приложению
+• «Все приложения» открываются прозрачно поверх размытого главного экрана
+• Кнопка поиска во «Всех приложениях»
+</ru-RU>
+<tr-TR>
+Yeni
+• 47 tema: sadece renk değil, tamamen yeni ana ekran tasarımları
+• Minimalista için hazırlanmış 32 duvar kağıdı ya da kendi fotoğrafın
+• Temalar, duvar kağıtları ve renkler tek yerde: Ayarlar › Görünüm
+• Harf kaydırma: A'dan Z'ye kaydırarak yumuşak bir tıkla istediğin uygulamaya atla
+• Tüm uygulamalar bulanık ana ekranın üzerinde şeffaf açılıyor
+• Tüm uygulamalar'da arama düğmesi
+</tr-TR>
+<uk>
+Нове
+• 47 тем: зовсім новий головний екран, а не лише кольори
+• 32 шпалери, створені для Minimalista, або ваше фото
+• Теми, шпалери й кольори в одному місці: Налаштування › Вигляд
+• Прокрутка за літерами: проведіть по A–Z, щоб із м'яким клацанням перейти до застосунку
+• «Усі застосунки» відкриваються прозоро поверх розмитого головного екрана
+• Кнопка пошуку в «Усіх застосунках»
+</uk>
+<vi>
+Mới
+• 47 chủ đề: thiết kế màn hình chính hoàn toàn mới, không chỉ đổi màu
+• 32 hình nền dành riêng cho Minimalista, hoặc dùng ảnh của bạn
+• Chọn chủ đề, hình nền và màu sắc ở một nơi: Cài đặt › Giao diện
+• Cuộn theo chữ cái: vuốt dọc A đến Z để tới bất kỳ ứng dụng nào với tiếng click nhẹ
+• Tất cả ứng dụng mở trong suốt trên màn hình chính được làm mờ
+• Nút tìm kiếm trong Tất cả ứng dụng
+</vi>
+<zh-CN>
+新功能
+• 47 款主题:不只是换颜色,而是全新的主屏幕设计
+• 32 款专为 Minimalista 打造的壁纸,也可使用自己的照片
+• 在同一处选择主题、壁纸和颜色:设置 › 外观
+• 字母滚动:沿 A–Z 滑动,伴随轻柔的点击声跳到任意应用
+• 所有应用以半透明方式显示在模糊的主屏幕之上
+• 所有应用新增搜索按钮
+</zh-CN>
+<zh-TW>
+新功能
+• 47 款主題:不只換顏色,而是全新的主畫面設計
+• 32 款專為 Minimalista 打造的桌布,也能使用自己的照片
+• 在同一處選擇主題、桌布和顏色:設定 › 外觀
+• 字母捲動:沿 A–Z 滑動,伴隨輕柔的點擊聲跳到任何應用程式
+• 所有應用程式以半透明方式顯示在模糊的主畫面上
+• 所有應用程式新增搜尋按鈕
+</zh-TW>

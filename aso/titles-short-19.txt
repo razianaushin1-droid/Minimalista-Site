@@ -1,0 +1,76 @@
+<en-US>
+Title (27/30): Minimalista: Focus Launcher
+Short (77/80): Minimalist launcher to reduce screen time: focus mode, app limits & one inbox
+</en-US>
+<ar>
+Title (30/30): Minimalista: لانشر بسيط وتركيز
+Short (75/80): لانشر بسيط لتقليل وقت الشاشة: وضع التركيز وحدود التطبيقات وصندوق رسائل واحد
+</ar>
+<de-DE>
+Title (27/30): Minimalista: Fokus Launcher
+Short (76/80): Minimalistischer Launcher: Bildschirmzeit reduzieren, Fokusmodus, App-Limits
+</de-DE>
+<es-ES>
+Title (29/30): Minimalista: Launcher Minimal
+Short (76/80): Launcher minimalista para reducir el tiempo de pantalla: modo foco y límites
+</es-ES>
+<fr-FR>
+Title (28/30): Minimalista : Launcher Focus
+Short (74/80): Launcher minimaliste pour réduire le temps d'écran : mode focus et limites
+</fr-FR>
+<hi-IN>
+Title (27/30): Minimalista: Focus Launcher
+Short (78/80): स्क्रीन टाइम कम करने वाला मिनिमलिस्ट लॉन्चर: फ़ोकस मोड, ऐप लिमिट और एक इनबॉक्स
+</hi-IN>
+<id>
+Title (27/30): Minimalista: Launcher Fokus
+Short (75/80): Launcher minimalis untuk mengurangi screen time: mode fokus, batas aplikasi
+</id>
+<it-IT>
+Title (27/30): Minimalista: Launcher Focus
+Short (78/80): Launcher minimalista per ridurre il tempo di utilizzo: modalità focus e limiti
+</it-IT>
+<ja-JP>
+Title (23/30): Minimalista: シンプルなランチャー
+Short (40/80): スクリーンタイムを減らすミニマルなランチャー。集中モード、アプリ制限、受信トレイ
+</ja-JP>
+<ko-KR>
+Title (19/30): Minimalista: 미니멀 런처
+Short (44/80): 스크린 타임을 줄이는 미니멀 런처: 집중 모드, 앱 사용 제한, 통합 받은편지함
+</ko-KR>
+<nl-NL>
+Title (27/30): Minimalista: Focus Launcher
+Short (78/80): Minimalistische launcher: minder schermtijd, focusmodus, app-limieten en inbox
+</nl-NL>
+<pl-PL>
+Title (27/30): Minimalista: Launcher Focus
+Short (75/80): Minimalistyczny launcher: mniej czasu przed ekranem, tryb skupienia, limity
+</pl-PL>
+<pt-BR>
+Title (29/30): Minimalista: Launcher Minimal
+Short (77/80): Launcher minimalista para reduzir o tempo de tela: modo foco, limites e inbox
+</pt-BR>
+<ru-RU>
+Title (26/30): Minimalista: лаунчер фокус
+Short (71/80): Минималистичный лаунчер: меньше экранного времени, режим фокуса, лимиты
+</ru-RU>
+<tr-TR>
+Title (26/30): Minimalista: Odak Launcher
+Short (72/80): Minimalist launcher: ekran süresini azalt, odak modu, uygulama limitleri
+</tr-TR>
+<uk>
+Title (26/30): Minimalista: лаунчер фокус
+Short (76/80): Мінімалістичний лаунчер: менше екранного часу, режим фокусу, ліміти додатків
+</uk>
+<vi>
+Title (30/30): Minimalista: Launcher Tối Giản
+Short (79/80): Launcher tối giản giúp giảm thời gian dùng màn hình: chế độ tập trung, giới hạn
+</vi>
+<zh-CN>
+Title (19/30): Minimalista：极简桌面启动器
+Short (32/80): 极简桌面启动器，减少屏幕使用时间：专注模式、应用限时、统一收件箱
+</zh-CN>
+<zh-TW>
+Title (19/30): Minimalista：極簡桌面啟動器
+Short (34/80): 極簡桌面啟動器，減少螢幕使用時間：專注模式、應用程式限時、統一收件匣
+</zh-TW>
