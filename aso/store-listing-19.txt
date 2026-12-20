@@ -1,0 +1,1446 @@
+Minimalista: Play store listing, all 19 languages
+Limits: title 30, short description 80, full description 4000 characters.
+
+===== en-US =====
+TITLE:
+Minimalista: Focus Launcher
+
+SHORT DESCRIPTION:
+Minimalist launcher to reduce screen time: focus mode, app limits & one inbox
+
+FULL DESCRIPTION:
+Minimalista is a minimalist launcher that helps you reduce screen time and stop mindless scrolling, without giving up a beautiful home screen. Five calm homes, focus mode, app limits and all your chats in one quiet inbox.
+
+━━━━━━━━━━━━━━━━━━━━
+A MINIMALIST HOME SCREEN, FIVE WAYS
+━━━━━━━━━━━━━━━━━━━━
+• Classic: tidy folders and your day at a glance
+• Daybook: your day as a page, with time, tasks and screen time
+• Essential: an icon-free text launcher, just the time and a few apps
+• Glow: frosted glass and colours that follow your day
+• Liquid Glass: a clear, glassy home that floats over your wallpaper
+• 47 themes that are whole new home designs, 37 wallpapers and icon packs
+• A minimalist launcher can still be beautiful: change your look anytime
+
+━━━━━━━━━━━━━━━━━━━━
+ALL YOUR CHATS IN ONE INBOX
+━━━━━━━━━━━━━━━━━━━━
+• Read and reply to your messenger chats in one calm, distraction-free list, without opening each app and its feeds
+• Swipe to delete, filter by app
+• Messages stay on your phone
+
+━━━━━━━━━━━━━━━━━━━━
+FOCUS MODE, APP LIMITS AND MINDFUL PAUSES
+━━━━━━━━━━━━━━━━━━━━
+• Focus mode: only the apps you choose stay usable
+• Daily app limits: a gentle stop when today's time for an app is up
+• Mindful open: pick a reason before a distracting app starts
+• Scroll break: a calm breath when you keep reopening an app
+
+━━━━━━━━━━━━━━━━━━━━
+DIGITAL DETOX WITH MODES AND GRAYSCALE
+━━━━━━━━━━━━━━━━━━━━
+• Modes: a different home for each part of your day, by hand or on a schedule
+• Grayscale evenings make your phone less tempting before sleep, a gentle digital detox every night
+• Calm digest: notifications wait for the times you choose
+• Driving: big controls and quiet notifications when your car connects
+
+━━━━━━━━━━━━━━━━━━━━
+SEE WHERE YOUR SCREEN TIME GOES
+━━━━━━━━━━━━━━━━━━━━
+• Focus Score: today compared with your usual day
+• Your week: screen time, unlocks, late nights and your calmest day, in plain words
+• Worked out on your phone, never uploaded
+
+━━━━━━━━━━━━━━━━━━━━
+A DISTRACTION-FREE MINIMALIST LAUNCHER THAT STILL DOES IT ALL
+━━━━━━━━━━━━━━━━━━━━
+• Letter scroll A to Z, and every app one swipe up
+• One search for apps, contacts and the web, with a calculator
+• Widgets: weather, calendar, tasks, notes, habits, focus timer and any Android widget
+• Clock faces, fonts, colours and monochrome icons
+
+Want the quiet of a dumb phone but still need maps, banking and chat? Essential mode gives you a minimalist phone with only the apps you pick.
+
+━━━━━━━━━━━━━━━━━━━━
+FREE, WITH PREMIUM TO TRY
+━━━━━━━━━━━━━━━━━━━━
+Minimalista and the Classic home are free. Every new install gets 7 days of Premium: no card, nothing to cancel. Premium adds the other homes, themes, wallpapers, Inbox, mode schedules, focus tools, app limits, Calm digest and Driving. Choose a yearly plan or a one-time lifetime purchase.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVATE BY DESIGN
+━━━━━━━━━━━━━━━━━━━━
+No accounts, no ads, no servers of our own. Your chats, notes, contacts and screen time never leave your phone. Weather comes from Open-Meteo. Anonymous crash reports and usage counts help us improve, and you can turn the usage counts off. Every permission is optional and tied to one feature. Switch back to your old launcher anytime.
+
+Download Minimalista, the minimalist launcher for less screen time and more digital detox, starting with your home screen.
+
+Available in 19 languages.
+
+
+===== ar =====
+TITLE:
+Minimalista: لانشر بسيط وتركيز
+
+SHORT DESCRIPTION:
+لانشر بسيط لتقليل وقت الشاشة: وضع التركيز وحدود التطبيقات وصندوق رسائل واحد
+
+FULL DESCRIPTION:
+Minimalista لانشر بسيط يساعدك على تقليل وقت الشاشة والتوقف عن التمرير بلا وعي، دون التخلي عن شاشة رئيسية جميلة. خمس شاشات هادئة ووضع التركيز وحدود التطبيقات وكل محادثاتك في صندوق رسائل هادئ واحد.
+
+━━━━━━━━━━━━━━━━━━━━
+شاشة رئيسية بسيطة بخمسة أشكال
+━━━━━━━━━━━━━━━━━━━━
+• Classic: مجلدات مرتبة ويومك في لمحة
+• Daybook: يومك كصفحة، مع الوقت والمهام ووقت الشاشة
+• Essential: لانشر نصي بلا أيقونات، الوقت وبعض التطبيقات فقط
+• Glow: زجاج مصنفر وألوان تتبع يومك
+• Liquid Glass: شاشة زجاجية شفافة تطفو فوق خلفيتك
+• 47 سمة هي تصاميم شاشات جديدة كليًا، و37 خلفية وحزم أيقونات
+• اللانشر البسيط يمكن أن يكون جميلًا: غيّر مظهرك متى شئت
+
+━━━━━━━━━━━━━━━━━━━━
+كل محادثاتك في صندوق واحد
+━━━━━━━━━━━━━━━━━━━━
+• اقرأ محادثات تطبيقات المراسلة ورُدّ عليها في قائمة هادئة واحدة بلا مشتتات، دون فتح كل تطبيق وخلاصاته
+• اسحب للحذف، وصفِّ حسب التطبيق
+• الرسائل تبقى على هاتفك
+
+━━━━━━━━━━━━━━━━━━━━
+وضع التركيز وحدود التطبيقات ووقفات واعية
+━━━━━━━━━━━━━━━━━━━━
+• وضع التركيز: تبقى التطبيقات التي تختارها فقط قابلة للاستخدام
+• حدود يومية للتطبيقات: توقف لطيف عند انتهاء وقت التطبيق اليوم
+• فتح واعٍ: اختر سببًا قبل أن يبدأ تطبيق مشتت
+• استراحة التمرير: نفَس هادئ عندما تعيد فتح تطبيق مرارًا
+
+━━━━━━━━━━━━━━━━━━━━
+ديتوكس رقمي مع الأوضاع والتدرج الرمادي
+━━━━━━━━━━━━━━━━━━━━
+• الأوضاع: شاشة مختلفة لكل جزء من يومك، يدويًا أو بجدول
+• أمسيات بالتدرج الرمادي تجعل هاتفك أقل إغراءً قبل النوم، ديتوكس رقمي لطيف كل ليلة
+• ملخص هادئ: الإشعارات تنتظر الأوقات التي تختارها
+• القيادة: أزرار كبيرة وإشعارات هادئة عند اتصال سيارتك
+
+━━━━━━━━━━━━━━━━━━━━
+اعرف أين يذهب وقت الشاشة
+━━━━━━━━━━━━━━━━━━━━
+• نقاط التركيز: اليوم مقارنة بيومك المعتاد
+• أسبوعك: وقت الشاشة ومرات فتح القفل والسهر وأهدأ أيامك، بكلمات واضحة
+• يُحسب على هاتفك ولا يُرفع أبدًا
+
+━━━━━━━━━━━━━━━━━━━━
+لانشر بسيط بلا مشتتات يفعل كل شيء
+━━━━━━━━━━━━━━━━━━━━
+• تمرير بالحروف من A إلى Z، وكل التطبيقات بسحبة لأعلى
+• بحث واحد للتطبيقات وجهات الاتصال والويب، مع آلة حاسبة
+• أدوات: الطقس والتقويم والمهام والملاحظات والعادات ومؤقت التركيز وأي أداة أندرويد
+• أشكال ساعة وخطوط وألوان وأيقونات أحادية اللون
+
+تريد هدوء الهاتف البسيط (dumb phone) لكنك تحتاج الخرائط والبنك والمحادثات؟ وضع Essential يمنحك هاتفًا بسيطًا بالتطبيقات التي تختارها فقط.
+
+━━━━━━━━━━━━━━━━━━━━
+مجاني، مع Premium للتجربة
+━━━━━━━━━━━━━━━━━━━━
+Minimalista وشاشة Classic مجانيان. كل تثبيت جديد يحصل على 7 أيام من Premium: بلا بطاقة ولا شيء لإلغائه. يضيف Premium باقي الشاشات والسمات والخلفيات وصندوق الرسائل وجداول الأوضاع وأدوات التركيز وحدود التطبيقات والملخص الهادئ والقيادة. اختر خطة سنوية أو شراءً لمرة واحدة مدى الحياة.
+
+━━━━━━━━━━━━━━━━━━━━
+خاص بطبيعته
+━━━━━━━━━━━━━━━━━━━━
+بلا حسابات ولا إعلانات ولا خوادم خاصة بنا. محادثاتك وملاحظاتك وجهات اتصالك ووقت شاشتك لا تغادر هاتفك أبدًا. الطقس من Open-Meteo. تقارير أعطال مجهولة وإحصاءات استخدام تساعدنا على التحسين، ويمكنك إيقاف إحصاءات الاستخدام. كل إذن اختياري ومرتبط بميزة واحدة. عُد إلى لانشرك القديم متى شئت.
+
+نزّل Minimalista، اللانشر البسيط لوقت شاشة أقل وديتوكس رقمي أكثر، بدءًا من شاشتك الرئيسية.
+
+متوفر بـ 19 لغة.
+
+
+===== de-DE =====
+TITLE:
+Minimalista: Fokus Launcher
+
+SHORT DESCRIPTION:
+Minimalistischer Launcher: Bildschirmzeit reduzieren, Fokusmodus, App-Limits
+
+FULL DESCRIPTION:
+Minimalista ist ein minimalistischer Launcher, der dir hilft, Bildschirmzeit zu reduzieren und gedankenloses Scrollen zu stoppen, ohne auf einen schönen Startbildschirm zu verzichten. Fünf ruhige Startbildschirme, Fokusmodus, App-Limits und all deine Chats in einer ruhigen Inbox.
+
+━━━━━━━━━━━━━━━━━━━━
+EIN MINIMALISTISCHER STARTBILDSCHIRM, FÜNF ARTEN
+━━━━━━━━━━━━━━━━━━━━
+• Classic: aufgeräumte Ordner und dein Tag auf einen Blick
+• Daybook: dein Tag als Seite, mit Uhrzeit, Aufgaben und Bildschirmzeit
+• Essential: ein Text-Launcher ohne Icons, nur Uhrzeit und ein paar Apps
+• Glow: Milchglas und Farben, die deinem Tag folgen
+• Liquid Glass: ein klarer, gläserner Startbildschirm über deinem Hintergrund
+• 47 Themes als ganz neue Designs, 37 Hintergründe und Icon-Pakete
+• Ein minimalistischer Launcher darf schön sein: ändere deinen Look jederzeit
+
+━━━━━━━━━━━━━━━━━━━━
+ALLE CHATS IN EINER INBOX
+━━━━━━━━━━━━━━━━━━━━
+• Lies und beantworte deine Messenger-Chats in einer ruhigen, ablenkungsfreien Liste, ohne jede App und ihre Feeds zu öffnen
+• Zum Löschen wischen, nach App filtern
+• Nachrichten bleiben auf deinem Handy
+
+━━━━━━━━━━━━━━━━━━━━
+FOKUSMODUS, APP-LIMITS UND ACHTSAME PAUSEN
+━━━━━━━━━━━━━━━━━━━━
+• Fokusmodus: nur die Apps, die du wählst, bleiben nutzbar
+• Tägliche App-Limits: ein sanfter Stopp, wenn die Zeit für eine App heute um ist
+• Achtsames Öffnen: wähle einen Grund, bevor eine ablenkende App startet
+• Scroll-Pause: ein ruhiger Atemzug, wenn du eine App immer wieder öffnest
+
+━━━━━━━━━━━━━━━━━━━━
+DIGITAL DETOX MIT MODI UND GRAUSTUFEN
+━━━━━━━━━━━━━━━━━━━━
+• Modi: ein anderer Startbildschirm für jeden Teil deines Tages, von Hand oder nach Zeitplan
+• Graustufen am Abend machen dein Handy vor dem Schlafen weniger verlockend, ein sanfter Digital Detox jede Nacht
+• Ruhige Zusammenfassung: Benachrichtigungen warten auf die Zeiten, die du wählst
+• Fahren: große Bedienelemente und leise Benachrichtigungen, wenn sich dein Auto verbindet
+
+━━━━━━━━━━━━━━━━━━━━
+SIEH, WOHIN DEINE BILDSCHIRMZEIT GEHT
+━━━━━━━━━━━━━━━━━━━━
+• Fokus-Wert: heute im Vergleich zu deinem üblichen Tag
+• Deine Woche: Bildschirmzeit, Entsperrungen, späte Nächte und dein ruhigster Tag, in klaren Worten
+• Auf deinem Handy berechnet, nie hochgeladen
+
+━━━━━━━━━━━━━━━━━━━━
+EIN ABLENKUNGSFREIER LAUNCHER, DER TROTZDEM ALLES KANN
+━━━━━━━━━━━━━━━━━━━━
+• Buchstaben-Scroll von A bis Z, und alle Apps mit einem Wisch nach oben
+• Eine Suche für Apps, Kontakte und das Web, mit Rechner
+• Widgets: Wetter, Kalender, Aufgaben, Notizen, Gewohnheiten, Fokus-Timer und jedes Android-Widget
+• Zifferblätter, Schriften, Farben und monochrome Icons
+
+Du willst die Ruhe eines Dumbphones, brauchst aber Karten, Banking und Chats? Der Essential-Modus macht dein Handy minimalistisch, nur mit den Apps, die du wählst.
+
+━━━━━━━━━━━━━━━━━━━━
+KOSTENLOS, MIT PREMIUM ZUM TESTEN
+━━━━━━━━━━━━━━━━━━━━
+Minimalista und der Classic-Startbildschirm sind kostenlos. Jede neue Installation erhält 7 Tage Premium: keine Karte, nichts zu kündigen. Premium bringt die anderen Startbildschirme, Themes, Hintergründe, Inbox, Zeitpläne für Modi, Fokus-Tools, App-Limits, ruhige Zusammenfassung und Fahren. Wähle ein Jahresabo oder einen einmaligen Lifetime-Kauf.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVAT VON GRUND AUF
+━━━━━━━━━━━━━━━━━━━━
+Keine Konten, keine Werbung, keine eigenen Server. Deine Chats, Notizen, Kontakte und Bildschirmzeit verlassen nie dein Handy. Das Wetter kommt von Open-Meteo. Anonyme Absturzberichte und Nutzungszahlen helfen uns, besser zu werden, und die Nutzungszahlen kannst du ausschalten. Jede Berechtigung ist optional und gehört zu einer Funktion. Wechsle jederzeit zurück zu deinem alten Launcher.
+
+Lade Minimalista herunter, den minimalistischen Launcher für weniger Bildschirmzeit und mehr Digital Detox, angefangen bei deinem Startbildschirm.
+
+In 19 Sprachen verfügbar.
+
+
+===== es-ES =====
+TITLE:
+Minimalista: Launcher Minimal
+
+SHORT DESCRIPTION:
+Launcher minimalista para reducir el tiempo de pantalla: modo foco y límites
+
+FULL DESCRIPTION:
+Minimalista es un launcher minimalista que te ayuda a reducir el tiempo de pantalla y dejar el scroll sin sentido, sin renunciar a una pantalla de inicio bonita. Cinco inicios tranquilos, modo foco, límites de apps y todos tus chats en una bandeja tranquila.
+
+━━━━━━━━━━━━━━━━━━━━
+UNA PANTALLA DE INICIO MINIMALISTA, DE CINCO FORMAS
+━━━━━━━━━━━━━━━━━━━━
+• Classic: carpetas ordenadas y tu día de un vistazo
+• Daybook: tu día como una página, con hora, tareas y tiempo de pantalla
+• Essential: un launcher de texto sin iconos, solo la hora y unas pocas apps
+• Glow: cristal esmerilado y colores que siguen tu día
+• Liquid Glass: un inicio de cristal transparente que flota sobre tu fondo
+• 47 temas que son diseños de inicio completos, 37 fondos y paquetes de iconos
+• Un launcher minimalista también puede ser bonito: cambia tu estilo cuando quieras
+
+━━━━━━━━━━━━━━━━━━━━
+TODOS TUS CHATS EN UNA BANDEJA
+━━━━━━━━━━━━━━━━━━━━
+• Lee y responde tus chats de mensajería en una lista tranquila y sin distracciones, sin abrir cada app y sus feeds
+• Desliza para borrar, filtra por app
+• Los mensajes se quedan en tu teléfono
+
+━━━━━━━━━━━━━━━━━━━━
+MODO FOCO, LÍMITES DE APPS Y PAUSAS CONSCIENTES
+━━━━━━━━━━━━━━━━━━━━
+• Modo foco: solo las apps que elijas siguen disponibles
+• Límites diarios de apps: una parada suave cuando se acaba el tiempo de hoy
+• Apertura consciente: elige un motivo antes de que se abra una app que distrae
+• Pausa del scroll: una respiración tranquila cuando vuelves a abrir una app una y otra vez
+
+━━━━━━━━━━━━━━━━━━━━
+DESINTOXICACIÓN DIGITAL CON MODOS Y ESCALA DE GRISES
+━━━━━━━━━━━━━━━━━━━━
+• Modos: un inicio diferente para cada parte del día, a mano o con horario
+• Las noches en escala de grises hacen el móvil menos tentador antes de dormir, una desintoxicación digital suave cada noche
+• Resumen tranquilo: las notificaciones esperan a las horas que elijas
+• Conducción: controles grandes y notificaciones silenciosas cuando se conecta tu coche
+
+━━━━━━━━━━━━━━━━━━━━
+DESCUBRE A DÓNDE VA TU TIEMPO DE PANTALLA
+━━━━━━━━━━━━━━━━━━━━
+• Puntuación de foco: hoy comparado con tu día habitual
+• Tu semana: tiempo de pantalla, desbloqueos, noches tardías y tu día más tranquilo, con palabras claras
+• Calculado en tu teléfono, nunca se sube
+
+━━━━━━━━━━━━━━━━━━━━
+UN LAUNCHER MINIMALISTA SIN DISTRACCIONES QUE LO HACE TODO
+━━━━━━━━━━━━━━━━━━━━
+• Desplazamiento por letras de la A a la Z, y todas las apps a un deslizamiento
+• Una búsqueda para apps, contactos y la web, con calculadora
+• Widgets: tiempo, calendario, tareas, notas, hábitos, temporizador de foco y cualquier widget de Android
+• Esferas de reloj, fuentes, colores e iconos monocromo
+
+¿Quieres la calma de un dumb phone pero necesitas mapas, banca y chat? El modo Essential te da un teléfono minimalista con solo las apps que elijas.
+
+━━━━━━━━━━━━━━━━━━━━
+GRATIS, CON PREMIUM PARA PROBAR
+━━━━━━━━━━━━━━━━━━━━
+Minimalista y el inicio Classic son gratis. Cada instalación nueva tiene 7 días de Premium: sin tarjeta, nada que cancelar. Premium añade los demás inicios, temas, fondos, Bandeja, horarios de modos, herramientas de foco, límites de apps, Resumen tranquilo y Conducción. Elige un plan anual o una compra única de por vida.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVADO POR DISEÑO
+━━━━━━━━━━━━━━━━━━━━
+Sin cuentas, sin anuncios, sin servidores propios. Tus chats, notas, contactos y tiempo de pantalla nunca salen de tu teléfono. El tiempo viene de Open-Meteo. Informes de fallos anónimos y recuentos de uso nos ayudan a mejorar, y puedes desactivar los recuentos de uso. Cada permiso es opcional y va ligado a una función. Vuelve a tu launcher anterior cuando quieras.
+
+Descarga Minimalista, el launcher minimalista para menos tiempo de pantalla y más desintoxicación digital, empezando por tu pantalla de inicio.
+
+Disponible en 19 idiomas.
+
+
+===== fr-FR =====
+TITLE:
+Minimalista : Launcher Focus
+
+SHORT DESCRIPTION:
+Launcher minimaliste pour réduire le temps d'écran : mode focus et limites
+
+FULL DESCRIPTION:
+Minimalista est un launcher minimaliste qui vous aide à réduire votre temps d'écran et à arrêter le scroll sans fin, sans renoncer à un bel écran d'accueil. Cinq accueils calmes, mode focus, limites d'apps et tous vos chats dans une seule boîte.
+
+━━━━━━━━━━━━━━━━━━━━
+UN ÉCRAN D'ACCUEIL MINIMALISTE, DE CINQ FAÇONS
+━━━━━━━━━━━━━━━━━━━━
+• Classic : des dossiers bien rangés et votre journée en un coup d'œil
+• Daybook : votre journée comme une page, avec l'heure, les tâches et le temps d'écran
+• Essential : un launcher texte sans icônes, juste l'heure et quelques apps
+• Glow : du verre dépoli et des couleurs qui suivent votre journée
+• Liquid Glass : un accueil en verre transparent qui flotte sur votre fond d'écran
+• 47 thèmes qui sont de vrais nouveaux accueils, 37 fonds d'écran et des packs d'icônes
+• Un launcher minimaliste peut être beau
+
+━━━━━━━━━━━━━━━━━━━━
+TOUTES VOS CONVERSATIONS DANS UNE BOÎTE
+━━━━━━━━━━━━━━━━━━━━
+• Lisez et répondez à vos messageries dans une liste calme et sans distraction, sans ouvrir chaque app
+• Balayez pour supprimer, filtrez par app
+• Les messages restent sur votre téléphone
+
+━━━━━━━━━━━━━━━━━━━━
+MODE FOCUS, LIMITES D'APPS ET PAUSES CONSCIENTES
+━━━━━━━━━━━━━━━━━━━━
+• Mode focus : seules les apps que vous choisissez restent utilisables
+• Limites quotidiennes : un arrêt en douceur quand le temps du jour est écoulé
+• Ouverture consciente : choisissez une raison avant qu'une app distrayante s'ouvre
+• Pause scroll : une respiration calme quand vous rouvrez sans cesse une app
+
+━━━━━━━━━━━━━━━━━━━━
+DÉTOX DIGITALE AVEC LES MODES ET LE NIVEAU DE GRIS
+━━━━━━━━━━━━━━━━━━━━
+• Modes : un accueil différent pour chaque moment de la journée, à la main ou programmé
+• Les soirées en niveaux de gris rendent le téléphone moins tentant avant de dormir, une détox digitale douce chaque soir
+• Résumé calme : les notifications attendent les heures que vous choisissez
+• Conduite : de grandes commandes et des notifications discrètes quand votre voiture se connecte
+
+━━━━━━━━━━━━━━━━━━━━
+VOYEZ OÙ PASSE VOTRE TEMPS D'ÉCRAN
+━━━━━━━━━━━━━━━━━━━━
+• Score de focus : aujourd'hui comparé à votre journée habituelle
+• Votre semaine : temps d'écran, déverrouillages, nuits tardives et votre journée la plus calme, en mots simples
+• Calculé sur votre téléphone, jamais envoyé
+
+━━━━━━━━━━━━━━━━━━━━
+UN LAUNCHER MINIMALISTE SANS DISTRACTION QUI FAIT TOUT
+━━━━━━━━━━━━━━━━━━━━
+• Défilement par lettres de A à Z, et toutes les apps d'un simple glissement
+• Une seule recherche pour les apps, les contacts et le web, avec calculatrice
+• Widgets : météo, agenda, tâches, notes, habitudes, minuteur de focus et tout widget Android
+• Cadrans, polices, couleurs et icônes monochromes
+
+Envie du calme d'un dumbphone mais besoin des cartes, de la banque et des messages ? Le mode Essential vous donne un téléphone minimaliste avec seulement les apps que vous choisissez.
+
+━━━━━━━━━━━━━━━━━━━━
+GRATUIT, AVEC PREMIUM À ESSAYER
+━━━━━━━━━━━━━━━━━━━━
+Minimalista et l'accueil Classic sont gratuits. Chaque nouvelle installation reçoit 7 jours de Premium : sans carte, rien à résilier. Premium ajoute les autres accueils, thèmes, fonds d'écran, la Boîte de réception, les programmes des modes, les outils de focus, les limites d'apps, le Résumé calme et la Conduite. Choisissez un abonnement annuel ou un achat unique à vie.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVÉ PAR CONCEPTION
+━━━━━━━━━━━━━━━━━━━━
+Pas de compte, pas de pub, pas de serveurs à nous. Vos conversations, notes, contacts et temps d'écran ne quittent jamais votre téléphone. La météo vient d'Open-Meteo. Des rapports de plantage anonymes et des statistiques d'utilisation nous aident à progresser, et vous pouvez désactiver les statistiques. Chaque autorisation est facultative et liée à une seule fonction. Revenez à votre ancien launcher quand vous voulez.
+
+Téléchargez Minimalista, le launcher minimaliste pour moins de temps d'écran et plus de détox digitale, à commencer par votre écran d'accueil.
+
+Disponible en 19 langues.
+
+
+===== hi-IN =====
+TITLE:
+Minimalista: Focus Launcher
+
+SHORT DESCRIPTION:
+स्क्रीन टाइम कम करने वाला मिनिमलिस्ट लॉन्चर: फ़ोकस मोड, ऐप लिमिट और एक इनबॉक्स
+
+FULL DESCRIPTION:
+Minimalista एक मिनिमलिस्ट लॉन्चर है जो सुंदर होम स्क्रीन छोड़े बिना स्क्रीन टाइम कम करने और बेमतलब स्क्रॉलिंग रोकने में मदद करता है। पाँच शांत होम, फ़ोकस मोड, ऐप लिमिट और आपकी सभी चैट एक शांत इनबॉक्स में।
+
+━━━━━━━━━━━━━━━━━━━━
+एक मिनिमलिस्ट होम स्क्रीन, पाँच तरह से
+━━━━━━━━━━━━━━━━━━━━
+• Classic: व्यवस्थित फ़ोल्डर और एक नज़र में आपका दिन
+• Daybook: आपका दिन एक पन्ने की तरह, समय, काम और स्क्रीन टाइम के साथ
+• Essential: बिना आइकन वाला टेक्स्ट लॉन्चर, बस समय और कुछ ऐप
+• Glow: फ्रॉस्टेड ग्लास और आपके दिन के साथ बदलते रंग
+• Liquid Glass: वॉलपेपर पर तैरता साफ़, कांच जैसा होम
+• 47 थीम जो पूरी तरह नए होम डिज़ाइन हैं, 37 वॉलपेपर और आइकन पैक
+• मिनिमलिस्ट लॉन्चर भी सुंदर हो सकता है: अपना लुक कभी भी बदलें
+
+━━━━━━━━━━━━━━━━━━━━
+सभी चैट एक इनबॉक्स में
+━━━━━━━━━━━━━━━━━━━━
+• हर ऐप और उसकी फ़ीड खोले बिना, अपनी मैसेंजर चैट एक शांत, बिना भटकाव वाली सूची में पढ़ें और जवाब दें
+• हटाने के लिए स्वाइप करें, ऐप के हिसाब से फ़िल्टर करें
+• मैसेज आपके फ़ोन पर ही रहते हैं
+
+━━━━━━━━━━━━━━━━━━━━
+फ़ोकस मोड, ऐप लिमिट और सजग ठहराव
+━━━━━━━━━━━━━━━━━━━━
+• फ़ोकस मोड: सिर्फ़ आपके चुने ऐप ही चलते हैं
+• रोज़ की ऐप लिमिट: आज का समय पूरा होने पर एक नरम रोक
+• सजग ओपन: भटकाने वाला ऐप खुलने से पहले कारण चुनें
+• स्क्रॉल ब्रेक: बार-बार ऐप खोलने पर एक शांत साँस
+
+━━━━━━━━━━━━━━━━━━━━
+मोड और ग्रेस्केल के साथ डिजिटल डिटॉक्स
+━━━━━━━━━━━━━━━━━━━━
+• मोड: दिन के हर हिस्से के लिए अलग होम, खुद चुनें या शेड्यूल करें
+• ग्रेस्केल शामें सोने से पहले फ़ोन को कम लुभावना बनाती हैं, हर रात एक हल्का डिजिटल डिटॉक्स
+• शांत डाइजेस्ट: नोटिफ़िकेशन आपके चुने समय का इंतज़ार करते हैं
+• ड्राइविंग: कार से जुड़ने पर बड़े कंट्रोल और शांत नोटिफ़िकेशन
+
+━━━━━━━━━━━━━━━━━━━━
+देखें आपका स्क्रीन टाइम कहाँ जाता है
+━━━━━━━━━━━━━━━━━━━━
+• फ़ोकस स्कोर: आज की तुलना आपके सामान्य दिन से
+• आपका हफ़्ता: स्क्रीन टाइम, अनलॉक, देर रातें और आपका सबसे शांत दिन, आसान शब्दों में
+• आपके फ़ोन पर ही गणना, कभी अपलोड नहीं
+
+━━━━━━━━━━━━━━━━━━━━
+बिना भटकाव वाला मिनिमलिस्ट लॉन्चर जो सब कुछ करता है
+━━━━━━━━━━━━━━━━━━━━
+• A से Z अक्षर स्क्रॉल, और ऊपर स्वाइप करते ही हर ऐप
+• ऐप, संपर्क और वेब के लिए एक सर्च, कैलकुलेटर के साथ
+• विजेट: मौसम, कैलेंडर, काम, नोट्स, आदतें, फ़ोकस टाइमर और कोई भी Android विजेट
+• घड़ी के डिज़ाइन, फ़ॉन्ट, रंग और मोनोक्रोम आइकन
+
+डंब फ़ोन जैसी शांति चाहिए, पर मैप, बैंकिंग और चैट भी ज़रूरी हैं? Essential मोड आपको सिर्फ़ चुने हुए ऐप वाला मिनिमलिस्ट फ़ोन देता है।
+
+━━━━━━━━━━━━━━━━━━━━
+मुफ़्त, आज़माने के लिए Premium के साथ
+━━━━━━━━━━━━━━━━━━━━
+Minimalista और Classic होम मुफ़्त हैं। हर नए इंस्टॉल को 7 दिन का Premium मिलता है: न कार्ड, न कुछ रद्द करना। Premium में बाकी होम, थीम, वॉलपेपर, इनबॉक्स, मोड शेड्यूल, फ़ोकस टूल, ऐप लिमिट, शांत डाइजेस्ट और ड्राइविंग जुड़ते हैं। सालाना प्लान या एक बार की लाइफ़टाइम ख़रीद चुनें।
+
+━━━━━━━━━━━━━━━━━━━━
+डिज़ाइन से ही निजी
+━━━━━━━━━━━━━━━━━━━━
+न अकाउंट, न विज्ञापन, न हमारे अपने सर्वर। आपकी चैट, नोट्स, संपर्क और स्क्रीन टाइम कभी आपका फ़ोन नहीं छोड़ते। मौसम Open-Meteo से आता है। गुमनाम क्रैश रिपोर्ट और उपयोग गिनती हमें बेहतर बनाने में मदद करती हैं, और उपयोग गिनती आप बंद कर सकते हैं। हर अनुमति वैकल्पिक है और एक फ़ीचर से जुड़ी है। कभी भी अपने पुराने लॉन्चर पर लौटें।
+
+Minimalista डाउनलोड करें, कम स्क्रीन टाइम और ज़्यादा डिजिटल डिटॉक्स वाला मिनिमलिस्ट लॉन्चर, आपकी होम स्क्रीन से शुरू।
+
+19 भाषाओं में उपलब्ध।
+
+
+===== id =====
+TITLE:
+Minimalista: Launcher Fokus
+
+SHORT DESCRIPTION:
+Launcher minimalis untuk mengurangi screen time: mode fokus, batas aplikasi
+
+FULL DESCRIPTION:
+Minimalista adalah launcher minimalis yang membantu mengurangi screen time dan berhenti scrolling tanpa sadar, tanpa mengorbankan layar utama yang indah. Lima beranda tenang, mode fokus, batas aplikasi, dan semua obrolan dalam satu kotak masuk yang tenang.
+
+━━━━━━━━━━━━━━━━━━━━
+LAYAR UTAMA MINIMALIS, LIMA GAYA
+━━━━━━━━━━━━━━━━━━━━
+• Classic: folder rapi dan harimu sekilas
+• Daybook: harimu sebagai halaman, dengan waktu, tugas, dan screen time
+• Essential: launcher teks tanpa ikon, hanya jam dan beberapa aplikasi
+• Glow: kaca buram dan warna yang mengikuti harimu
+• Liquid Glass: beranda kaca bening yang melayang di atas wallpaper
+• 47 tema berupa desain beranda baru, 37 wallpaper, dan paket ikon
+• Launcher minimalis tetap bisa indah: ganti tampilan kapan saja
+
+━━━━━━━━━━━━━━━━━━━━
+SEMUA OBROLAN DI SATU KOTAK MASUK
+━━━━━━━━━━━━━━━━━━━━
+• Baca dan balas obrolan messenger dalam satu daftar tenang tanpa distraksi, tanpa membuka tiap aplikasi dan feed-nya
+• Geser untuk menghapus, filter per aplikasi
+• Pesan tetap di ponselmu
+
+━━━━━━━━━━━━━━━━━━━━
+MODE FOKUS, BATAS APLIKASI, DAN JEDA SADAR
+━━━━━━━━━━━━━━━━━━━━
+• Mode fokus: hanya aplikasi pilihanmu yang bisa dipakai
+• Batas harian aplikasi: berhenti dengan lembut saat waktu hari ini habis
+• Buka dengan sadar: pilih alasan sebelum aplikasi pengganggu terbuka
+• Jeda scroll: tarikan napas tenang saat kamu terus membuka ulang aplikasi
+
+━━━━━━━━━━━━━━━━━━━━
+DIGITAL DETOX DENGAN MODE DAN GRAYSCALE
+━━━━━━━━━━━━━━━━━━━━
+• Mode: beranda berbeda untuk tiap bagian hari, manual atau terjadwal
+• Malam grayscale membuat ponsel kurang menggoda sebelum tidur, digital detox lembut setiap malam
+• Ringkasan tenang: notifikasi menunggu waktu yang kamu pilih
+• Berkendara: kontrol besar dan notifikasi senyap saat mobil terhubung
+
+━━━━━━━━━━━━━━━━━━━━
+LIHAT KE MANA SCREEN TIME-MU PERGI
+━━━━━━━━━━━━━━━━━━━━
+• Skor Fokus: hari ini dibandingkan hari biasamu
+• Minggumu: screen time, buka kunci, begadang, dan hari paling tenang, dengan kata-kata jelas
+• Dihitung di ponselmu, tidak pernah diunggah
+
+━━━━━━━━━━━━━━━━━━━━
+LAUNCHER MINIMALIS BEBAS DISTRAKSI YANG TETAP LENGKAP
+━━━━━━━━━━━━━━━━━━━━
+• Scroll huruf A sampai Z, dan semua aplikasi sekali geser ke atas
+• Satu pencarian untuk aplikasi, kontak, dan web, dengan kalkulator
+• Widget: cuaca, kalender, tugas, catatan, kebiasaan, timer fokus, dan widget Android apa pun
+• Tampilan jam, font, warna, dan ikon monokrom
+
+Ingin ketenangan dumb phone tapi tetap butuh peta, bank, dan chat? Mode Essential memberimu ponsel minimalis dengan aplikasi pilihanmu saja.
+
+━━━━━━━━━━━━━━━━━━━━
+GRATIS, DENGAN PREMIUM UNTUK DICOBA
+━━━━━━━━━━━━━━━━━━━━
+Minimalista dan beranda Classic gratis. Setiap instalasi baru mendapat 7 hari Premium: tanpa kartu, tidak ada yang perlu dibatalkan. Premium menambahkan beranda lain, tema, wallpaper, Kotak masuk, jadwal mode, alat fokus, batas aplikasi, Ringkasan tenang, dan Berkendara. Pilih paket tahunan atau pembelian seumur hidup sekali bayar.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVAT SEJAK AWAL
+━━━━━━━━━━━━━━━━━━━━
+Tanpa akun, tanpa iklan, tanpa server milik kami. Obrolan, catatan, kontak, dan screen time-mu tidak pernah meninggalkan ponsel. Cuaca dari Open-Meteo. Laporan crash anonim dan hitungan penggunaan membantu kami berkembang, dan kamu bisa mematikan hitungan penggunaan. Setiap izin opsional dan terkait satu fitur. Kembali ke launcher lamamu kapan saja.
+
+Unduh Minimalista, launcher minimalis untuk screen time lebih sedikit dan digital detox lebih banyak, dimulai dari layar utamamu.
+
+Tersedia dalam 19 bahasa.
+
+
+===== it-IT =====
+TITLE:
+Minimalista: Launcher Focus
+
+SHORT DESCRIPTION:
+Launcher minimalista per ridurre il tempo di utilizzo: modalità focus e limiti
+
+FULL DESCRIPTION:
+Minimalista è un launcher minimalista che ti aiuta a ridurre il tempo di utilizzo e a smettere di scorrere senza pensarci, senza rinunciare a una home bella. Cinque home tranquille, modalità focus, limiti per le app e tutte le chat in un'unica inbox tranquilla.
+
+━━━━━━━━━━━━━━━━━━━━
+UNA HOME MINIMALISTA, IN CINQUE MODI
+━━━━━━━━━━━━━━━━━━━━
+• Classic: cartelle ordinate e la tua giornata a colpo d'occhio
+• Daybook: la tua giornata come una pagina, con ora, attività e tempo di utilizzo
+• Essential: un launcher di solo testo senza icone, solo l'ora e poche app
+• Glow: vetro smerigliato e colori che seguono la tua giornata
+• Liquid Glass: una home di vetro trasparente che fluttua sullo sfondo
+• 47 temi che sono home completamente nuove, 37 sfondi e pacchetti di icone
+• Un launcher minimalista può essere bello: cambia stile quando vuoi
+
+━━━━━━━━━━━━━━━━━━━━
+TUTTE LE CHAT IN UN'UNICA INBOX
+━━━━━━━━━━━━━━━━━━━━
+• Leggi e rispondi alle chat di messaggistica in un'unica lista tranquilla e senza distrazioni, senza aprire ogni app e i suoi feed
+• Scorri per eliminare, filtra per app
+• I messaggi restano sul tuo telefono
+
+━━━━━━━━━━━━━━━━━━━━
+MODALITÀ FOCUS, LIMITI PER LE APP E PAUSE CONSAPEVOLI
+━━━━━━━━━━━━━━━━━━━━
+• Modalità focus: restano utilizzabili solo le app che scegli
+• Limiti giornalieri: uno stop gentile quando il tempo di oggi per un'app è finito
+• Apertura consapevole: scegli un motivo prima che parta un'app che distrae
+• Pausa scroll: un respiro calmo quando continui a riaprire un'app
+
+━━━━━━━━━━━━━━━━━━━━
+DIGITAL DETOX CON MODALITÀ E SCALA DI GRIGI
+━━━━━━━━━━━━━━━━━━━━
+• Modalità: una home diversa per ogni parte della giornata, a mano o programmata
+• Le sere in scala di grigi rendono il telefono meno invitante prima di dormire, un digital detox gentile ogni sera
+• Riepilogo calmo: le notifiche aspettano gli orari che scegli
+• Guida: comandi grandi e notifiche silenziose quando l'auto si collega
+
+━━━━━━━━━━━━━━━━━━━━
+SCOPRI DOVE VA IL TUO TEMPO DI UTILIZZO
+━━━━━━━━━━━━━━━━━━━━
+• Punteggio focus: oggi rispetto alla tua giornata tipica
+• La tua settimana: tempo di utilizzo, sblocchi, notti tarde e il giorno più tranquillo, in parole semplici
+• Calcolato sul telefono, mai caricato
+
+━━━━━━━━━━━━━━━━━━━━
+UN LAUNCHER MINIMALISTA SENZA DISTRAZIONI CHE FA TUTTO
+━━━━━━━━━━━━━━━━━━━━
+• Scorrimento per lettere dalla A alla Z, e tutte le app con uno swipe verso l'alto
+• Un'unica ricerca per app, contatti e web, con calcolatrice
+• Widget: meteo, calendario, attività, note, abitudini, timer focus e qualsiasi widget Android
+• Quadranti, font, colori e icone monocromatiche
+
+Vuoi la calma di un dumb phone ma ti servono mappe, banca e chat? La modalità Essential ti dà un telefono minimalista con solo le app che scegli.
+
+━━━━━━━━━━━━━━━━━━━━
+GRATIS, CON PREMIUM DA PROVARE
+━━━━━━━━━━━━━━━━━━━━
+Minimalista e la home Classic sono gratis. Ogni nuova installazione ha 7 giorni di Premium: nessuna carta, niente da annullare. Premium aggiunge le altre home, temi, sfondi, Inbox, programmazione delle modalità, strumenti focus, limiti per le app, Riepilogo calmo e Guida. Scegli un piano annuale o un acquisto unico a vita.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVATO PER SCELTA
+━━━━━━━━━━━━━━━━━━━━
+Niente account, niente pubblicità, nessun server nostro. Chat, note, contatti e tempo di utilizzo non lasciano mai il tuo telefono. Il meteo arriva da Open-Meteo. Report anonimi sui crash e conteggi di utilizzo ci aiutano a migliorare, e puoi disattivare i conteggi di utilizzo. Ogni permesso è facoltativo e legato a una sola funzione. Torna al tuo vecchio launcher quando vuoi.
+
+Scarica Minimalista, il launcher minimalista per meno tempo davanti allo schermo e più digital detox, a partire dalla tua home.
+
+Disponibile in 19 lingue.
+
+
+===== ja-JP =====
+TITLE:
+Minimalista: シンプルなランチャー
+
+SHORT DESCRIPTION:
+スクリーンタイムを減らすミニマルなランチャー。集中モード、アプリ制限、受信トレイ
+
+FULL DESCRIPTION:
+Minimalistaは、美しいホーム画面はそのままに、スクリーンタイムを減らし、なんとなくのスクロールをやめるためのミニマルなランチャーです。落ち着いた5つのホーム、集中モード、アプリ制限、そしてすべてのチャットを1つの静かな受信トレイに。
+
+━━━━━━━━━━━━━━━━━━━━
+ミニマルなホーム画面を5つのスタイルで
+━━━━━━━━━━━━━━━━━━━━
+• Classic：整ったフォルダと、ひと目でわかる1日
+• Daybook：時刻、タスク、スクリーンタイムを1ページにまとめた1日
+• Essential：アイコンのないテキストランチャー。時刻といくつかのアプリだけ
+• Glow：すりガラスと、1日に合わせて変わる色
+• Liquid Glass：壁紙の上に浮かぶ、透明なガラスのホーム
+• まったく新しいホームデザインの47テーマ、37の壁紙、アイコンパック
+• ミニマルなランチャーも美しくなれる：いつでも見た目を変更
+
+━━━━━━━━━━━━━━━━━━━━
+すべてのチャットを1つの受信トレイに
+━━━━━━━━━━━━━━━━━━━━
+• 各アプリやフィードを開かずに、メッセンジャーのチャットを1つの落ち着いたリストで読んで返信
+• スワイプで削除、アプリごとに絞り込み
+• メッセージはスマホの中だけに保存
+
+━━━━━━━━━━━━━━━━━━━━
+集中モード、アプリ制限、意識的なひと息
+━━━━━━━━━━━━━━━━━━━━
+• 集中モード：選んだアプリだけが使える
+• 1日のアプリ制限：今日の時間を使い切ったら、やさしくストップ
+• 意識して開く：気が散るアプリを開く前に理由を選ぶ
+• スクロール休憩：何度もアプリを開き直すときに、静かなひと呼吸
+
+━━━━━━━━━━━━━━━━━━━━
+モードとグレースケールでデジタルデトックス
+━━━━━━━━━━━━━━━━━━━━
+• モード：1日の時間帯ごとに違うホーム。手動またはスケジュールで
+• 夜のグレースケールで寝る前のスマホを控えめに。毎晩のやさしいデジタルデトックス
+• 静かなダイジェスト：通知は選んだ時間までお待ち
+• 運転：車につながると大きな操作ボタンと静かな通知に
+
+━━━━━━━━━━━━━━━━━━━━
+スクリーンタイムの行き先がわかる
+━━━━━━━━━━━━━━━━━━━━
+• 集中スコア：今日をいつもの1日と比較
+• あなたの1週間：スクリーンタイム、ロック解除、夜更かし、いちばん穏やかだった日をわかりやすい言葉で
+• スマホ上で計算、アップロードは一切なし
+
+━━━━━━━━━━━━━━━━━━━━
+気が散らないのに何でもできるミニマルなランチャー
+━━━━━━━━━━━━━━━━━━━━
+• AからZの文字スクロール、上スワイプですべてのアプリ
+• アプリ、連絡先、ウェブを1つの検索で。電卓つき
+• ウィジェット：天気、カレンダー、タスク、メモ、習慣、集中タイマー、あらゆるAndroidウィジェット
+• 時計デザイン、フォント、色、モノクロアイコン
+
+ダムフォンのような静けさがほしい、でも地図や銀行やチャットは必要？ Essentialモードなら、選んだアプリだけのミニマルなスマホになります。
+
+━━━━━━━━━━━━━━━━━━━━
+無料。Premiumもお試しできます
+━━━━━━━━━━━━━━━━━━━━
+MinimalistaとClassicホームは無料です。新しくインストールすると7日間Premiumを利用できます。カード不要、解約の手続きもありません。Premiumでは、ほかのホーム、テーマ、壁紙、受信トレイ、モードのスケジュール、集中ツール、アプリ制限、静かなダイジェスト、運転が使えます。年間プランか、1回限りの買い切りを選べます。
+
+━━━━━━━━━━━━━━━━━━━━
+プライバシーを第一に
+━━━━━━━━━━━━━━━━━━━━
+アカウントなし、広告なし、自社サーバーなし。チャット、メモ、連絡先、スクリーンタイムがスマホの外に出ることはありません。天気はOpen-Meteoから取得します。匿名のクラッシュレポートと利用回数は改善に役立てており、利用回数はオフにできます。すべての権限は任意で、1つの機能にだけ使われます。いつでも元のランチャーに戻せます。
+
+Minimalistaをダウンロードして、ホーム画面からスクリーンタイムを減らし、デジタルデトックスを始めましょう。
+
+19の言語に対応。
+
+
+===== ko-KR =====
+TITLE:
+Minimalista: 미니멀 런처
+
+SHORT DESCRIPTION:
+스크린 타임을 줄이는 미니멀 런처: 집중 모드, 앱 사용 제한, 통합 받은편지함
+
+FULL DESCRIPTION:
+Minimalista는 아름다운 홈 화면은 그대로 두고 스크린 타임을 줄이고 무심코 하는 스크롤을 멈추도록 돕는 미니멀 런처입니다. 차분한 홈 5가지, 집중 모드, 앱 사용 제한, 그리고 모든 채팅을 하나의 조용한 받은편지함에.
+
+━━━━━━━━━━━━━━━━━━━━
+미니멀 홈 화면, 다섯 가지 방식
+━━━━━━━━━━━━━━━━━━━━
+• Classic: 깔끔한 폴더와 한눈에 보는 하루
+• Daybook: 시간, 할 일, 스크린 타임을 담은 한 페이지의 하루
+• Essential: 아이콘 없는 텍스트 런처, 시간과 몇 개의 앱만
+• Glow: 반투명 유리와 하루를 따라 바뀌는 색
+• Liquid Glass: 배경화면 위에 떠 있는 투명한 유리 홈
+• 완전히 새로운 홈 디자인인 테마 47개, 배경화면 37개, 아이콘 팩
+• 미니멀 런처도 아름다울 수 있어요: 언제든 스타일 변경
+
+━━━━━━━━━━━━━━━━━━━━
+모든 채팅을 하나의 받은편지함에
+━━━━━━━━━━━━━━━━━━━━
+• 앱과 피드를 하나하나 열지 않고, 메신저 채팅을 차분하고 방해 없는 목록 하나에서 읽고 답장
+• 밀어서 삭제, 앱별로 필터
+• 메시지는 휴대폰에만 저장
+
+━━━━━━━━━━━━━━━━━━━━
+집중 모드, 앱 사용 제한, 의식적인 쉼
+━━━━━━━━━━━━━━━━━━━━
+• 집중 모드: 선택한 앱만 사용 가능
+• 하루 앱 사용 제한: 오늘 시간이 다 되면 부드럽게 멈춤
+• 의식적으로 열기: 산만한 앱이 열리기 전에 이유 선택
+• 스크롤 휴식: 앱을 계속 다시 열 때 차분한 숨 한 번
+
+━━━━━━━━━━━━━━━━━━━━
+모드와 흑백 화면으로 디지털 디톡스
+━━━━━━━━━━━━━━━━━━━━
+• 모드: 하루의 시간대마다 다른 홈, 직접 또는 일정으로
+• 저녁의 흑백 화면으로 잠들기 전 휴대폰이 덜 끌리게, 매일 밤 부드러운 디지털 디톡스
+• 차분한 요약: 알림은 정한 시간까지 대기
+• 운전: 차와 연결되면 큰 버튼과 조용한 알림
+
+━━━━━━━━━━━━━━━━━━━━
+스크린 타임이 어디로 가는지 확인
+━━━━━━━━━━━━━━━━━━━━
+• 집중 점수: 오늘을 평소와 비교
+• 나의 한 주: 스크린 타임, 잠금 해제, 늦은 밤, 가장 차분했던 날을 쉬운 말로
+• 휴대폰에서 계산, 업로드 없음
+
+━━━━━━━━━━━━━━━━━━━━
+방해 없는 미니멀 런처, 그래도 모든 걸 해냅니다
+━━━━━━━━━━━━━━━━━━━━
+• A부터 Z까지 글자 스크롤, 위로 밀면 모든 앱
+• 앱, 연락처, 웹을 한 번에 검색, 계산기 포함
+• 위젯: 날씨, 캘린더, 할 일, 메모, 습관, 집중 타이머, 모든 Android 위젯
+• 시계 디자인, 글꼴, 색상, 단색 아이콘
+
+덤폰의 고요함은 원하지만 지도, 은행, 채팅은 필요하신가요? Essential 모드는 선택한 앱만 있는 미니멀 폰을 만들어 줍니다.
+
+━━━━━━━━━━━━━━━━━━━━
+무료, Premium은 체험 가능
+━━━━━━━━━━━━━━━━━━━━
+Minimalista와 Classic 홈은 무료입니다. 새로 설치하면 Premium 7일이 제공됩니다: 카드 불필요, 해지할 것도 없음. Premium에는 다른 홈, 테마, 배경화면, 받은편지함, 모드 일정, 집중 도구, 앱 사용 제한, 차분한 요약, 운전이 포함됩니다. 연간 플랜 또는 평생 1회 구매 중에서 선택하세요.
+
+━━━━━━━━━━━━━━━━━━━━
+처음부터 프라이빗하게
+━━━━━━━━━━━━━━━━━━━━
+계정 없음, 광고 없음, 자체 서버 없음. 채팅, 메모, 연락처, 스크린 타임은 절대 휴대폰을 떠나지 않습니다. 날씨는 Open-Meteo에서 가져옵니다. 익명 오류 보고와 사용 횟수는 개선에 쓰이며, 사용 횟수는 끌 수 있습니다. 모든 권한은 선택 사항이며 기능 하나에만 연결됩니다. 언제든 이전 런처로 돌아갈 수 있습니다.
+
+Minimalista를 다운로드하고, 홈 화면부터 스크린 타임은 줄이고 디지털 디톡스는 늘려 보세요.
+
+19개 언어 지원.
+
+
+===== nl-NL =====
+TITLE:
+Minimalista: Focus Launcher
+
+SHORT DESCRIPTION:
+Minimalistische launcher: minder schermtijd, focusmodus, app-limieten en inbox
+
+FULL DESCRIPTION:
+Minimalista is een minimalistische launcher die je helpt schermtijd te verminderen en gedachteloos scrollen te stoppen, zonder een mooi startscherm op te geven. Vijf rustige startschermen, focusmodus, app-limieten en al je chats in één rustige inbox.
+
+━━━━━━━━━━━━━━━━━━━━
+EEN MINIMALISTISCH STARTSCHERM, OP VIJF MANIEREN
+━━━━━━━━━━━━━━━━━━━━
+• Classic: nette mappen en je dag in één oogopslag
+• Daybook: je dag als een pagina, met tijd, taken en schermtijd
+• Essential: een tekstlauncher zonder iconen, alleen de tijd en een paar apps
+• Glow: matglas en kleuren die je dag volgen
+• Liquid Glass: een helder glazen startscherm dat over je achtergrond zweeft
+• 47 thema's die compleet nieuwe ontwerpen zijn, 37 achtergronden en icoonpakketten
+• Een minimalistische launcher mag mooi zijn: verander je stijl wanneer je wilt
+
+━━━━━━━━━━━━━━━━━━━━
+AL JE CHATS IN ÉÉN INBOX
+━━━━━━━━━━━━━━━━━━━━
+• Lees en beantwoord je messengerchats in één rustige lijst zonder afleiding, zonder elke app en zijn feeds te openen
+• Veeg om te verwijderen, filter per app
+• Berichten blijven op je telefoon
+
+━━━━━━━━━━━━━━━━━━━━
+FOCUSMODUS, APP-LIMIETEN EN BEWUSTE PAUZES
+━━━━━━━━━━━━━━━━━━━━
+• Focusmodus: alleen de apps die jij kiest blijven bruikbaar
+• Dagelijkse app-limieten: een zachte stop als de tijd voor vandaag op is
+• Bewust openen: kies een reden voordat een afleidende app start
+• Scrollpauze: een rustige ademhaling als je een app steeds opnieuw opent
+
+━━━━━━━━━━━━━━━━━━━━
+DIGITAL DETOX MET MODI EN GRIJSTINTEN
+━━━━━━━━━━━━━━━━━━━━
+• Modi: een ander startscherm voor elk deel van je dag, met de hand of op schema
+• Avonden in grijstinten maken je telefoon minder verleidelijk voor het slapen, elke avond een zachte digital detox
+• Rustig overzicht: meldingen wachten tot de tijden die jij kiest
+• Rijden: grote knoppen en stille meldingen als je auto verbindt
+
+━━━━━━━━━━━━━━━━━━━━
+ZIE WAAR JE SCHERMTIJD HEEN GAAT
+━━━━━━━━━━━━━━━━━━━━
+• Focusscore: vandaag vergeleken met je gewone dag
+• Jouw week: schermtijd, ontgrendelingen, late avonden en je rustigste dag, in gewone woorden
+• Berekend op je telefoon, nooit geüpload
+
+━━━━━━━━━━━━━━━━━━━━
+EEN MINIMALISTISCHE LAUNCHER ZONDER AFLEIDING DIE ALLES KAN
+━━━━━━━━━━━━━━━━━━━━
+• Letterscroll van A tot Z, en elke app met één veeg omhoog
+• Eén zoekbalk voor apps, contacten en het web, met rekenmachine
+• Widgets: weer, agenda, taken, notities, gewoonten, focustimer en elke Android-widget
+• Wijzerplaten, lettertypen, kleuren en monochrome iconen
+
+Wil je de rust van een dumbphone maar heb je kaarten, bankieren en chat nodig? Essential-modus geeft je een minimalistische telefoon met alleen de apps die jij kiest.
+
+━━━━━━━━━━━━━━━━━━━━
+GRATIS, MET PREMIUM OM TE PROBEREN
+━━━━━━━━━━━━━━━━━━━━
+Minimalista en het Classic-startscherm zijn gratis. Elke nieuwe installatie krijgt 7 dagen Premium: geen kaart, niets op te zeggen. Premium voegt de andere startschermen, thema's, achtergronden, Inbox, schema's voor modi, focustools, app-limieten, Rustig overzicht en Rijden toe. Kies een jaarabonnement of een eenmalige aankoop voor altijd.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVÉ VANAF HET BEGIN
+━━━━━━━━━━━━━━━━━━━━
+Geen accounts, geen advertenties, geen eigen servers. Je chats, notities, contacten en schermtijd verlaten nooit je telefoon. Het weer komt van Open-Meteo. Anonieme crashrapporten en gebruikstellingen helpen ons verbeteren, en je kunt de gebruikstellingen uitzetten. Elke toestemming is optioneel en hoort bij één functie. Ga wanneer je wilt terug naar je oude launcher.
+
+Download Minimalista, de minimalistische launcher voor minder schermtijd en meer digital detox, te beginnen bij je startscherm.
+
+Beschikbaar in 19 talen.
+
+
+===== pl-PL =====
+TITLE:
+Minimalista: Launcher Focus
+
+SHORT DESCRIPTION:
+Minimalistyczny launcher: mniej czasu przed ekranem, tryb skupienia, limity
+
+FULL DESCRIPTION:
+Minimalista to minimalistyczny launcher, który pomaga ograniczyć czas przed ekranem i przestać bezmyślnie scrollować, bez rezygnacji z pięknego ekranu głównego. Pięć spokojnych ekranów, tryb skupienia, limity aplikacji i wszystkie czaty w jednej spokojnej skrzynce.
+
+━━━━━━━━━━━━━━━━━━━━
+MINIMALISTYCZNY EKRAN GŁÓWNY NA PIĘĆ SPOSOBÓW
+━━━━━━━━━━━━━━━━━━━━
+• Classic: uporządkowane foldery i cały dzień w jednym spojrzeniu
+• Daybook: twój dzień jako strona, z godziną, zadaniami i czasem przed ekranem
+• Essential: tekstowy launcher bez ikon, tylko godzina i kilka aplikacji
+• Glow: matowe szkło i kolory, które podążają za twoim dniem
+• Liquid Glass: przejrzysty, szklany ekran unoszący się nad tapetą
+• 47 motywów, które są zupełnie nowymi ekranami, 37 tapety i pakiety ikon
+• Minimalistyczny launcher może być piękny: zmieniaj wygląd, kiedy chcesz
+
+━━━━━━━━━━━━━━━━━━━━
+WSZYSTKIE CZATY W JEDNEJ SKRZYNCE
+━━━━━━━━━━━━━━━━━━━━
+• Czytaj i odpowiadaj na czaty z komunikatorów na jednej spokojnej liście bez rozpraszaczy, bez otwierania każdej aplikacji i jej feedów
+• Przesuń, by usunąć, filtruj według aplikacji
+• Wiadomości zostają na twoim telefonie
+
+━━━━━━━━━━━━━━━━━━━━
+TRYB SKUPIENIA, LIMITY APLIKACJI I ŚWIADOME PRZERWY
+━━━━━━━━━━━━━━━━━━━━
+• Tryb skupienia: działają tylko wybrane przez ciebie aplikacje
+• Dzienne limity aplikacji: łagodny stop, gdy dzisiejszy czas się skończy
+• Świadome otwieranie: wybierz powód, zanim uruchomi się rozpraszająca aplikacja
+• Przerwa od scrollowania: spokojny oddech, gdy ciągle otwierasz aplikację
+
+━━━━━━━━━━━━━━━━━━━━
+CYFROWY DETOKS Z TRYBAMI I SKALĄ SZAROŚCI
+━━━━━━━━━━━━━━━━━━━━
+• Tryby: inny ekran na każdą porę dnia, ręcznie lub według harmonogramu
+• Wieczory w skali szarości sprawiają, że telefon mniej kusi przed snem, łagodny cyfrowy detoks co wieczór
+• Spokojne podsumowanie: powiadomienia czekają na wybrane godziny
+• Jazda: duże przyciski i ciche powiadomienia, gdy połączy się samochód
+
+━━━━━━━━━━━━━━━━━━━━
+ZOBACZ, GDZIE IDZIE TWÓJ CZAS PRZED EKRANEM
+━━━━━━━━━━━━━━━━━━━━
+• Wynik skupienia: dziś w porównaniu z typowym dniem
+• Twój tydzień: czas przed ekranem, odblokowania, późne noce i najspokojniejszy dzień, prostymi słowami
+• Liczone na telefonie, nigdy nie wysyłane
+
+━━━━━━━━━━━━━━━━━━━━
+MINIMALISTYCZNY LAUNCHER BEZ ROZPRASZACZY, KTÓRY POTRAFI WSZYSTKO
+━━━━━━━━━━━━━━━━━━━━
+• Przewijanie literami od A do Z i wszystkie aplikacje jednym przesunięciem w górę
+• Jedno wyszukiwanie aplikacji, kontaktów i internetu, z kalkulatorem
+• Widżety: pogoda, kalendarz, zadania, notatki, nawyki, minutnik skupienia i dowolny widżet Androida
+• Tarcze zegara, czcionki, kolory i monochromatyczne ikony
+
+Chcesz spokoju dumbphone'a, ale potrzebujesz map, banku i czatu? Tryb Essential daje ci minimalistyczny telefon tylko z wybranymi aplikacjami.
+
+━━━━━━━━━━━━━━━━━━━━
+ZA DARMO, Z PREMIUM DO WYPRÓBOWANIA
+━━━━━━━━━━━━━━━━━━━━
+Minimalista i ekran Classic są darmowe. Każda nowa instalacja dostaje 7 dni Premium: bez karty, nic do anulowania. Premium dodaje pozostałe ekrany, motywy, tapety, Skrzynkę, harmonogramy trybów, narzędzia skupienia, limity aplikacji, Spokojne podsumowanie i Jazdę. Wybierz plan roczny lub jednorazowy zakup na zawsze.
+
+━━━━━━━━━━━━━━━━━━━━
+PRYWATNY Z ZAŁOŻENIA
+━━━━━━━━━━━━━━━━━━━━
+Bez kont, bez reklam, bez własnych serwerów. Twoje czaty, notatki, kontakty i czas przed ekranem nigdy nie opuszczają telefonu. Pogoda pochodzi z Open-Meteo. Anonimowe raporty awarii i liczniki użycia pomagają nam się rozwijać, a liczniki użycia możesz wyłączyć. Każde uprawnienie jest opcjonalne i służy jednej funkcji. Wróć do starego launchera, kiedy chcesz.
+
+Pobierz Minimalista, minimalistyczny launcher na mniej czasu przed ekranem i więcej cyfrowego detoksu, zaczynając od ekranu głównego.
+
+Dostępny w 19 językach.
+
+
+===== pt-BR =====
+TITLE:
+Minimalista: Launcher Minimal
+
+SHORT DESCRIPTION:
+Launcher minimalista para reduzir o tempo de tela: modo foco, limites e inbox
+
+FULL DESCRIPTION:
+Minimalista é um launcher minimalista que ajuda você a reduzir o tempo de tela e parar de rolar sem pensar, sem abrir mão de uma tela inicial bonita. Cinco telas iniciais tranquilas, modo foco, limites de apps e todas as suas conversas em uma caixa de entrada tranquila.
+
+━━━━━━━━━━━━━━━━━━━━
+UMA TELA INICIAL MINIMALISTA, DE CINCO JEITOS
+━━━━━━━━━━━━━━━━━━━━
+• Classic: pastas organizadas e seu dia num relance
+• Daybook: seu dia como uma página, com hora, tarefas e tempo de tela
+• Essential: um launcher de texto sem ícones, só a hora e alguns apps
+• Glow: vidro fosco e cores que acompanham seu dia
+• Liquid Glass: uma tela de vidro transparente que flutua sobre o papel de parede
+• 47 temas que são telas iniciais totalmente novas, 37 papéis de parede e pacotes de ícones
+• Um launcher minimalista também pode ser bonito: mude o visual quando quiser
+
+━━━━━━━━━━━━━━━━━━━━
+TODAS AS CONVERSAS EM UMA CAIXA DE ENTRADA
+━━━━━━━━━━━━━━━━━━━━
+• Leia e responda suas conversas de mensageiros em uma lista tranquila e sem distrações, sem abrir cada app e seus feeds
+• Deslize para apagar, filtre por app
+• As mensagens ficam no seu celular
+
+━━━━━━━━━━━━━━━━━━━━
+MODO FOCO, LIMITES DE APPS E PAUSAS CONSCIENTES
+━━━━━━━━━━━━━━━━━━━━
+• Modo foco: só os apps que você escolher continuam disponíveis
+• Limites diários de apps: uma parada suave quando o tempo de hoje acaba
+• Abertura consciente: escolha um motivo antes de um app que distrai abrir
+• Pausa na rolagem: uma respiração calma quando você reabre um app sem parar
+
+━━━━━━━━━━━━━━━━━━━━
+DETOX DIGITAL COM MODOS E ESCALA DE CINZA
+━━━━━━━━━━━━━━━━━━━━
+• Modos: uma tela diferente para cada parte do dia, à mão ou com horário
+• Noites em escala de cinza deixam o celular menos tentador antes de dormir, um detox digital suave toda noite
+• Resumo tranquilo: as notificações esperam os horários que você escolher
+• Direção: controles grandes e notificações silenciosas quando o carro conecta
+
+━━━━━━━━━━━━━━━━━━━━
+VEJA PARA ONDE VAI SEU TEMPO DE TELA
+━━━━━━━━━━━━━━━━━━━━
+• Pontuação de foco: hoje comparado com seu dia normal
+• Sua semana: tempo de tela, desbloqueios, noites tardias e seu dia mais calmo, em palavras simples
+• Calculado no seu celular, nunca enviado
+
+━━━━━━━━━━━━━━━━━━━━
+UM LAUNCHER MINIMALISTA SEM DISTRAÇÕES QUE FAZ TUDO
+━━━━━━━━━━━━━━━━━━━━
+• Rolagem por letras de A a Z, e todos os apps com um deslize para cima
+• Uma busca para apps, contatos e web, com calculadora
+• Widgets: clima, agenda, tarefas, notas, hábitos, timer de foco e qualquer widget Android
+• Mostradores de relógio, fontes, cores e ícones monocromáticos
+
+Quer a calma de um dumb phone, mas precisa de mapas, banco e chat? O modo Essential deixa seu celular minimalista, só com os apps que você escolher.
+
+━━━━━━━━━━━━━━━━━━━━
+GRÁTIS, COM PREMIUM PARA TESTAR
+━━━━━━━━━━━━━━━━━━━━
+Minimalista e a tela Classic são grátis. Toda nova instalação ganha 7 dias de Premium: sem cartão, nada para cancelar. O Premium adiciona as outras telas, temas, papéis de parede, Caixa de entrada, horários dos modos, ferramentas de foco, limites de apps, Resumo tranquilo e Direção. Escolha um plano anual ou uma compra única vitalícia.
+
+━━━━━━━━━━━━━━━━━━━━
+PRIVADO POR PADRÃO
+━━━━━━━━━━━━━━━━━━━━
+Sem contas, sem anúncios, sem servidores próprios. Suas conversas, notas, contatos e tempo de tela nunca saem do seu celular. O clima vem do Open-Meteo. Relatórios de falhas anônimos e contagens de uso nos ajudam a melhorar, e você pode desativar as contagens de uso. Cada permissão é opcional e ligada a um recurso. Volte para o seu launcher antigo quando quiser.
+
+Baixe o Minimalista, o launcher minimalista para menos tempo de tela e mais detox digital, começando pela sua tela inicial.
+
+Disponível em 19 idiomas.
+
+
+===== ru-RU =====
+TITLE:
+Minimalista: лаунчер фокус
+
+SHORT DESCRIPTION:
+Минималистичный лаунчер: меньше экранного времени, режим фокуса, лимиты
+
+FULL DESCRIPTION:
+Minimalista — минималистичный лаунчер, который помогает сократить экранное время и перестать бездумно листать ленту, не отказываясь от красивого главного экрана. Пять спокойных экранов, режим фокуса, лимиты приложений и все чаты в одних спокойных входящих.
+
+━━━━━━━━━━━━━━━━━━━━
+МИНИМАЛИСТИЧНЫЙ ГЛАВНЫЙ ЭКРАН, ПЯТЬ ВАРИАНТОВ
+━━━━━━━━━━━━━━━━━━━━
+• Classic: аккуратные папки и весь день на одном экране
+• Daybook: ваш день как страница — время, задачи и экранное время
+• Essential: текстовый лаунчер без значков, только время и несколько приложений
+• Glow: матовое стекло и цвета, которые следуют за вашим днём
+• Liquid Glass: прозрачный стеклянный экран поверх обоев
+• 47 тем — совершенно новые экраны, 37 обоев и наборы значков
+• Минималистичный лаунчер может быть красивым: меняйте вид когда угодно
+
+━━━━━━━━━━━━━━━━━━━━
+ВСЕ ЧАТЫ В ОДНИХ ВХОДЯЩИХ
+━━━━━━━━━━━━━━━━━━━━
+• Читайте чаты мессенджеров и отвечайте в одном спокойном списке без отвлечений, не открывая каждое приложение и его ленту
+• Смахните, чтобы удалить, фильтр по приложению
+• Сообщения остаются на вашем телефоне
+
+━━━━━━━━━━━━━━━━━━━━
+РЕЖИМ ФОКУСА, ЛИМИТЫ ПРИЛОЖЕНИЙ И ОСОЗНАННЫЕ ПАУЗЫ
+━━━━━━━━━━━━━━━━━━━━
+• Режим фокуса: доступны только выбранные вами приложения
+• Дневные лимиты: мягкая остановка, когда время на сегодня вышло
+• Осознанный запуск: выберите причину, прежде чем откроется отвлекающее приложение
+• Перерыв от ленты: спокойный вдох, когда вы снова и снова открываете приложение
+
+━━━━━━━━━━━━━━━━━━━━
+ЦИФРОВОЙ ДЕТОКС С РЕЖИМАМИ И ОТТЕНКАМИ СЕРОГО
+━━━━━━━━━━━━━━━━━━━━
+• Режимы: свой экран для каждой части дня, вручную или по расписанию
+• Серые вечера делают телефон менее притягательным перед сном — мягкий цифровой детокс каждый вечер
+• Спокойная сводка: уведомления ждут выбранного вами времени
+• Вождение: крупные кнопки и тихие уведомления, когда подключается автомобиль
+
+━━━━━━━━━━━━━━━━━━━━
+УЗНАЙТЕ, КУДА УХОДИТ ЭКРАННОЕ ВРЕМЯ
+━━━━━━━━━━━━━━━━━━━━
+• Оценка фокуса: сегодня по сравнению с обычным днём
+• Ваша неделя: экранное время, разблокировки, поздние ночи и самый спокойный день — простыми словами
+• Считается на телефоне, никуда не загружается
+
+━━━━━━━━━━━━━━━━━━━━
+МИНИМАЛИСТИЧНЫЙ ЛАУНЧЕР БЕЗ ОТВЛЕЧЕНИЙ, КОТОРЫЙ УМЕЕТ ВСЁ
+━━━━━━━━━━━━━━━━━━━━
+• Прокрутка по буквам от A до Z и все приложения одним свайпом вверх
+• Один поиск по приложениям, контактам и вебу, с калькулятором
+• Виджеты: погода, календарь, задачи, заметки, привычки, таймер фокуса и любые виджеты Android
+• Циферблаты, шрифты, цвета и монохромные значки
+
+Хотите тишины кнопочного телефона (dumb phone), но нужны карты, банк и чаты? Режим Essential сделает телефон минималистичным — только с выбранными приложениями.
+
+━━━━━━━━━━━━━━━━━━━━
+БЕСПЛАТНО, PREMIUM МОЖНО ПОПРОБОВАТЬ
+━━━━━━━━━━━━━━━━━━━━
+Minimalista и экран Classic бесплатны. Каждая новая установка получает 7 дней Premium: без карты, отменять ничего не нужно. Premium добавляет остальные экраны, темы, обои, Входящие, расписания режимов, инструменты фокуса, лимиты приложений, Спокойную сводку и Вождение. Выберите годовой план или разовую покупку навсегда.
+
+━━━━━━━━━━━━━━━━━━━━
+ПРИВАТНОСТЬ В ОСНОВЕ
+━━━━━━━━━━━━━━━━━━━━
+Без аккаунтов, без рекламы, без собственных серверов. Ваши чаты, заметки, контакты и экранное время никогда не покидают телефон. Погода — от Open-Meteo. Анонимные отчёты о сбоях и счётчики использования помогают нам улучшать приложение, а счётчики использования можно отключить. Каждое разрешение необязательно и нужно только для одной функции. Вернуться к старому лаунчеру можно в любой момент.
+
+Скачайте Minimalista — минималистичный лаунчер для меньшего экранного времени и цифрового детокса, начиная с главного экрана.
+
+Доступно на 19 языках.
+
+
+===== tr-TR =====
+TITLE:
+Minimalista: Odak Launcher
+
+SHORT DESCRIPTION:
+Minimalist launcher: ekran süresini azalt, odak modu, uygulama limitleri
+
+FULL DESCRIPTION:
+Minimalista, güzel bir ana ekrandan vazgeçmeden ekran süresini azaltmana ve farkında olmadan kaydırmayı bırakmana yardım eden minimalist bir launcher. Beş sakin ana ekran, odak modu, uygulama limitleri ve tüm sohbetlerin tek sakin gelen kutusunda.
+
+━━━━━━━━━━━━━━━━━━━━
+MİNİMALİST ANA EKRAN, BEŞ FARKLI ŞEKİLDE
+━━━━━━━━━━━━━━━━━━━━
+• Classic: düzenli klasörler ve günün bir bakışta
+• Daybook: saat, görevler ve ekran süresiyle bir sayfa olarak günün
+• Essential: simgesiz metin launcher, sadece saat ve birkaç uygulama
+• Glow: buzlu cam ve gününü takip eden renkler
+• Liquid Glass: duvar kâğıdının üzerinde süzülen şeffaf cam ana ekran
+• Tamamen yeni ana ekran tasarımı olan 47 tema, 37 duvar kâğıdı ve simge paketleri
+• Minimalist launcher da güzel olabilir: görünümünü istediğin zaman değiştir
+
+━━━━━━━━━━━━━━━━━━━━
+TÜM SOHBETLER TEK GELEN KUTUSUNDA
+━━━━━━━━━━━━━━━━━━━━
+• Her uygulamayı ve akışını açmadan, mesajlaşma sohbetlerini tek sakin, dikkat dağıtmayan listede oku ve yanıtla
+• Silmek için kaydır, uygulamaya göre filtrele
+• Mesajlar telefonunda kalır
+
+━━━━━━━━━━━━━━━━━━━━
+ODAK MODU, UYGULAMA LİMİTLERİ VE BİLİNÇLİ MOLALAR
+━━━━━━━━━━━━━━━━━━━━
+• Odak modu: sadece seçtiğin uygulamalar kullanılabilir
+• Günlük uygulama limitleri: bugünün süresi dolunca nazik bir durak
+• Bilinçli açılış: dikkat dağıtan bir uygulama açılmadan önce bir sebep seç
+• Kaydırma molası: bir uygulamayı tekrar tekrar açtığında sakin bir nefes
+
+━━━━━━━━━━━━━━━━━━━━
+MODLAR VE GRİ TONLAMAYLA DİJİTAL DETOKS
+━━━━━━━━━━━━━━━━━━━━
+• Modlar: günün her bölümü için farklı bir ana ekran, elle ya da zamanlanmış
+• Gri tonlamalı akşamlar telefonu uyumadan önce daha az cazip yapar, her gece nazik bir dijital detoks
+• Sakin özet: bildirimler seçtiğin saatleri bekler
+• Sürüş: araban bağlanınca büyük kontroller ve sessiz bildirimler
+
+━━━━━━━━━━━━━━━━━━━━
+EKRAN SÜRENİN NEREYE GİTTİĞİNİ GÖR
+━━━━━━━━━━━━━━━━━━━━
+• Odak Puanı: bugün, normal gününle karşılaştırmalı
+• Haftan: ekran süresi, kilit açmalar, geç geceler ve en sakin günün, sade kelimelerle
+• Telefonunda hesaplanır, asla yüklenmez
+
+━━━━━━━━━━━━━━━━━━━━
+DİKKAT DAĞITMAYAN, YİNE DE HER ŞEYİ YAPAN MİNİMALİST LAUNCHER
+━━━━━━━━━━━━━━━━━━━━
+• A'dan Z'ye harf kaydırma ve yukarı kaydırınca tüm uygulamalar
+• Uygulamalar, kişiler ve web için tek arama, hesap makinesiyle
+• Widget'lar: hava durumu, takvim, görevler, notlar, alışkanlıklar, odak zamanlayıcısı ve her Android widget'ı
+• Saat kadranları, yazı tipleri, renkler ve tek renkli simgeler
+
+Tuşlu bir telefonun (dumb phone) sakinliğini istiyor ama harita, banka ve sohbete ihtiyaç duyuyor musun? Essential modu sana sadece seçtiğin uygulamalarla minimalist bir telefon verir.
+
+━━━━━━━━━━━━━━━━━━━━
+ÜCRETSİZ, DENEMEK İÇİN PREMIUM
+━━━━━━━━━━━━━━━━━━━━
+Minimalista ve Classic ana ekranı ücretsizdir. Her yeni kurulum 7 gün Premium alır: kart yok, iptal edecek bir şey yok. Premium diğer ana ekranları, temaları, duvar kâğıtlarını, Gelen kutusunu, mod zamanlamalarını, odak araçlarını, uygulama limitlerini, Sakin özeti ve Sürüşü ekler. Yıllık plan ya da tek seferlik ömür boyu satın alma seç.
+
+━━━━━━━━━━━━━━━━━━━━
+TASARIMDAN GELEN GİZLİLİK
+━━━━━━━━━━━━━━━━━━━━
+Hesap yok, reklam yok, kendi sunucumuz yok. Sohbetlerin, notların, kişilerin ve ekran süren asla telefonundan çıkmaz. Hava durumu Open-Meteo'dan gelir. Anonim çökme raporları ve kullanım sayıları gelişmemize yardım eder, kullanım sayılarını kapatabilirsin. Her izin isteğe bağlıdır ve tek bir özelliğe bağlıdır. İstediğin zaman eski launcher'ına dön.
+
+Minimalista'yı indir: daha az ekran süresi ve daha çok dijital detoks için minimalist launcher, ana ekranından başlayarak.
+
+19 dilde kullanılabilir.
+
+
+===== uk =====
+TITLE:
+Minimalista: лаунчер фокус
+
+SHORT DESCRIPTION:
+Мінімалістичний лаунчер: менше екранного часу, режим фокусу, ліміти додатків
+
+FULL DESCRIPTION:
+Minimalista — мінімалістичний лаунчер, який допомагає скоротити екранний час і припинити бездумно гортати стрічку, не відмовляючись від гарного головного екрана. П'ять спокійних екранів, режим фокусу, ліміти додатків і всі чати в одних спокійних вхідних.
+
+━━━━━━━━━━━━━━━━━━━━
+МІНІМАЛІСТИЧНИЙ ГОЛОВНИЙ ЕКРАН, П'ЯТЬ ВАРІАНТІВ
+━━━━━━━━━━━━━━━━━━━━
+• Classic: охайні папки й увесь день з одного погляду
+• Daybook: ваш день як сторінка — час, завдання й екранний час
+• Essential: текстовий лаунчер без значків, лише час і кілька додатків
+• Glow: матове скло й кольори, що змінюються протягом дня
+• Liquid Glass: прозорий скляний екран над шпалерами
+• 47 тем — цілком нові екрани, 37 шпалери й набори значків
+• Мінімалістичний лаунчер може бути гарним: змінюйте вигляд будь-коли
+
+━━━━━━━━━━━━━━━━━━━━
+УСІ ЧАТИ В ОДНИХ ВХІДНИХ
+━━━━━━━━━━━━━━━━━━━━
+• Читайте чати месенджерів і відповідайте в одному спокійному списку без відволікань, не відкриваючи кожен додаток і його стрічку
+• Проведіть, щоб видалити, фільтр за додатком
+• Повідомлення залишаються на вашому телефоні
+
+━━━━━━━━━━━━━━━━━━━━
+РЕЖИМ ФОКУСУ, ЛІМІТИ ДОДАТКІВ І УСВІДОМЛЕНІ ПАУЗИ
+━━━━━━━━━━━━━━━━━━━━
+• Режим фокусу: доступні лише вибрані вами додатки
+• Денні ліміти: м'яка зупинка, коли час на сьогодні вичерпано
+• Усвідомлений запуск: оберіть причину, перш ніж відкриється додаток, що відволікає
+• Перерва від стрічки: спокійний вдих, коли ви знову й знову відкриваєте додаток
+
+━━━━━━━━━━━━━━━━━━━━
+ЦИФРОВИЙ ДЕТОКС ІЗ РЕЖИМАМИ Й ВІДТІНКАМИ СІРОГО
+━━━━━━━━━━━━━━━━━━━━
+• Режими: свій екран для кожної частини дня, вручну або за розкладом
+• Сірі вечори роблять телефон менш спокусливим перед сном — м'який цифровий детокс щовечора
+• Спокійне зведення: сповіщення чекають на обраний вами час
+• Водіння: великі кнопки й тихі сповіщення, коли під'єднується авто
+
+━━━━━━━━━━━━━━━━━━━━
+ДІЗНАЙТЕСЯ, КУДИ ЙДЕ ЕКРАННИЙ ЧАС
+━━━━━━━━━━━━━━━━━━━━
+• Оцінка фокусу: сьогодні порівняно зі звичайним днем
+• Ваш тиждень: екранний час, розблокування, пізні ночі й найспокійніший день — простими словами
+• Рахується на телефоні, нікуди не завантажується
+
+━━━━━━━━━━━━━━━━━━━━
+МІНІМАЛІСТИЧНИЙ ЛАУНЧЕР БЕЗ ВІДВОЛІКАНЬ, ЯКИЙ ВМІЄ ВСЕ
+━━━━━━━━━━━━━━━━━━━━
+• Прокручування літерами від A до Z і всі додатки одним свайпом угору
+• Один пошук для додатків, контактів і вебу, з калькулятором
+• Віджети: погода, календар, завдання, нотатки, звички, таймер фокусу й будь-які віджети Android
+• Циферблати, шрифти, кольори й монохромні значки
+
+Хочете тиші кнопкового телефона (dumb phone), але потрібні карти, банк і чати? Режим Essential зробить телефон мінімалістичним — лише з вибраними додатками.
+
+━━━━━━━━━━━━━━━━━━━━
+БЕЗКОШТОВНО, PREMIUM МОЖНА СПРОБУВАТИ
+━━━━━━━━━━━━━━━━━━━━
+Minimalista й екран Classic безкоштовні. Кожне нове встановлення отримує 7 днів Premium: без картки, нічого не треба скасовувати. Premium додає інші екрани, теми, шпалери, Вхідні, розклади режимів, інструменти фокусу, ліміти додатків, Спокійне зведення й Водіння. Оберіть річний план або разову покупку назавжди.
+
+━━━━━━━━━━━━━━━━━━━━
+ПРИВАТНІСТЬ В ОСНОВІ
+━━━━━━━━━━━━━━━━━━━━
+Без акаунтів, без реклами, без власних серверів. Ваші чати, нотатки, контакти й екранний час ніколи не залишають телефон. Погода — від Open-Meteo. Анонімні звіти про збої та лічильники використання допомагають нам покращувати додаток, а лічильники використання можна вимкнути. Кожен дозвіл необов'язковий і потрібен лише для однієї функції. Повернутися до старого лаунчера можна будь-коли.
+
+Завантажте Minimalista — мінімалістичний лаунчер для меншого екранного часу й цифрового детоксу, починаючи з головного екрана.
+
+Доступно 19 мовами.
+
+
+===== vi =====
+TITLE:
+Minimalista: Launcher Tối Giản
+
+SHORT DESCRIPTION:
+Launcher tối giản giúp giảm thời gian dùng màn hình: chế độ tập trung, giới hạn
+
+FULL DESCRIPTION:
+Minimalista là launcher tối giản giúp bạn giảm thời gian dùng màn hình và ngừng lướt vô thức, mà vẫn giữ một màn hình chính đẹp. Năm màn hình chính yên tĩnh, chế độ tập trung, giới hạn ứng dụng và mọi cuộc trò chuyện trong một hộp thư yên tĩnh.
+
+━━━━━━━━━━━━━━━━━━━━
+MÀN HÌNH CHÍNH TỐI GIẢN, NĂM CÁCH
+━━━━━━━━━━━━━━━━━━━━
+• Classic: thư mục gọn gàng và cả ngày trong một cái nhìn
+• Daybook: một ngày như một trang giấy, với giờ, việc cần làm và thời gian dùng màn hình
+• Essential: launcher chữ không biểu tượng, chỉ có giờ và vài ứng dụng
+• Glow: kính mờ và màu sắc thay đổi theo ngày của bạn
+• Liquid Glass: màn hình chính bằng kính trong suốt nổi trên hình nền
+• 47 chủ đề là thiết kế màn hình hoàn toàn mới, 37 hình nền và gói biểu tượng
+• Launcher tối giản vẫn có thể đẹp: đổi giao diện bất cứ lúc nào
+
+━━━━━━━━━━━━━━━━━━━━
+MỌI CUỘC TRÒ CHUYỆN TRONG MỘT HỘP THƯ
+━━━━━━━━━━━━━━━━━━━━
+• Đọc và trả lời tin nhắn từ các ứng dụng nhắn tin trong một danh sách yên tĩnh, không xao nhãng, không cần mở từng ứng dụng và bảng tin của nó
+• Vuốt để xóa, lọc theo ứng dụng
+• Tin nhắn ở lại trên điện thoại của bạn
+
+━━━━━━━━━━━━━━━━━━━━
+CHẾ ĐỘ TẬP TRUNG, GIỚI HẠN ỨNG DỤNG VÀ KHOẢNG NGHỈ CÓ Ý THỨC
+━━━━━━━━━━━━━━━━━━━━
+• Chế độ tập trung: chỉ các ứng dụng bạn chọn mới dùng được
+• Giới hạn hằng ngày: dừng nhẹ nhàng khi hết thời gian hôm nay
+• Mở có ý thức: chọn lý do trước khi một ứng dụng gây xao nhãng mở ra
+• Nghỉ lướt: một hơi thở bình tĩnh khi bạn cứ mở lại một ứng dụng
+
+━━━━━━━━━━━━━━━━━━━━
+CAI NGHIỆN KỸ THUẬT SỐ VỚI CHẾ ĐỘ VÀ THANG XÁM
+━━━━━━━━━━━━━━━━━━━━
+• Chế độ: màn hình chính khác cho từng lúc trong ngày, chọn tay hoặc theo lịch
+• Buổi tối thang xám giúp điện thoại bớt hấp dẫn trước khi ngủ, một lần cai nghiện kỹ thuật số nhẹ nhàng mỗi đêm
+• Tóm tắt yên tĩnh: thông báo chờ đến giờ bạn chọn
+• Lái xe: nút lớn và thông báo im lặng khi xe kết nối
+
+━━━━━━━━━━━━━━━━━━━━
+XEM THỜI GIAN DÙNG MÀN HÌNH ĐI ĐÂU
+━━━━━━━━━━━━━━━━━━━━
+• Điểm tập trung: hôm nay so với ngày bình thường của bạn
+• Tuần của bạn: thời gian dùng màn hình, số lần mở khóa, những đêm thức khuya và ngày yên tĩnh nhất, bằng lời dễ hiểu
+• Tính trên điện thoại, không bao giờ tải lên
+
+━━━━━━━━━━━━━━━━━━━━
+LAUNCHER TỐI GIẢN KHÔNG XAO NHÃNG MÀ VẪN ĐỦ MỌI THỨ
+━━━━━━━━━━━━━━━━━━━━
+• Cuộn chữ cái từ A đến Z, và mọi ứng dụng chỉ một lần vuốt lên
+• Một ô tìm kiếm cho ứng dụng, danh bạ và web, kèm máy tính
+• Tiện ích: thời tiết, lịch, việc cần làm, ghi chú, thói quen, hẹn giờ tập trung và mọi tiện ích Android
+• Mặt đồng hồ, phông chữ, màu sắc và biểu tượng đơn sắc
+
+Muốn sự yên tĩnh của một chiếc điện thoại "cục gạch" (dumb phone) nhưng vẫn cần bản đồ, ngân hàng và trò chuyện? Chế độ Essential cho bạn một chiếc điện thoại tối giản chỉ với những ứng dụng bạn chọn.
+
+━━━━━━━━━━━━━━━━━━━━
+MIỄN PHÍ, CÓ PREMIUM ĐỂ DÙNG THỬ
+━━━━━━━━━━━━━━━━━━━━
+Minimalista và màn hình Classic miễn phí. Mỗi lượt cài đặt mới được 7 ngày Premium: không cần thẻ, không có gì phải hủy. Premium thêm các màn hình chính khác, chủ đề, hình nền, Hộp thư, lịch chế độ, công cụ tập trung, giới hạn ứng dụng, Tóm tắt yên tĩnh và Lái xe. Chọn gói hằng năm hoặc mua một lần dùng trọn đời.
+
+━━━━━━━━━━━━━━━━━━━━
+RIÊNG TƯ NGAY TỪ THIẾT KẾ
+━━━━━━━━━━━━━━━━━━━━
+Không tài khoản, không quảng cáo, không máy chủ riêng của chúng tôi. Tin nhắn, ghi chú, danh bạ và thời gian dùng màn hình không bao giờ rời khỏi điện thoại. Thời tiết lấy từ Open-Meteo. Báo cáo sự cố ẩn danh và số liệu sử dụng giúp chúng tôi cải thiện, và bạn có thể tắt số liệu sử dụng. Mọi quyền đều không bắt buộc và chỉ gắn với một tính năng. Quay lại launcher cũ bất cứ lúc nào.
+
+Tải Minimalista, launcher tối giản để giảm thời gian dùng màn hình và cai nghiện kỹ thuật số, bắt đầu từ màn hình chính.
+
+Có sẵn bằng 19 ngôn ngữ.
+
+
+===== zh-CN =====
+TITLE:
+Minimalista：极简桌面启动器
+
+SHORT DESCRIPTION:
+极简桌面启动器，减少屏幕使用时间：专注模式、应用限时、统一收件箱
+
+FULL DESCRIPTION:
+Minimalista 是一款极简桌面启动器，帮你减少屏幕使用时间、告别无意识刷屏，同时保留一个好看的主屏。五款安静的主屏、专注模式、应用限时，所有聊天汇入一个安静的收件箱。
+
+━━━━━━━━━━━━━━━━━━━━
+极简主屏，五种风格
+━━━━━━━━━━━━━━━━━━━━
+• Classic：整齐的文件夹，一眼看清今天
+• Daybook：把一天排成一页，时间、待办和屏幕使用时间一目了然
+• Essential：无图标的文字启动器，只有时间和几个应用
+• Glow：磨砂玻璃，颜色随一天变化
+• Liquid Glass：悬浮在壁纸上的透明玻璃主屏
+• 47 款主题（都是全新的主屏设计）、37 张壁纸和图标包
+• 极简启动器也可以很美：随时更换外观
+
+━━━━━━━━━━━━━━━━━━━━
+所有聊天，一个收件箱
+━━━━━━━━━━━━━━━━━━━━
+• 在一个安静、无干扰的列表里阅读和回复各个聊天应用的消息，无需逐个打开应用和它们的信息流
+• 滑动删除，按应用筛选
+• 消息只保存在你的手机上
+
+━━━━━━━━━━━━━━━━━━━━
+专注模式、应用限时和用心暂停
+━━━━━━━━━━━━━━━━━━━━
+• 专注模式：只有你选的应用可以使用
+• 每日应用限时：今天的时间用完时，温和地停下
+• 用心打开：打开容易分心的应用前，先选一个理由
+• 刷屏休息：反复打开同一个应用时，平静地深呼吸
+
+━━━━━━━━━━━━━━━━━━━━
+用模式和灰度来一场数字排毒
+━━━━━━━━━━━━━━━━━━━━
+• 模式：一天中每个时段一个不同的主屏，可手动或定时切换
+• 夜晚灰度让睡前的手机不再那么诱人，每晚一次温和的数字排毒
+• 安静摘要：通知等到你选定的时间再出现
+• 驾驶：连接汽车时显示大按钮，通知保持安静
+
+━━━━━━━━━━━━━━━━━━━━
+看清屏幕时间去了哪里
+━━━━━━━━━━━━━━━━━━━━
+• 专注分数：今天与你平常的一天相比
+• 你的一周：屏幕使用时间、解锁次数、熬夜情况和最平静的一天，用通俗的话讲清楚
+• 在手机上计算，从不上传
+
+━━━━━━━━━━━━━━━━━━━━
+无干扰的极简启动器，功能一样不少
+━━━━━━━━━━━━━━━━━━━━
+• A 到 Z 字母滚动，上滑即见所有应用
+• 一个搜索框搜应用、联系人和网页，还带计算器
+• 小组件：天气、日历、待办、笔记、习惯、专注计时器，以及任何 Android 小组件
+• 表盘、字体、颜色和单色图标
+
+想要老人机（dumb phone）般的清净，又离不开地图、银行和聊天？Essential 模式让你的手机变得极简，只留下你选的应用。
+
+━━━━━━━━━━━━━━━━━━━━
+免费使用，Premium 可试用
+━━━━━━━━━━━━━━━━━━━━
+Minimalista 和 Classic 主屏免费。每次新安装都可获得 7 天 Premium：无需绑卡，也无需取消。Premium 包括其他主屏、主题、壁纸、收件箱、模式定时、专注工具、应用限时、安静摘要和驾驶。可选择年度方案或一次性终身购买。
+
+━━━━━━━━━━━━━━━━━━━━
+从设计上保护隐私
+━━━━━━━━━━━━━━━━━━━━
+无需账号，没有广告，我们没有自己的服务器。你的聊天、笔记、联系人和屏幕使用时间从不离开手机。天气数据来自 Open-Meteo。匿名崩溃报告和使用计数帮助我们改进，使用计数可以关闭。每项权限都是可选的，只用于一个功能。随时可以切回原来的启动器。
+
+下载 Minimalista，从主屏开始，减少屏幕时间，开启数字排毒。
+
+支持 19 种语言。
+
+
+===== zh-TW =====
+TITLE:
+Minimalista：極簡桌面啟動器
+
+SHORT DESCRIPTION:
+極簡桌面啟動器，減少螢幕使用時間：專注模式、應用程式限時、統一收件匣
+
+FULL DESCRIPTION:
+Minimalista 是一款極簡桌面啟動器，幫你減少螢幕使用時間、告別無意識滑手機，同時保留好看的主畫面。五款安靜的主畫面、專注模式、應用程式限時，所有聊天匯入一個安靜的收件匣。
+
+━━━━━━━━━━━━━━━━━━━━
+極簡主畫面，五種風格
+━━━━━━━━━━━━━━━━━━━━
+• Classic：整齊的資料夾，一眼看清今天
+• Daybook：把一天排成一頁，時間、待辦和螢幕使用時間一目了然
+• Essential：沒有圖示的文字啟動器，只有時間和幾個應用程式
+• Glow：霧面玻璃，顏色隨一天變化
+• Liquid Glass：浮在桌布上的透明玻璃主畫面
+• 47 款主題（都是全新的主畫面設計）、37 張桌布和圖示包
+• 極簡啟動器也可以很美：隨時更換外觀
+
+━━━━━━━━━━━━━━━━━━━━
+所有聊天，一個收件匣
+━━━━━━━━━━━━━━━━━━━━
+• 在一個安靜、無干擾的清單裡閱讀和回覆各個通訊軟體的訊息，不必逐一打開應用程式和它們的動態
+• 滑動刪除，依應用程式篩選
+• 訊息只保存在你的手機上
+
+━━━━━━━━━━━━━━━━━━━━
+專注模式、應用程式限時和用心暫停
+━━━━━━━━━━━━━━━━━━━━
+• 專注模式：只有你選的應用程式可以使用
+• 每日應用程式限時：今天的時間用完時，溫和地停下
+• 用心開啟：開啟容易分心的應用程式前，先選一個理由
+• 滑動休息：反覆開啟同一個應用程式時，平靜地深呼吸
+
+━━━━━━━━━━━━━━━━━━━━
+用模式和灰階來一場數位排毒
+━━━━━━━━━━━━━━━━━━━━
+• 模式：一天中每個時段一個不同的主畫面，可手動或排程切換
+• 夜晚灰階讓睡前的手機不再那麼誘人，每晚一次溫和的數位排毒
+• 安靜摘要：通知等到你選定的時間再出現
+• 駕駛：連接汽車時顯示大按鈕，通知保持安靜
+
+━━━━━━━━━━━━━━━━━━━━
+看清螢幕時間去了哪裡
+━━━━━━━━━━━━━━━━━━━━
+• 專注分數：今天與你平常的一天相比
+• 你的一週：螢幕使用時間、解鎖次數、熬夜情況和最平靜的一天，用淺白的話說清楚
+• 在手機上計算，從不上傳
+
+━━━━━━━━━━━━━━━━━━━━
+無干擾的極簡啟動器，功能一樣不少
+━━━━━━━━━━━━━━━━━━━━
+• A 到 Z 字母捲動，上滑即見所有應用程式
+• 一個搜尋框搜尋應用程式、聯絡人和網頁，還附計算機
+• 小工具：天氣、日曆、待辦、筆記、習慣、專注計時器，以及任何 Android 小工具
+• 錶面、字型、顏色和單色圖示
+
+想要功能型手機（dumb phone）般的清靜，又離不開地圖、銀行和聊天？Essential 模式讓你的手機變得極簡，只留下你選的應用程式。
+
+━━━━━━━━━━━━━━━━━━━━
+免費使用，Premium 可試用
+━━━━━━━━━━━━━━━━━━━━
+Minimalista 和 Classic 主畫面免費。每次新安裝都可獲得 7 天 Premium：不需綁卡，也不需取消。Premium 包括其他主畫面、主題、桌布、收件匣、模式排程、專注工具、應用程式限時、安靜摘要和駕駛。可選擇年度方案或一次性終身購買。
+
+━━━━━━━━━━━━━━━━━━━━
+從設計上保護隱私
+━━━━━━━━━━━━━━━━━━━━
+不需帳號，沒有廣告，我們沒有自己的伺服器。你的聊天、筆記、聯絡人和螢幕使用時間從不離開手機。天氣資料來自 Open-Meteo。匿名當機報告和使用次數幫助我們改進，使用次數可以關閉。每項權限都是選用的，只用於一個功能。隨時可以切回原本的啟動器。
+
+下載 Minimalista，從主畫面開始，減少螢幕時間，開啟數位排毒。
+
+支援 19 種語言。
+

@@ -1,0 +1,152 @@
+<en-US>
+• New music player on every home, styled to match your theme. It shows only while music plays
+• Widgets page is now Today: resize cards Small, Wide or Large, and long-press to rearrange
+• Lock your Inbox with a PIN or fingerprint (Premium)
+• Cleaner screens: empty values and rings stay hidden until there's real data
+• Fixed: switching between homes sometimes didn't apply
+• Many layout fixes across themes
+</en-US>
+<ar>
+• مشغّل موسيقى جديد على كل شاشة رئيسية، بتصميم يناسب سمتك. يظهر فقط أثناء التشغيل
+• صفحة الأدوات أصبحت "اليوم": غيّر حجم البطاقات صغير أو عريض أو كبير، واضغط مطولًا لإعادة الترتيب
+• اقفل البريد الموحد برمز PIN أو ببصمة الإصبع (Premium)
+• شاشات أنظف: القيم الفارغة والحلقات تبقى مخفية حتى تتوفر بيانات حقيقية
+• إصلاح: التبديل بين الشاشات الرئيسية لم يكن يُطبَّق أحيانًا
+• إصلاحات كثيرة في التخطيط عبر السمات
+</ar>
+<de-DE>
+• Neuer Musikplayer auf jedem Startbildschirm, passend zu deinem Theme. Nur sichtbar, während Musik läuft
+• Die Widget-Seite heißt jetzt Heute: Karten klein, breit oder groß stellen, lange drücken zum Umsortieren
+• Sperre deine Inbox mit PIN oder Fingerabdruck (Premium)
+• Ruhigere Bildschirme: leere Werte und Ringe bleiben verborgen, bis echte Daten da sind
+• Behoben: Der Wechsel zwischen Startbildschirmen griff manchmal nicht
+• Viele Layout-Korrekturen in den Themes
+</de-DE>
+<es-ES>
+• Nuevo reproductor de música en cada inicio, con el estilo de tu tema. Solo aparece mientras suena música
+• La página de widgets ahora es Hoy: tarjetas pequeñas, anchas o grandes, y mantén pulsado para reordenar
+• Bloquea tu Bandeja con PIN o huella (Premium)
+• Pantallas más limpias: los valores vacíos y los anillos se ocultan hasta que hay datos reales
+• Corregido: cambiar de pantalla de inicio a veces no se aplicaba
+• Muchas correcciones de diseño en los temas
+</es-ES>
+<fr-FR>
+• Nouveau lecteur de musique sur chaque accueil, assorti à votre thème. Visible seulement pendant la lecture
+• La page Widgets devient Aujourd'hui : cartes petites, larges ou grandes, appui long pour réorganiser
+• Verrouillez votre Boîte de réception par code PIN ou empreinte (Premium)
+• Écrans plus épurés : valeurs vides et anneaux masqués sans vraies données
+• Corrigé : le changement d'écran d'accueil ne s'appliquait parfois pas
+• Nombreuses corrections de mise en page dans les thèmes
+</fr-FR>
+<hi-IN>
+• हर होम पर नया म्यूज़िक प्लेयर, आपकी थीम के अनुसार। सिर्फ़ संगीत चलने पर दिखता है
+• विजेट पेज अब Today है: कार्ड छोटा, चौड़ा या बड़ा करें, और लंबा दबाकर क्रम बदलें
+• अपने इनबॉक्स को PIN या फ़िंगरप्रिंट से लॉक करें (Premium)
+• साफ़ स्क्रीन: खाली मान और रिंग तब तक छिपे रहते हैं जब तक असली डेटा न हो
+• ठीक किया: होम बदलना कभी-कभी लागू नहीं होता था
+• थीम में कई लेआउट सुधार
+</hi-IN>
+<id>
+• Pemutar musik baru di setiap beranda, sesuai gaya tema Anda. Hanya muncul saat musik diputar
+• Halaman Widget kini bernama Hari Ini: ubah kartu jadi Kecil, Lebar, atau Besar, tekan lama untuk menata ulang
+• Kunci Kotak Masuk dengan PIN atau sidik jari (Premium)
+• Layar lebih bersih: nilai kosong dan cincin tersembunyi sampai ada data nyata
+• Diperbaiki: berganti beranda kadang tidak diterapkan
+• Banyak perbaikan tata letak di berbagai tema
+</id>
+<it-IT>
+• Nuovo lettore musicale su ogni home, nello stile del tuo tema. Appare solo mentre suona la musica
+• La pagina Widget ora è Oggi: schede piccole, larghe o grandi, tieni premuto per riordinare
+• Blocca la Posta in arrivo con PIN o impronta (Premium)
+• Schermate più pulite: valori vuoti e anelli restano nascosti finché non ci sono dati reali
+• Risolto: il cambio di home a volte non veniva applicato
+• Molte correzioni di layout nei temi
+</it-IT>
+<ja-JP>
+• すべてのホームに新しい音楽プレーヤー。テーマに合わせたデザインで、再生中だけ表示
+• ウィジェットページは「今日」に：カードを小・横長・大に変更、長押しで並べ替え
+• 受信トレイをPINまたは指紋でロック（Premium）
+• すっきりした画面：実際のデータがあるまで空の値やリングは非表示
+• 修正：ホームの切り替えが反映されないことがあった問題
+• テーマ全体で多数のレイアウト修正
+</ja-JP>
+<ko-KR>
+• 모든 홈에 새 음악 플레이어, 테마에 맞춘 디자인. 음악이 재생될 때만 표시
+• 위젯 페이지가 오늘로 바뀜: 카드를 작게, 넓게, 크게 조절하고 길게 눌러 순서 변경
+• PIN 또는 지문으로 받은편지함 잠금 (Premium)
+• 더 깔끔한 화면: 실제 데이터가 생길 때까지 빈 값과 링은 숨김
+• 수정: 홈 전환이 가끔 적용되지 않던 문제
+• 여러 테마의 레이아웃 수정
+</ko-KR>
+<nl-NL>
+• Nieuwe muziekspeler op elk startscherm, in de stijl van je thema. Alleen zichtbaar als er muziek speelt
+• De widgetpagina heet nu Vandaag: kaarten klein, breed of groot, lang drukken om te herschikken
+• Vergrendel je Inbox met pincode of vingerafdruk (Premium)
+• Rustigere schermen: lege waarden en ringen blijven verborgen tot er echte gegevens zijn
+• Opgelost: wisselen van startscherm werd soms niet toegepast
+• Veel lay-outverbeteringen in de thema's
+</nl-NL>
+<pl-PL>
+• Nowy odtwarzacz muzyki na każdym ekranie głównym, w stylu Twojego motywu. Widoczny tylko podczas odtwarzania
+• Strona widżetów to teraz Dziś: karty małe, szerokie lub duże, przytrzymaj, by zmienić kolejność
+• Zablokuj Skrzynkę PIN-em lub odciskiem palca (Premium)
+• Czystsze ekrany: puste wartości i pierścienie są ukryte, dopóki nie ma prawdziwych danych
+• Naprawiono: zmiana ekranu głównego czasem się nie stosowała
+• Wiele poprawek układu w motywach
+</pl-PL>
+<pt-BR>
+• Novo player de música em todas as telas iniciais, no estilo do seu tema. Só aparece enquanto toca música
+• A página de widgets agora é Hoje: cartões pequenos, largos ou grandes, toque e segure para reorganizar
+• Bloqueie sua Caixa de entrada com PIN ou digital (Premium)
+• Telas mais limpas: valores vazios e anéis ficam ocultos até haver dados reais
+• Corrigido: trocar de tela inicial às vezes não era aplicado
+• Muitas correções de layout nos temas
+</pt-BR>
+<ru-RU>
+• Новый музыкальный плеер на каждом главном экране в стиле вашей темы. Появляется только во время воспроизведения
+• Страница виджетов теперь «Сегодня»: карточки маленькие, широкие или большие, удерживайте для перестановки
+• Блокировка «Входящих» PIN-кодом или отпечатком (Premium)
+• Чище экраны: пустые значения и кольца скрыты, пока нет реальных данных
+• Исправлено: смена главного экрана иногда не применялась
+• Много исправлений макета в темах
+</ru-RU>
+<tr-TR>
+• Her ana ekranda temanıza uygun yeni müzik çalar. Yalnızca müzik çalarken görünür
+• Widget sayfası artık Bugün: kartları Küçük, Geniş veya Büyük yapın, yeniden sıralamak için basılı tutun
+• Gelen Kutunuzu PIN veya parmak iziyle kilitleyin (Premium)
+• Daha sade ekranlar: gerçek veri olana kadar boş değerler ve halkalar gizli kalır
+• Düzeltildi: ana ekran değiştirme bazen uygulanmıyordu
+• Temalarda birçok yerleşim düzeltmesi
+</tr-TR>
+<uk>
+• Новий музичний плеєр на кожному головному екрані в стилі вашої теми. З'являється лише під час відтворення
+• Сторінка віджетів тепер «Сьогодні»: картки малі, широкі чи великі, утримуйте, щоб переставити
+• Блокування «Вхідних» PIN-кодом або відбитком (Premium)
+• Чистіші екрани: порожні значення й кільця приховані, доки немає справжніх даних
+• Виправлено: зміна головного екрана іноді не застосовувалася
+• Багато виправлень макета в темах
+</uk>
+<vi>
+• Trình phát nhạc mới trên mọi màn hình chính, theo phong cách chủ đề của bạn. Chỉ hiện khi đang phát nhạc
+• Trang Tiện ích giờ là Hôm nay: thẻ Nhỏ, Rộng hoặc Lớn, nhấn giữ để sắp xếp lại
+• Khóa Hộp thư bằng mã PIN hoặc vân tay (Premium)
+• Màn hình gọn hơn: giá trị trống và vòng tròn được ẩn cho đến khi có dữ liệu thật
+• Đã sửa: chuyển màn hình chính đôi khi không được áp dụng
+• Nhiều sửa lỗi bố cục trong các chủ đề
+</vi>
+<zh-CN>
+• 每个主屏幕都有新的音乐播放器，样式与主题相配。仅在播放音乐时显示
+• 小组件页面更名为"今天"：卡片可调为小、宽或大，长按即可重新排列
+• 用 PIN 码或指纹锁定收件箱（Premium）
+• 界面更简洁：有真实数据之前，空值和圆环保持隐藏
+• 修复：切换主屏幕有时不生效的问题
+• 修复了多个主题中的布局问题
+</zh-CN>
+<zh-TW>
+• 每個主畫面都有新的音樂播放器，樣式與主題相配。僅在播放音樂時顯示
+• 小工具頁面更名為「今天」：卡片可調為小、寬或大，長按即可重新排列
+• 用 PIN 碼或指紋鎖定收件匣（Premium）
+• 畫面更簡潔：有真實資料之前，空值和圓環保持隱藏
+• 修正：切換主畫面有時無法套用的問題
+• 修正了多個主題中的版面問題
+</zh-TW>

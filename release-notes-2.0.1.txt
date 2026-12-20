@@ -1,0 +1,133 @@
+<en-US>
+• Smoother everywhere: All apps, Search, Today, Settings and theme picking open faster with less stutter
+• Daybook All apps: slide your thumb down the letter rail to jump through apps
+• Letter scroll on home no longer opens Search or long-press menus by mistake
+• Fixed: wallpaper previews could stay black after fast scrolling
+• Home tour now shows "Swipe down to search", and each tour shows only once
+</en-US>
+<ar>
+• سلاسة أكبر في كل مكان: كل التطبيقات والبحث واليوم والإعدادات واختيار السمة تفتح أسرع وبتقطع أقل
+• كل التطبيقات في Daybook: مرّر إبهامك على شريط الحروف للتنقل بين التطبيقات
+• تمرير الحروف في الشاشة الرئيسية لم يعد يفتح البحث أو قوائم الضغط المطوّل بالخطأ
+• إصلاح: معاينات الخلفيات كانت قد تبقى سوداء بعد التمرير السريع
+• جولة الشاشة الرئيسية تعرض الآن "اسحب للأسفل للبحث"، وكل جولة تظهر مرة واحدة فقط
+</ar>
+<de-DE>
+• Überall flüssiger: Alle Apps, Suche, Heute, Einstellungen und Theme-Auswahl öffnen schneller und ruckelfreier
+• Daybook Alle Apps: Daumen über die Buchstabenleiste ziehen, um durch Apps zu springen
+• Die Buchstabenleiste auf dem Startbildschirm öffnet nicht mehr versehentlich Suche oder Menüs
+• Behoben: Hintergrundvorschauen blieben nach schnellem Scrollen manchmal schwarz
+• Die Einführung zeigt jetzt „Nach unten wischen zum Suchen“, und jede Einführung erscheint nur einmal
+</de-DE>
+<es-ES>
+• Más fluido en todo: Todas las apps, Búsqueda, Hoy, Ajustes y elegir tema se abren más rápido y sin tirones
+• Todas las apps en Daybook: desliza el pulgar por la barra de letras para saltar entre apps
+• El desplazamiento por letras en el inicio ya no abre Búsqueda ni menús por error
+• Corregido: las vistas previas de fondos podían quedarse en negro tras un desplazamiento rápido
+• La guía de inicio ahora muestra "Desliza hacia abajo para buscar" y cada guía aparece solo una vez
+</es-ES>
+<fr-FR>
+• Plus fluide partout : Toutes les apps, Recherche, Aujourd'hui, Réglages et choix du thème s'ouvrent plus vite, sans saccades
+• Toutes les apps dans Daybook : faites glisser le pouce sur la barre de lettres pour naviguer
+• Le défilement par lettres de l'accueil n'ouvre plus la Recherche ni les menus par erreur
+• Corrigé : les aperçus de fonds d'écran pouvaient rester noirs après un défilement rapide
+• Le guide d'accueil montre désormais « Glissez vers le bas pour rechercher », et chaque guide n'apparaît qu'une fois
+</fr-FR>
+<hi-IN>
+• हर जगह ज़्यादा स्मूद: सभी ऐप्स, सर्च, Today, सेटिंग्स और थीम चुनना तेज़ी से और बिना अटके खुलते हैं
+• Daybook सभी ऐप्स: ऐप्स पर जाने के लिए अक्षर पट्टी पर अंगूठा सरकाएँ
+• होम पर अक्षर स्क्रॉल अब गलती से सर्च या लंबा-दबाने वाले मेन्यू नहीं खोलता
+• ठीक किया: तेज़ स्क्रॉल के बाद वॉलपेपर प्रीव्यू काले रह सकते थे
+• होम टूर में अब "सर्च के लिए नीचे स्वाइप करें" है, और हर टूर सिर्फ़ एक बार दिखता है
+</hi-IN>
+<id>
+• Lebih mulus di mana saja: Semua aplikasi, Pencarian, Hari Ini, Setelan, dan pemilihan tema terbuka lebih cepat tanpa patah-patah
+• Semua aplikasi di Daybook: geser ibu jari di baris huruf untuk melompat antar aplikasi
+• Gulir huruf di beranda tidak lagi membuka Pencarian atau menu tekan lama secara tidak sengaja
+• Diperbaiki: pratinjau wallpaper bisa tetap hitam setelah menggulir cepat
+• Tur beranda kini menampilkan "Geser ke bawah untuk mencari", dan setiap tur hanya muncul sekali
+</id>
+<it-IT>
+• Più fluido ovunque: Tutte le app, Ricerca, Oggi, Impostazioni e scelta del tema si aprono più velocemente e senza scatti
+• Tutte le app in Daybook: scorri il pollice sulla barra delle lettere per saltare tra le app
+• Lo scorrimento per lettere nella home non apre più per errore Ricerca o menu
+• Risolto: le anteprime degli sfondi potevano restare nere dopo uno scorrimento veloce
+• La guida della home ora mostra "Scorri in basso per cercare" e ogni guida appare una sola volta
+</it-IT>
+<ja-JP>
+• 全体がよりなめらかに：すべてのアプリ、検索、今日、設定、テーマ選択がより速く、カクつかずに開きます
+• Daybookのすべてのアプリ：文字バーを親指でなぞってアプリへジャンプ
+• ホームの文字スクロールで、検索や長押しメニューが誤って開かなくなりました
+• 修正：高速スクロール後に壁紙プレビューが黒いままになることがある問題
+• ホームのガイドに「下にスワイプして検索」を追加。各ガイドは一度だけ表示されます
+</ja-JP>
+<ko-KR>
+• 모든 곳이 더 부드럽게: 모든 앱, 검색, 오늘, 설정, 테마 선택이 더 빠르고 끊김 없이 열림
+• Daybook 모든 앱: 글자 막대를 엄지로 밀어 앱 사이를 이동
+• 홈의 글자 스크롤이 더 이상 실수로 검색이나 길게 누르기 메뉴를 열지 않음
+• 수정: 빠르게 스크롤하면 배경화면 미리보기가 검게 남던 문제
+• 홈 안내에 "아래로 밀어 검색" 추가, 각 안내는 한 번만 표시
+</ko-KR>
+<nl-NL>
+• Overal soepeler: Alle apps, Zoeken, Vandaag, Instellingen en thema kiezen openen sneller en zonder haperen
+• Alle apps in Daybook: schuif je duim over de letterbalk om door apps te springen
+• Letterscrollen op het startscherm opent niet meer per ongeluk Zoeken of menu's
+• Opgelost: achtergrondvoorbeelden konden zwart blijven na snel scrollen
+• De rondleiding toont nu "Veeg omlaag om te zoeken", en elke rondleiding verschijnt maar één keer
+</nl-NL>
+<pl-PL>
+• Płynniej wszędzie: Wszystkie aplikacje, Szukaj, Dziś, Ustawienia i wybór motywu otwierają się szybciej i bez zacięć
+• Wszystkie aplikacje w Daybook: przesuń kciukiem po pasku liter, by skakać między aplikacjami
+• Przewijanie literami na ekranie głównym nie otwiera już przypadkiem wyszukiwania ani menu
+• Naprawiono: podglądy tapet mogły zostać czarne po szybkim przewijaniu
+• Przewodnik pokazuje teraz „Przesuń w dół, by szukać”, a każdy przewodnik pojawia się tylko raz
+</pl-PL>
+<pt-BR>
+• Mais fluido em tudo: Todos os apps, Busca, Hoje, Configurações e escolha de tema abrem mais rápido e sem travadas
+• Todos os apps no Daybook: deslize o polegar pela barra de letras para pular entre apps
+• A rolagem por letras na tela inicial não abre mais a Busca nem menus por engano
+• Corrigido: prévias de papel de parede podiam ficar pretas após rolagem rápida
+• O tour da tela inicial agora mostra "Deslize para baixo para buscar", e cada tour aparece só uma vez
+</pt-BR>
+<ru-RU>
+• Плавнее везде: все приложения, поиск, «Сегодня», настройки и выбор темы открываются быстрее и без рывков
+• Все приложения в Daybook: проведите пальцем по полосе букв, чтобы перейти к приложениям
+• Прокрутка по буквам на главном экране больше не открывает поиск или меню случайно
+• Исправлено: превью обоев могли оставаться чёрными после быстрой прокрутки
+• В обучении появилось «Смахните вниз для поиска», и каждое обучение показывается только один раз
+</ru-RU>
+<tr-TR>
+• Her yerde daha akıcı: Tüm uygulamalar, Arama, Bugün, Ayarlar ve tema seçimi daha hızlı ve takılmadan açılır
+• Daybook Tüm uygulamalar: uygulamalara atlamak için başparmağınızı harf çubuğunda kaydırın
+• Ana ekrandaki harf kaydırma artık yanlışlıkla Aramayı veya menüleri açmıyor
+• Düzeltildi: hızlı kaydırmadan sonra duvar kâğıdı önizlemeleri siyah kalabiliyordu
+• Ana ekran turu artık "Aramak için aşağı kaydırın" adımını gösteriyor ve her tur yalnızca bir kez görünüyor
+</tr-TR>
+<uk>
+• Плавніше всюди: усі застосунки, пошук, «Сьогодні», налаштування й вибір теми відкриваються швидше й без ривків
+• Усі застосунки в Daybook: проведіть пальцем по смузі літер, щоб перейти до застосунків
+• Прокрутка за літерами на головному екрані більше не відкриває пошук чи меню випадково
+• Виправлено: попередній перегляд шпалер міг лишатися чорним після швидкої прокрутки
+• У навчанні з'явилося «Проведіть униз для пошуку», і кожне навчання показується лише раз
+</uk>
+<vi>
+• Mượt hơn ở mọi nơi: Tất cả ứng dụng, Tìm kiếm, Hôm nay, Cài đặt và chọn chủ đề mở nhanh hơn, không giật
+• Tất cả ứng dụng trong Daybook: trượt ngón cái trên thanh chữ cái để nhảy đến ứng dụng
+• Cuộn chữ cái ở màn hình chính không còn vô tình mở Tìm kiếm hay menu nhấn giữ
+• Đã sửa: ảnh xem trước hình nền có thể bị đen sau khi cuộn nhanh
+• Hướng dẫn màn hình chính giờ có "Vuốt xuống để tìm kiếm", và mỗi hướng dẫn chỉ hiện một lần
+</vi>
+<zh-CN>
+• 处处更流畅：所有应用、搜索、今天、设置和主题选择打开更快，不再卡顿
+• Daybook 所有应用：用拇指滑动字母栏即可快速跳转
+• 主屏幕字母滚动不再误开搜索或长按菜单
+• 修复：快速滚动后壁纸预览可能一直显示黑色
+• 主屏幕引导新增"下滑即可搜索"，每个引导只显示一次
+</zh-CN>
+<zh-TW>
+• 處處更流暢：所有應用程式、搜尋、今天、設定和主題選擇開啟更快，不再卡頓
+• Daybook 所有應用程式：用拇指滑動字母列即可快速跳轉
+• 主畫面字母捲動不再誤開搜尋或長按選單
+• 修正：快速捲動後桌布預覽可能一直顯示黑色
+• 主畫面導覽新增「向下滑動即可搜尋」，每個導覽只顯示一次
+</zh-TW>

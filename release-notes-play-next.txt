@@ -1,0 +1,190 @@
+<en-US>
+• New Distraction Check: a pause before distracting apps, with an optional nudge for nonstop scrolling (Premium)
+• New Unlocks: rest your phone and open the rest a few times a day
+• Daily Time: one shared budget for distracting apps
+• Daybook home and 18 quiet themes
+• Customise Home, 17 clocks, gestures
+• All wallpapers are now free
+• Smoother swipes and search, smaller download
+• Fixed: screens now update as soon as you allow access
+</en-US>
+<ar>
+• جديد: فحص التشتت: وقفة قبل التطبيقات المشتتة، مع تنبيه اختياري للتمرير المتواصل (Premium)
+• جديد: مرات الفتح: أرح هاتفك وافتح بقية التطبيقات بضع مرات يوميًا
+• الوقت اليومي: ميزانية مشتركة للتطبيقات المشتتة
+• واجهة Daybook و18 سمة هادئة
+• تخصيص الرئيسية و17 ساعة وإيماءات
+• كل الخلفيات مجانية الآن
+• تمرير وبحث أسلس، وتنزيل أصغر
+• إصلاح: تتحدث الشاشات فور منح الإذن
+</ar>
+<de-DE>
+• Neu: Ablenkungs-Check: Pause vor ablenkenden Apps, optional mit Hinweis bei endlosem Scrollen (Premium)
+• Neu: Freigaben: Handy ruhen lassen, den Rest ein paar Mal am Tag öffnen
+• Tageszeit: ein gemeinsames Budget für Ablenker
+• Daybook-Start und 18 ruhige Designs
+• Start anpassen, 17 Uhren, Gesten
+• Alle Hintergründe jetzt gratis
+• Flüssiger wischen und suchen, kleinerer Download
+• Behoben: Ansichten aktualisieren sich sofort nach der Freigabe
+</de-DE>
+<es-ES>
+• Nuevo Control de distracción: una pausa antes de apps que distraen, con aviso opcional de scroll sin fin (Premium)
+• Nuevo Desbloqueos: deja descansar el móvil y abre el resto unas veces al día
+• Tiempo diario: un límite compartido para distracciones
+• Inicio Daybook y 18 temas tranquilos
+• Personaliza el inicio, 17 relojes, gestos
+• Todos los fondos, gratis
+• Deslizar y buscar más fluido, descarga menor
+• Corregido: la pantalla se actualiza al dar permiso
+</es-ES>
+<fr-FR>
+• Nouveau : Pause distraction avant les apps distrayantes, avec rappel de défilement sans fin en option (Premium)
+• Nouveau : Déverrouillages : au repos, ouvrez le reste quelques fois par jour
+• Temps du jour : un budget commun aux distractions
+• Accueil Daybook et 18 thèmes calmes
+• Accueil personnalisable, 17 horloges, gestes
+• Tous les fonds d’écran sont gratuits
+• Plus fluide, téléchargement plus léger
+• Corrigé : l’écran s’actualise dès l’autorisation
+</fr-FR>
+<hi-IN>
+• नया ध्यान-भटकाव जाँच: भटकाने वाले ऐप से पहले एक विराम, और लगातार स्क्रॉल पर वैकल्पिक चेतावनी (Premium)
+• नया अनलॉक: फ़ोन को आराम दें, बाकी ऐप दिन में कुछ बार खोलें
+• दैनिक समय: भटकाने वाले ऐप्स के लिए साझा बजट
+• Daybook होम और 18 शांत थीम
+• होम बदलें, 17 घड़ियाँ, जेस्चर
+• सभी वॉलपेपर अब मुफ़्त
+• स्वाइप और सर्च ज़्यादा स्मूद, ऐप छोटा
+• ठीक किया: अनुमति देते ही स्क्रीन अपडेट होती है
+</hi-IN>
+<id>
+• Baru: Cek Distraksi: jeda sebelum aplikasi pengganggu, plus pengingat opsional saat gulir tanpa henti (Premium)
+• Baru: Buka Kunci: istirahatkan ponsel, buka sisanya beberapa kali sehari
+• Waktu Harian: satu jatah bersama untuk pengganggu
+• Beranda Daybook dan 18 tema tenang
+• Atur Beranda, 17 jam, gestur
+• Semua wallpaper kini gratis
+• Geser dan cari lebih mulus, unduhan lebih kecil
+• Perbaikan: layar langsung diperbarui setelah diizinkan
+</id>
+<it-IT>
+• Novità Controllo distrazioni: una pausa prima delle app che distraggono, con avviso opzionale per lo scroll continuo (Premium)
+• Novità Sblocchi: lascia riposare il telefono, apri il resto poche volte al giorno
+• Tempo giornaliero: un budget comune
+• Home Daybook e 18 temi quieti
+• Personalizza Home, 17 orologi, gesti
+• Tutti gli sfondi ora gratis
+• Scorrimento e ricerca più fluidi, app più leggera
+• Risolto: lo schermo si aggiorna dopo il permesso
+</it-IT>
+<ja-JP>
+• 新機能「ながら防止チェック」：気が散るアプリを開く前にひと呼吸。止まらないスクロールのお知らせも設定可能（Premium）
+• 新機能「アンロック」：スマホを休ませ、他のアプリは1日数回だけ開く
+• 1日の時間：気が散るアプリ共通の持ち時間
+• Daybookホームと静かなテーマ18種
+• ホームのカスタマイズ、時計17種、ジェスチャー
+• 壁紙がすべて無料に
+• スワイプと検索がなめらかに、アプリも軽量化
+• 修正：許可するとすぐ画面に反映されます
+</ja-JP>
+<ko-KR>
+• 새 기능 딴짓 체크: 방해되는 앱을 열기 전 잠깐 멈춤, 끝없는 스크롤 알림 선택 가능 (Premium)
+• 새 기능 잠금 해제: 휴대폰을 쉬게 하고 나머지 앱은 하루 몇 번만
+• 하루 시간: 방해 앱이 함께 쓰는 예산
+• Daybook 홈과 차분한 테마 18개
+• 홈 맞춤 설정, 시계 17종, 제스처
+• 모든 배경화면 무료
+• 더 부드러운 넘기기와 검색, 더 작아진 앱
+• 수정: 권한을 허용하면 화면이 바로 갱신돼요
+</ko-KR>
+<nl-NL>
+• Nieuw: Afleidingscheck: een pauze vóór afleidende apps, met optionele seintje bij eindeloos scrollen (Premium)
+• Nieuw: Ontgrendelingen: laat je telefoon rusten en open de rest een paar keer per dag
+• Dagtijd: één gedeeld budget voor afleiders
+• Daybook-start en 18 rustige thema’s
+• Start aanpassen, 17 klokken, gebaren
+• Alle achtergronden nu gratis
+• Soepeler vegen en zoeken, kleinere download
+• Opgelost: scherm werkt direct bij na toestemming
+</nl-NL>
+<pl-PL>
+• Nowość: Kontrola rozproszeń: pauza przed rozpraszającymi apkami i opcjonalny sygnał przy ciągłym przewijaniu (Premium)
+• Nowość: Odblokowania: daj telefonowi odpocząć, resztę otwieraj kilka razy dziennie
+• Czas dzienny: wspólny limit rozpraszaczy
+• Ekran Daybook i 18 spokojnych motywów
+• Własny ekran, 17 zegarów, gesty
+• Wszystkie tapety za darmo
+• Płynniejsze gesty i szukanie, mniejsza aplikacja
+• Poprawka: ekran odświeża się po zgodzie
+</pl-PL>
+<pt-BR>
+• Novo: Verificação de distração: uma pausa antes de apps que distraem, com aviso opcional de rolagem sem fim (Premium)
+• Novo: Desbloqueios: deixe o celular descansar e abra o resto poucas vezes ao dia
+• Tempo diário: um limite único para distrações
+• Início Daybook e 18 temas calmos
+• Personalize o início, 17 relógios, gestos
+• Todos os papéis de parede grátis
+• Deslizar e buscar mais fluidos, app menor
+• Corrigido: a tela atualiza ao permitir o acesso
+</pt-BR>
+<ru-RU>
+• Новое: «Проверка отвлечений»: пауза перед отвлекающими приложениями и по желанию сигнал при бесконечной прокрутке (Premium)
+• Новое: разблокировки: дайте телефону отдых, остальное открывайте несколько раз в день
+• Время на день: общий лимит
+• Экран Daybook и 18 спокойных тем
+• Настройка экрана, 17 часов, жесты
+• Все обои бесплатны
+• Плавнее свайпы и поиск, меньше размер
+• Исправлено: экран сразу обновляется после разрешения
+</ru-RU>
+<tr-TR>
+• Yeni Dikkat Kontrolü: dikkat dağıtan uygulamalardan önce bir duraklama, isteğe bağlı aralıksız kaydırma uyarısı (Premium)
+• Yeni Kilit Açmalar: telefonu dinlendirin, kalanını günde birkaç kez açın
+• Günlük Süre: ortak tek bütçe
+• Daybook ana ekranı ve 18 sakin tema
+• Ana ekranı özelleştirme, 17 saat, hareketler
+• Tüm duvar kâğıtları ücretsiz
+• Daha akıcı kaydırma ve arama, daha küçük uygulama
+• Düzeltildi: izin verince ekran hemen güncellenir
+</tr-TR>
+<uk>
+• Нове: «Перевірка відволікань»: пауза перед відволікаючими застосунками та за бажанням сигнал при безкінечному гортанні (Premium)
+• Нове: розблокування: дайте телефону спокій, решту відкривайте кілька разів на день
+• Час на день: спільний ліміт
+• Екран Daybook і 18 спокійних тем
+• Налаштування екрана, 17 годинників, жести
+• Усі шпалери безкоштовні
+• Плавніші свайпи й пошук, менший розмір
+• Виправлено: екран одразу оновлюється після дозволу
+</uk>
+<vi>
+• Mới: Kiểm tra xao nhãng: dừng một nhịp trước ứng dụng gây xao nhãng, tùy chọn nhắc khi cuộn không ngừng (Premium)
+• Mới: Mở khóa: cho điện thoại nghỉ, chỉ mở phần còn lại vài lần mỗi ngày
+• Thời gian mỗi ngày: một hạn mức chung
+• Màn hình Daybook và 18 chủ đề yên tĩnh
+• Tùy chỉnh màn hình, 17 đồng hồ, cử chỉ
+• Mọi hình nền đều miễn phí
+• Vuốt và tìm kiếm mượt hơn, ứng dụng nhẹ hơn
+• Đã sửa: màn hình cập nhật ngay khi cấp quyền
+</vi>
+<zh-CN>
+• 新增“分心检查”：打开易分心应用前先停一下，可选不停滚动提醒（Premium）
+• 新增“解锁”：让手机休息，其他应用每天只开几次
+• 每日时间：分心应用共享一份额度
+• Daybook 主屏和 18 款安静主题
+• 自定义主屏、17 款时钟、手势
+• 所有壁纸现已免费
+• 滑动与搜索更流畅，安装包更小
+• 修复：授权后界面立即更新
+</zh-CN>
+<zh-TW>
+• 新增「分心檢查」：開啟易分心應用程式前先停一下，可選不停捲動提醒（Premium）
+• 新增「解鎖」：讓手機休息，其他應用程式每天只開幾次
+• 每日時間：分心應用程式共用一份額度
+• Daybook 主畫面和 18 款安靜主題
+• 自訂主畫面、17 款時鐘、手勢
+• 所有桌布現已免費
+• 滑動與搜尋更流暢，安裝檔更小
+• 修正：授權後畫面立即更新
+</zh-TW>

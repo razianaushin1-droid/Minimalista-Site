@@ -1,0 +1,10 @@
+<en-US>
+• New Distraction Check: a pause before distracting apps, with an optional nudge for nonstop scrolling (Premium)
+• New Unlocks: rest your phone and open the rest a few times a day
+• Daily Time: one shared budget for distracting apps
+• Daybook home and 18 quiet themes
+• Customise Home, 17 clocks, gestures
+• All wallpapers are now free
+• Smoother swipes and search, smaller download
+• Fixed: screens now update as soon as you allow access
+</en-US>

@@ -1,0 +1,227 @@
+<en-US>
+• Daybook home: your day in words and minutes
+• 18 new quiet themes, 12 colours each (Premium)
+• Notification panel and gesture controls
+• Redesigned calm tools: Focus, Time Budget, Scroll Break and more
+• Your Calm page (Premium), better Usage Goals and Hidden Apps
+• New app menu and App Dashboard
+• Customise Home with live preview, 17 clocks
+• New Today header, all wallpapers free
+• Smoother, faster, smaller download
+</en-US>
+
+<ar>
+• واجهة Daybook: يومك بالكلمات والدقائق
+• 18 سمة هادئة جديدة، 12 لونًا لكل منها (Premium)
+• لوحة إشعارات والتحكم بالإيماءات
+• أدوات هدوء بتصميم جديد: التركيز وميزانية الوقت واستراحة التمرير والمزيد
+• صفحة هدوئك (Premium)، وأهداف استخدام وتطبيقات مخفية أفضل
+• قائمة تطبيقات جديدة ولوحة التطبيق
+• تخصيص الشاشة الرئيسية بمعاينة حية و17 ساعة
+• رأس جديد لصفحة اليوم، وكل الخلفيات مجانية
+• أسلس وأسرع وتنزيل أصغر
+</ar>
+
+<de-DE>
+• Daybook: dein Tag in Worten und Minuten
+• 18 neue ruhige Designs, je 12 Farben (Premium)
+• Benachrichtigungsfeld und Gesten
+• Neue Ruhe-Tools: Fokus, Zeitbudget, Scrollpause und mehr
+• Seite „Deine Ruhe“ (Premium), bessere Nutzungsziele und versteckte Apps
+• Neues App-Menü und App-Dashboard
+• Startbildschirm anpassen mit Live-Vorschau, 17 Uhren
+• Neuer Heute-Kopf, alle Hintergründe gratis
+• Flüssiger, schneller, kleiner
+</de-DE>
+
+<es-ES>
+• Inicio Daybook: tu día en palabras y minutos
+• 18 temas tranquilos nuevos, 12 colores cada uno (Premium)
+• Panel de notificaciones y gestos
+• Herramientas renovadas: Enfoque, Tiempo, Pausa de scroll y más
+• Página Tu calma (Premium), mejores Objetivos y Apps ocultas
+• Nuevo menú de apps y Panel de la app
+• Personalizar inicio en vivo, 17 relojes
+• Nueva cabecera de Hoy, fondos gratis
+• Más fluida, rápida y ligera
+</es-ES>
+
+<fr-FR>
+• Accueil Daybook : votre journée en mots et minutes
+• 18 nouveaux thèmes calmes, 12 couleurs chacun (Premium)
+• Panneau de notifications et gestes
+• Outils repensés : Focus, Budget temps, Pause défilement et plus
+• Page Votre calme (Premium), Objectifs et Apps masquées améliorés
+• Nouveau menu d’app et tableau de bord
+• Personnaliser l’accueil en direct, 17 horloges
+• Nouvel en-tête Aujourd’hui, fonds gratuits
+• Plus fluide, rapide et léger
+</fr-FR>
+
+<hi-IN>
+• Daybook होम: आपका दिन शब्दों और मिनटों में
+• 18 नई शांत थीम, हर एक में 12 रंग (Premium)
+• सूचना पैनल और जेस्चर नियंत्रण
+• नए सुकून टूल: फ़ोकस, टाइम बजट, स्क्रॉल ब्रेक और भी
+• आपका सुकून पेज (Premium), बेहतर उपयोग लक्ष्य और छिपे ऐप्स
+• नया ऐप मेनू और ऐप डैशबोर्ड
+• लाइव प्रीव्यू के साथ होम कस्टमाइज़ करें, 17 घड़ियाँ
+• नया आज हेडर, सभी वॉलपेपर मुफ़्त
+• ज़्यादा स्मूद, तेज़ और छोटा
+</hi-IN>
+
+<id>
+• Beranda Daybook: harimu dalam kata dan menit
+• 18 tema tenang baru, 12 warna masing-masing (Premium)
+• Panel notifikasi dan kontrol gestur
+• Alat tenang baru: Fokus, Anggaran Waktu, Jeda Gulir, dan lainnya
+• Halaman Tenangmu (Premium), Target dan Aplikasi Tersembunyi lebih baik
+• Menu aplikasi dan Dasbor Aplikasi baru
+• Sesuaikan Beranda dengan pratinjau, 17 jam
+• Header Hari Ini baru, wallpaper gratis
+• Lebih mulus, cepat, dan kecil
+</id>
+
+<it-IT>
+• Home Daybook: la giornata in parole e minuti
+• 18 nuovi temi calmi, 12 colori ciascuno (Premium)
+• Pannello notifiche e gesti
+• Strumenti rinnovati: Focus, Budget di tempo, Pausa scorrimento e altro
+• Pagina La tua calma (Premium), Obiettivi e App nascoste migliori
+• Nuovo menu app e Dashboard app
+• Personalizza Home dal vivo, 17 orologi
+• Nuova intestazione Oggi, sfondi gratis
+• Più fluida, veloce e leggera
+</it-IT>
+
+<ja-JP>
+• Daybookホーム：一日を言葉と分で表示
+• 新しい静かなテーマ18種、各12色（Premium）
+• 通知パネルとジェスチャー操作
+• 刷新した集中ツール：フォーカス、時間予算、スクロール休憩など
+• あなたの静けさページ（Premium）、使用目標と非表示アプリを改善
+• 新しいアプリメニューとアプリダッシュボード
+• ライブプレビュー付きホームのカスタマイズ、時計17種
+• 新しい今日ヘッダー、壁紙はすべて無料
+• よりなめらかに、速く、軽く
+</ja-JP>
+
+<ko-KR>
+• Daybook 홈: 하루를 말과 분으로
+• 새로운 차분한 테마 18종, 각 12가지 색상(Premium)
+• 알림 패널과 제스처 제어
+• 새로워진 평온 도구: 집중, 시간 예산, 스크롤 휴식 등
+• 나의 평온 페이지(Premium), 더 나아진 사용 목표와 숨긴 앱
+• 새 앱 메뉴와 앱 대시보드
+• 실시간 미리보기로 홈 맞춤 설정, 시계 17종
+• 새로운 오늘 헤더, 모든 배경화면 무료
+• 더 부드럽고 빠르고 가벼워짐
+</ko-KR>
+
+<nl-NL>
+• Daybook-start: je dag in woorden en minuten
+• 18 nieuwe rustige thema’s, elk 12 kleuren (Premium)
+• Meldingenpaneel en gebaren
+• Vernieuwde rusttools: Focus, Tijdbudget, Scrollpauze en meer
+• Pagina Jouw rust (Premium), betere Gebruiksdoelen en Verborgen apps
+• Nieuw appmenu en App-dashboard
+• Start aanpassen met live voorbeeld, 17 klokken
+• Nieuwe Vandaag-kop, alle achtergronden gratis
+• Soepeler, sneller, kleiner
+</nl-NL>
+
+<pl-PL>
+• Ekran Daybook: twój dzień w słowach i minutach
+• 18 nowych spokojnych motywów, po 12 kolorów (Premium)
+• Panel powiadomień i gesty
+• Nowe narzędzia: Skupienie, Budżet czasu, Przerwa w przewijaniu i więcej
+• Strona Twój spokój (Premium), lepsze Cele i Ukryte aplikacje
+• Nowe menu aplikacji i Panel aplikacji
+• Dostosuj ekran na żywo, 17 zegarów
+• Nowy nagłówek Dziś, tapety za darmo
+• Płynniej, szybciej, mniej danych
+</pl-PL>
+
+<pt-BR>
+• Tela Daybook: seu dia em palavras e minutos
+• 18 novos temas calmos, 12 cores cada (Premium)
+• Painel de notificações e gestos
+• Ferramentas renovadas: Foco, Orçamento de tempo, Pausa de rolagem e mais
+• Página Sua calma (Premium), Metas de uso e Apps ocultos melhores
+• Novo menu de apps e Painel do app
+• Personalizar a tela ao vivo, 17 relógios
+• Novo cabeçalho do Hoje, papéis de parede grátis
+• Mais suave, rápido e leve
+</pt-BR>
+
+<ru-RU>
+• Экран Daybook: ваш день в словах и минутах
+• 18 новых спокойных тем, по 12 цветов (Premium)
+• Панель уведомлений и жесты
+• Новые инструменты: Фокус, Лимит времени, Пауза прокрутки и другое
+• Страница «Ваш покой» (Premium), улучшены цели и скрытые приложения
+• Новое меню и панель приложения
+• Настройка экрана с живым превью, 17 часов
+• Новый заголовок «Сегодня», обои бесплатно
+• Плавнее, быстрее, легче
+</ru-RU>
+
+<tr-TR>
+• Daybook: gününüz kelimeler ve dakikalarla
+• 18 yeni sakin tema, her biri 12 renk (Premium)
+• Bildirim paneli ve hareket kontrolleri
+• Yenilenen araçlar: Odak, Zaman Bütçesi, Kaydırma Molası ve dahası
+• Sakinliğin sayfası (Premium), daha iyi Hedefler ve Gizli Uygulamalar
+• Yeni uygulama menüsü ve Uygulama Paneli
+• Canlı önizlemeyle Ana Ekranı Özelleştir, 17 saat
+• Yeni Bugün başlığı, duvar kâğıtları ücretsiz
+• Daha akıcı, hızlı ve küçük
+</tr-TR>
+
+<uk>
+• Екран Daybook: ваш день у словах і хвилинах
+• 18 нових спокійних тем, по 12 кольорів (Premium)
+• Панель сповіщень і жести
+• Нові інструменти: Фокус, Ліміт часу, Пауза гортання та інше
+• Сторінка «Ваш спокій» (Premium), кращі цілі й приховані застосунки
+• Нове меню й панель застосунку
+• Налаштування екрана з живим переглядом, 17 годинників
+• Новий заголовок «Сьогодні», шпалери безкоштовні
+• Плавніше, швидше, легше
+</uk>
+
+<vi>
+• Màn hình Daybook: ngày của bạn bằng chữ và phút
+• 18 chủ đề yên tĩnh mới, mỗi chủ đề 12 màu (Premium)
+• Bảng thông báo và cử chỉ
+• Công cụ mới: Tập trung, Ngân sách thời gian, Nghỉ cuộn và hơn nữa
+• Trang Bình yên của bạn (Premium), Mục tiêu và Ứng dụng ẩn tốt hơn
+• Menu ứng dụng và Bảng điều khiển mới
+• Tùy chỉnh màn hình xem trực tiếp, 17 đồng hồ
+• Tiêu đề Hôm nay mới, hình nền miễn phí
+• Mượt hơn, nhanh hơn, nhẹ hơn
+</vi>
+
+<zh-CN>
+• Daybook 主屏：用文字和分钟呈现你的一天
+• 18 款全新宁静主题，每款 12 种颜色（Premium）
+• 通知面板和手势控制
+• 全新平静工具：专注、时间预算、滚动休息等
+• 你的平静页面（Premium），更好的使用目标和隐藏应用
+• 全新应用菜单和应用仪表板
+• 实时预览自定义主屏，17 款时钟
+• 全新今日标题，所有壁纸免费
+• 更流畅、更快、更小
+</zh-CN>
+
+<zh-TW>
+• Daybook 主畫面：用文字和分鐘呈現你的一天
+• 18 款全新寧靜主題，每款 12 種顏色（Premium）
+• 通知面板和手勢控制
+• 全新平靜工具：專注、時間預算、捲動休息等
+• 你的平靜頁面（Premium），更好的使用目標和隱藏 App
+• 全新 App 選單和 App 儀表板
+• 即時預覽自訂主畫面，17 款時鐘
+• 全新今日標題，所有桌布免費
+• 更流暢、更快、更小
+</zh-TW>
