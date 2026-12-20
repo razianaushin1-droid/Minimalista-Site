@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Minimalista Terms of Service</title>
+<meta name="description" content="Terms of Service for Minimalista, an Android home-screen launcher by Lunar Sprint: using the app, Minimalista Premium and the free trial, subscriptions and refunds through Google Play, and your responsibilities." />
+<meta name="color-scheme" content="dark light" />
+<style>
+  :root{
+    --bg:#0b0b0d; --bg-2:#101014; --surface:#141418; --surface-2:#1b1b21;
+    --line:#26262e; --line-soft:#1e1e25;
+    --text:#f5f5f6; --muted:#a6a6b0; --faint:#6e6e78;
+    --accent:#c3f53c; --accent-soft:rgba(195,245,60,.14); --accent-ink:#12140a;
+    --amber:#f4c14e;
+    --r-lg:26px; --r-md:18px; --r-sm:12px;
+    --maxw:820px;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#f4f4f0; --bg-2:#eeeeea; --surface:#ffffff; --surface-2:#f4f4ef;
+      --line:#e4e4dd; --line-soft:#eceae3;
+      --text:#161619; --muted:#55555f; --faint:#8b8b93;
+      --accent:#5b8c0a; --accent-soft:rgba(91,140,10,.12); --accent-ink:#ffffff;
+      --amber:#b7791f;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--text);
+    font-family:var(--sans);font-size:17px;line-height:1.68;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-soft)}
+  .hero::before{
+    content:"";position:absolute;inset:-40% 0 auto 0;height:620px;pointer-events:none;
+    background:
+      radial-gradient(52% 60% at 78% 8%, color-mix(in srgb,var(--accent) 22%, transparent), transparent 70%),
+      radial-gradient(40% 50% at 12% 0%, color-mix(in srgb,var(--accent) 12%, transparent), transparent 70%);
+    filter:saturate(1.1);
+  }
+  .hero-inner{position:relative;max-width:var(--maxw);margin:0 auto;padding:64px 24px 54px}
+  .brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.01em;font-size:1.05rem}
+  .brand .mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:var(--accent);color:var(--accent-ink)}
+  .brand .mark svg{width:20px;height:20px}
+  .eyebrow{margin:38px 0 14px;font-family:var(--mono);font-size:.8rem;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent)}
+  h1{margin:0;font-size:clamp(2.5rem,7.5vw,4rem);line-height:1.02;letter-spacing:-.035em;font-weight:820}
+  h1 .dim{color:var(--muted)}
+  .sub{margin:20px 0 0;max-width:58ch;color:var(--muted);font-size:1.12rem;line-height:1.6}
+  .meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--faint);font-size:.9rem}
+  .meta b{color:var(--text);font-weight:600}
+
+  /* ---------- TOC ---------- */
+  .toc{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 4px}
+  .toc a{font-size:.83rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;
+    padding:7px 14px;transition:.18s}
+  .toc a:hover{color:var(--text);border-color:color-mix(in srgb,var(--accent) 55%,var(--line));
+    background:var(--accent-soft)}
+
+  /* ---------- At a glance ---------- */
+  .glance{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:36px 0 8px}
+  @media(min-width:640px){.glance{grid-template-columns:repeat(4,1fr)}}
+  .g-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:18px 18px 20px}
+  .g-card .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:var(--accent-soft);color:var(--accent);margin-bottom:14px}
+  .g-card .ic svg{width:19px;height:19px}
+  .g-card h4{margin:0 0 3px;font-size:.98rem;font-weight:700;letter-spacing:-.01em}
+  .g-card p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.5}
+
+  /* ---------- Sections ---------- */
+  main{padding:22px 0 40px}
+  section{margin:52px 0}
+  .sec-head{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+  .sec-num{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+    font-family:var(--mono);font-size:.82rem;font-weight:700;color:var(--accent);
+    background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent)}
+  h2{margin:0;font-size:1.55rem;letter-spacing:-.02em;font-weight:760}
+  h3{margin:26px 0 6px;font-size:1.06rem;font-weight:680;letter-spacing:-.01em}
+  p{margin:13px 0;color:var(--text)}
+  .lead{color:var(--muted)}
+  ul{margin:14px 0;padding-left:0;list-style:none}
+  li{position:relative;padding-left:26px;margin:9px 0;color:var(--text)}
+  li::before{content:"";position:absolute;left:4px;top:.66em;width:7px;height:7px;border-radius:50%;
+    background:var(--accent)}
+  a.link{color:var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 40%,transparent);
+    transition:.18s;padding-bottom:1px}
+  a.link:hover{border-bottom-color:var(--accent)}
+  code{font-family:var(--mono);font-size:.82em;background:var(--surface-2);border:1px solid var(--line);
+    border-radius:7px;padding:2px 7px;color:var(--muted);white-space:nowrap}
+
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px 26px}
+  .card.accent{border-color:color-mix(in srgb,var(--accent) 42%,var(--line));
+    background:linear-gradient(180deg,var(--accent-soft),transparent 60%),var(--surface)}
+  .pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+  .pill{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+    padding:6px 13px;font-size:.8rem;color:var(--muted);font-weight:500}
+
+  /* ---------- Permission list ---------- */
+  .perm{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--line-soft)}
+  .perm:first-child{border-top:0;padding-top:6px}
+  .perm .picon{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+    background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+  .perm .picon svg{width:21px;height:21px}
+  .perm .body{flex:1;min-width:0}
+  .perm .top{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:3px}
+  .perm .name{font-weight:700;font-size:1.02rem;letter-spacing:-.01em}
+  .perm .why{margin:2px 0 4px;color:var(--text)}
+  .perm .where{margin:0;color:var(--faint);font-size:.9rem}
+  .tag{font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;
+    padding:4px 9px;border-radius:999px;white-space:nowrap}
+  .tag.local{background:var(--accent-soft);color:var(--accent)}
+  .tag.sent{background:color-mix(in srgb,var(--amber) 20%,transparent);color:var(--amber)}
+  .tag.opt{background:var(--surface-2);color:var(--faint)}
+
+  /* ---------- Data-safety table ---------- */
+  .ds{display:grid;gap:12px;margin-top:16px}
+  .ds-row{display:grid;grid-template-columns:1fr auto;gap:10px 18px;align-items:center;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:14px 16px}
+  .ds-row .k{font-weight:600}
+  .ds-row .v{color:var(--accent);font-weight:700;font-size:.9rem}
+  .ds-row .v.no{color:var(--faint)}
+
+  hr.rule{border:0;height:1px;background:var(--line-soft);margin:0}
+
+  footer{border-top:1px solid var(--line-soft);margin-top:20px}
+  .foot-inner{max-width:var(--maxw);margin:0 auto;padding:34px 24px 60px;color:var(--faint);
+    font-size:.9rem;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+  .foot-inner a{color:var(--muted)}
+  .foot-inner a:hover{color:var(--text)}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="brand">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 4 7l8 5 8-5-8-5Zm0 20-8-5V9l8 5 8-5v8l-8 5Z"/></svg></span>
+        Minimalista
+      </span>
+      <p class="eyebrow">Terms of Service</p>
+      <h1>The fair<br /><span class="dim">print.</span></h1>
+      <p class="sub">These terms explain what you can expect from Minimalista and what we ask of you. We’ve kept them short and plain. Please read them together with our <a class="link" href="privacy-policy.html">Privacy Policy</a>.</p>
+      <div class="meta">
+        <span>Effective&nbsp;<b>24 November 2026</b></span>
+        <span>Last updated&nbsp;<b>25 November 2026</b></span>
+        <span>App&nbsp;<b>com.minimalista.launcher</b></span>
+      </div>
+      <nav class="toc" aria-label="Sections">
+        <a href="#agree">Agreeing</a><a href="#app">The app</a><a href="#premium">Premium &amp; trial</a><a href="#billing">Billing &amp; refunds</a>
+        <a href="#use">Fair use</a><a href="#third">Other services</a><a href="#wellbeing">Wellbeing &amp; driving</a><a href="#liability">Liability</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main>
+      <section id="agree">
+        <div class="sec-head"><span class="sec-num">1</span><h2>Agreeing to these terms</h2></div>
+        <p>Minimalista is made by <strong>Lunar Sprint</strong> (“we”, “us”). By ticking the box during setup or by using the app, you agree to these terms. If you don’t agree, please don’t use the app; you can uninstall it at any time and your phone’s previous home screen comes back.</p>
+        <p>You need to be old enough to accept these terms where you live, or have a parent or guardian accept them for you.</p>
+      </section>
+
+      <section id="app">
+        <div class="sec-head"><span class="sec-num">2</span><h2>The app and your licence</h2></div>
+        <p>Minimalista is a home-screen launcher for Android. We give you a personal, non-exclusive, non-transferable licence to install and use it on devices you own or control, for your own use.</p>
+        <ul>
+          <li>The app, its design, themes, artwork, text and code belong to us or our licensors. Fonts and open-source parts are used under their own licences.</li>
+          <li>We keep improving the app. Features may change, move between free and Premium, or be removed. We’ll try not to take away something you paid for; if a paid feature goes away for good, the rest of Premium stays.</li>
+          <li>Minimalista replaces your home screen only while it is set as the default home app. You can switch back in Android settings whenever you like.</li>
+        </ul>
+      </section>
+
+      <section id="premium">
+        <div class="sec-head"><span class="sec-num">3</span><h2>Minimalista Premium and the free trial</h2></div>
+        <p>The launcher and its Classic home are free to use. Minimalista has five homes: Classic, Daybook, Essential, Glow and Liquid. <strong>Premium</strong> unlocks the widget board, the Daybook, Essential, Glow and Liquid homes, and customisation such as themes, fonts, clocks, wallpapers and layout.</p>
+        <ul>
+          <li><strong>Free trial.</strong> A 7-day trial starts by itself when you finish setting up. It needs no payment method and does not turn into a paid plan on its own.</li>
+          <li><strong>After the trial.</strong> The launcher keeps working and the look you chose stays. Changing Premium features then needs a plan.</li>
+          <li><strong>Plans.</strong> Premium is offered as a yearly subscription and as a one-time lifetime purchase. Prices are shown in the app and on Google Play before you pay, in your local currency, and may include taxes.</li>
+        </ul>
+      </section>
+
+      <section id="billing">
+        <div class="sec-head"><span class="sec-num">4</span><h2>Billing, renewals and refunds</h2></div>
+        <p>All payments are handled by <strong>Google Play</strong>. We never see your card or payment details.</p>
+        <ul>
+          <li><strong>Subscriptions renew automatically</strong> at the end of each period unless you cancel at least 24 hours before it ends. You can cancel any time in the Google Play app under <em>Payments &amp; subscriptions → Subscriptions</em>. Premium stays on until the end of the period you paid for.</li>
+          <li><strong>Lifetime</strong> is a single payment for Premium on the Google account you bought it with, for as long as the app is available.</li>
+          <li><strong>Refunds</strong> follow Google Play’s refund policy. You can request one through Google Play, and we’ll also look at requests sent to us by email. Uninstalling the app does not cancel a subscription.</li>
+          <li>If we change a subscription price, Google Play tells you before it applies, and you can cancel before then.</li>
+        </ul>
+      </section>
+
+      <section id="use">
+        <div class="sec-head"><span class="sec-num">5</span><h2>Fair use</h2></div>
+        <p>Please don’t:</p>
+        <ul>
+          <li>copy, resell, or redistribute the app or its themes and artwork;</li>
+          <li>reverse-engineer it or get around Premium or the trial, except where the law allows it;</li>
+          <li>use it to break the law or to harm, spy on or harass anyone.</li>
+        </ul>
+      </section>
+
+      <section id="third">
+        <div class="sec-head"><span class="sec-num">6</span><h2>Other apps and services</h2></div>
+        <p>Minimalista opens and works alongside apps and services we don’t control: the apps on your phone, the messaging apps whose notifications appear in Inbox and Quiet Digest, Google Play (including its in-app review window), Firebase, the Open-Meteo weather service, and the Reddit and Telegram communities linked from Settings. Their own terms and privacy policies apply to them. We’re not responsible for what they do, how they work, or whether they’re available.</p>
+        <p>Features such as Inbox replies, Quiet Digest, Focus, Driving and usage insights only work with the Android permissions you choose to grant, and depend on how your phone and those apps behave. Android or other apps can change in ways that stop a feature from working.</p>
+      </section>
+
+      <section id="wellbeing">
+        <div class="sec-head"><span class="sec-num">7</span><h2>Wellbeing tools and driving</h2></div>
+        <ul>
+          <li><strong>Not medical advice.</strong> Mindful Open, Scroll Break, time budgets, Focus, Modes and insights are tools to help you use your phone with intention. They are not a medical or therapeutic service. If you’re struggling, please talk to a qualified professional.</li>
+          <li><strong>They can be switched off.</strong> These tools are meant to help, not to lock you out. Don’t rely on them to block access in an emergency; you can always reach the phone dialler and emergency calls.</li>
+          <li><strong>Driving.</strong> Driving mode is meant to reduce distraction, not to make phone use while driving safe. Follow the law and keep your attention on the road. Set things up before you set off.</li>
+        </ul>
+      </section>
+
+      <section id="liability">
+        <div class="sec-head"><span class="sec-num">8</span><h2>Warranty and liability</h2></div>
+        <p>We work hard to make Minimalista reliable, but it is provided <strong>“as is”</strong> and <strong>“as available”</strong>. To the extent the law allows, we make no promises that it will be error-free or always available, and we aren’t liable for indirect or consequential losses, such as missed notifications, lost data or lost time.</p>
+        <p>Where the law allows us to limit our liability, our total liability to you is limited to the amount you paid for Premium in the 12 months before the claim. Nothing in these terms limits rights you have under consumer law that can’t be waived.</p>
+      </section>
+
+      <section id="end">
+        <div class="sec-head"><span class="sec-num">9</span><h2>Ending, changes and law</h2></div>
+        <ul>
+          <li>You can stop using Minimalista at any time by switching home apps or uninstalling it. To delete your data, see <a class="link" href="data-deletion.html">Data deletion</a>.</li>
+          <li>We may suspend your licence if you seriously break these terms.</li>
+          <li>If these terms change, we’ll update this page and the “Last updated” date. For important changes we’ll tell you in the app before they apply. Continuing to use the app afterwards means you accept the new terms.</li>
+          <li>These terms are governed by the laws of Bangladesh, without taking away the protection of the consumer laws where you live.</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <div class="sec-head"><span class="sec-num">10</span><h2>Contact us</h2></div>
+        <div class="card">
+          <p style="margin:0 0 6px">Questions about these terms, Premium or a refund?</p>
+          <p style="margin:0;font-size:1.15rem;font-weight:700"><a class="link" href="mailto:lunarsprintapps@gmail.com">lunarsprintapps@gmail.com</a></p>
+          <p class="lead" style="margin:10px 0 0;font-size:.9rem">Developer of record: <strong>Lunar Sprint</strong> · <strong>Dhaka, Bangladesh</strong></p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="foot-inner">
+      <span>© <span id="yr">2026</span> Lunar Sprint. Minimalista.</span>
+      <span><a href="index.html">Home</a> · <a href="privacy-policy.html">Privacy policy</a> · <a href="data-deletion.html">Data deletion</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
