@@ -1,0 +1,171 @@
+<en-US>
+• New Low Battery Home: a black, still home when power is low
+• New events ring and calendar widget (widget is Premium)
+• New tap sounds and vibration (Premium)
+• Try Premium looks, Today or taps for 5 minutes
+• Weather now from MET Norway, never guessed
+• Less motion in Battery Saver
+• Fixed: sound in driving mode, language change, long press
+</en-US>
+<ar>
+• جديد: شاشة البطارية المنخفضة، سوداء وساكنة
+• جديد: حلقة المواعيد وأداة التقويم (الأداة Premium)
+• جديد: أصوات اللمس والاهتزاز (Premium)
+• جرّب المظاهر أو اليوم أو اللمس 5 دقائق
+• الطقس الآن من MET Norway، بلا تخمين
+• حركة أقل مع توفير البطارية
+• إصلاح: الصوت أثناء القيادة وتغيير اللغة والضغط المطوّل
+</ar>
+<de-DE>
+• Neu: Startbildschirm bei schwachem Akku, schwarz und ruhig
+• Neu: Terminring und Kalender-Widget (Widget: Premium)
+• Neu: Tipptöne und Vibration (Premium)
+• Looks, Heute oder Tipptöne 5 Minuten testen
+• Wetter jetzt von MET Norway, nie geschätzt
+• Weniger Bewegung im Energiesparmodus
+• Behoben: Ton im Fahrmodus, Sprachwechsel, langes Drücken
+</de-DE>
+<es-ES>
+• Nuevo: inicio con poca batería, negro y quieto
+• Nuevo: anillo de eventos y widget de calendario (Premium el widget)
+• Nuevo: sonidos y vibración al tocar (Premium)
+• Prueba estilos, Hoy o toques 5 minutos
+• El tiempo ahora es de MET Norway, sin inventar
+• Menos movimiento con ahorro de batería
+• Corregido: sonido al conducir, idioma, pulsación larga
+</es-ES>
+<fr-FR>
+• Nouveau : accueil batterie faible, noir et immobile
+• Nouveau : anneau d’événements et widget agenda (widget Premium)
+• Nouveau : sons et vibrations au toucher (Premium)
+• Essayez styles, Aujourd’hui ou sons 5 minutes
+• Météo fournie par MET Norway, jamais inventée
+• Moins d’animations en économie de batterie
+• Corrigé : son en conduite, langue, appui long
+</fr-FR>
+<hi-IN>
+• नया: कम बैटरी वाली काली, स्थिर होम
+• नया: इवेंट रिंग और कैलेंडर विजेट (विजेट Premium)
+• नया: टैप की आवाज़ और कंपन (Premium)
+• लुक, Today या टैप 5 मिनट आज़माएं
+• मौसम अब MET Norway से, अंदाज़ा नहीं
+• बैटरी सेवर में कम एनिमेशन
+• ठीक किया: ड्राइविंग में आवाज़, भाषा बदलना, लंबा दबाना
+</hi-IN>
+<id>
+• Baru: beranda baterai lemah, hitam dan diam
+• Baru: cincin acara dan widget kalender (widget Premium)
+• Baru: suara ketuk dan getar (Premium)
+• Coba tampilan, Today, atau ketuk 5 menit
+• Cuaca kini dari MET Norway, tanpa tebakan
+• Animasi berkurang saat penghemat baterai
+• Diperbaiki: suara saat menyetir, bahasa, tekan lama
+</id>
+<it-IT>
+• Novità: home con batteria scarica, nera e ferma
+• Novità: anello eventi e widget calendario (widget Premium)
+• Novità: suoni e vibrazione al tocco (Premium)
+• Prova stili, Oggi o suoni per 5 minuti
+• Meteo ora da MET Norway, mai inventato
+• Meno animazioni con risparmio energetico
+• Risolti: audio in guida, cambio lingua, pressione lunga
+</it-IT>
+<ja-JP>
+• 新機能：黒くて動かない低バッテリーホーム
+• 新機能：予定リングとカレンダーウィジェット（ウィジェットはPremium）
+• 新機能：タップ音とバイブ（Premium）
+• デザイン、Today、タップ音を5分間お試し
+• 天気はMET Norway提供に。推測値は表示しません
+• バッテリーセーバー中は動きを抑制
+• 修正：運転モードの音、言語切替、長押し
+</ja-JP>
+<ko-KR>
+• 새 기능: 검고 움직임 없는 배터리 부족 홈
+• 새 기능: 일정 링과 캘린더 위젯(위젯은 Premium)
+• 새 기능: 탭 소리와 진동(Premium)
+• 스타일, Today, 탭 소리를 5분 체험
+• 날씨는 이제 MET Norway, 추측값 없음
+• 절전 모드에서 움직임 감소
+• 수정: 운전 모드 소리, 언어 변경, 길게 누르기
+</ko-KR>
+<nl-NL>
+• Nieuw: startscherm bij lege batterij, zwart en stil
+• Nieuw: agendaring en kalenderwidget (widget Premium)
+• Nieuw: tikgeluid en trilling (Premium)
+• Probeer looks, Vandaag of tikken 5 minuten
+• Weer nu van MET Norway, nooit geschat
+• Minder beweging bij batterijbesparing
+• Opgelost: geluid bij rijden, taal wisselen, lang drukken
+</nl-NL>
+<pl-PL>
+• Nowość: czarny, nieruchomy ekran przy słabej baterii
+• Nowość: pierścień wydarzeń i widżet kalendarza (widżet Premium)
+• Nowość: dźwięki i wibracje dotyku (Premium)
+• Wypróbuj wygląd, Dziś lub dźwięki przez 5 minut
+• Pogoda z MET Norway, bez zgadywania
+• Mniej animacji przy oszczędzaniu baterii
+• Naprawiono: dźwięk w aucie, język, długie naciśnięcie
+</pl-PL>
+<pt-BR>
+• Novo: tela de bateria fraca, preta e parada
+• Novo: anel de eventos e widget de calendário (widget Premium)
+• Novo: sons e vibração ao toque (Premium)
+• Teste visuais, Hoje ou toques por 5 minutos
+• Clima agora do MET Norway, sem chutes
+• Menos movimento na economia de bateria
+• Corrigido: som ao dirigir, troca de idioma, toque longo
+</pt-BR>
+<ru-RU>
+• Новое: чёрный неподвижный экран при низком заряде
+• Новое: кольцо событий и виджет календаря (виджет Premium)
+• Новое: звуки и вибрация касаний (Premium)
+• Темы, «Сегодня» или звуки на 5 минут
+• Погода от MET Norway, без догадок
+• Меньше анимации при энергосбережении
+• Исправлено: звук за рулём, смена языка, долгое нажатие
+</ru-RU>
+<tr-TR>
+• Yeni: düşük pilde siyah, hareketsiz ana ekran
+• Yeni: etkinlik halkası ve takvim widget’ı (widget Premium)
+• Yeni: dokunma sesi ve titreşim (Premium)
+• Görünümleri, Bugün’ü veya sesleri 5 dakika dene
+• Hava durumu artık MET Norway’den, tahmin yok
+• Pil tasarrufunda daha az hareket
+• Düzeltildi: sürüşte ses, dil değiştirme, uzun basma
+</tr-TR>
+<uk>
+• Нове: чорний нерухомий екран при низькому заряді
+• Нове: кільце подій і віджет календаря (віджет Premium)
+• Нове: звуки та вібрація дотиків (Premium)
+• Теми, «Сьогодні» чи звуки на 5 хвилин
+• Погода від MET Norway, без здогадок
+• Менше анімації під час енергозбереження
+• Виправлено: звук за кермом, мова, довге натискання
+</uk>
+<vi>
+• Mới: màn hình pin yếu, đen và đứng yên
+• Mới: vòng sự kiện và tiện ích lịch (tiện ích Premium)
+• Mới: âm chạm và rung (Premium)
+• Dùng thử giao diện, Hôm nay, âm chạm 5 phút
+• Thời tiết từ MET Norway, không đoán
+• Bớt chuyển động khi tiết kiệm pin
+• Đã sửa: âm thanh khi lái xe, đổi ngôn ngữ, nhấn giữ
+</vi>
+<zh-CN>
+• 新增：低电量主屏幕，黑色静止
+• 新增：日程圆环和日历小组件（小组件需 Premium）
+• 新增：点按音效与振动（Premium）
+• 外观、Today 或音效可试用 5 分钟
+• 天气改由 MET Norway 提供，不再推测
+• 省电模式下减少动画
+• 修复：驾驶模式声音、语言切换、长按
+</zh-CN>
+<zh-TW>
+• 新增：低電量主畫面，黑色靜止
+• 新增：行程圓環和日曆小工具（小工具需 Premium）
+• 新增：點按音效與震動（Premium）
+• 外觀、Today 或音效可試用 5 分鐘
+• 天氣改由 MET Norway 提供，不再推測
+• 省電模式下減少動畫
+• 修正：駕駛模式聲音、語言切換、長按
+</zh-TW>

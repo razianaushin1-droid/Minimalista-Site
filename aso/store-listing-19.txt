@@ -65,12 +65,12 @@ Want the quiet of a dumb phone but still need maps, banking and chat? Essential 
 ━━━━━━━━━━━━━━━━━━━━
 FREE, WITH PREMIUM TO TRY
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista and the Classic home are free. Every new install gets 7 days of Premium: no card, nothing to cancel. Premium adds the other homes, themes, wallpapers, Inbox, mode schedules, focus tools, app limits, Calm digest and Driving. Choose a yearly plan or a one-time lifetime purchase.
+Minimalista and the Classic home are free. Every new install gets 3 days of Premium: no card, nothing to cancel. Premium adds the other homes, themes, wallpapers, Inbox, mode schedules, focus tools, app limits, Calm digest and Driving. Choose a yearly plan or a one-time lifetime purchase.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVATE BY DESIGN
 ━━━━━━━━━━━━━━━━━━━━
-No accounts, no ads, no servers of our own. Your chats, notes, contacts and screen time never leave your phone. Weather comes from Open-Meteo. Anonymous crash reports and usage counts help us improve, and you can turn the usage counts off. Every permission is optional and tied to one feature. Switch back to your old launcher anytime.
+No accounts, no ads, no servers of our own. Your chats, notes, contacts and screen time never leave your phone. Weather comes from MET Norway. Anonymous crash reports and usage counts help us improve, and you can turn the usage counts off. Every permission is optional and tied to one feature. Switch back to your old launcher anytime.
 
 Download Minimalista, the minimalist launcher for less screen time and more digital detox, starting with your home screen.
 
@@ -141,12 +141,12 @@ Minimalista لانشر بسيط يساعدك على تقليل وقت الشاش
 ━━━━━━━━━━━━━━━━━━━━
 مجاني، مع Premium للتجربة
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista وشاشة Classic مجانيان. كل تثبيت جديد يحصل على 7 أيام من Premium: بلا بطاقة ولا شيء لإلغائه. يضيف Premium باقي الشاشات والسمات والخلفيات وصندوق الرسائل وجداول الأوضاع وأدوات التركيز وحدود التطبيقات والملخص الهادئ والقيادة. اختر خطة سنوية أو شراءً لمرة واحدة مدى الحياة.
+Minimalista وشاشة Classic مجانيان. كل تثبيت جديد يحصل على 3 أيام من Premium: بلا بطاقة ولا شيء لإلغائه. يضيف Premium باقي الشاشات والسمات والخلفيات وصندوق الرسائل وجداول الأوضاع وأدوات التركيز وحدود التطبيقات والملخص الهادئ والقيادة. اختر خطة سنوية أو شراءً لمرة واحدة مدى الحياة.
 
 ━━━━━━━━━━━━━━━━━━━━
 خاص بطبيعته
 ━━━━━━━━━━━━━━━━━━━━
-بلا حسابات ولا إعلانات ولا خوادم خاصة بنا. محادثاتك وملاحظاتك وجهات اتصالك ووقت شاشتك لا تغادر هاتفك أبدًا. الطقس من Open-Meteo. تقارير أعطال مجهولة وإحصاءات استخدام تساعدنا على التحسين، ويمكنك إيقاف إحصاءات الاستخدام. كل إذن اختياري ومرتبط بميزة واحدة. عُد إلى لانشرك القديم متى شئت.
+بلا حسابات ولا إعلانات ولا خوادم خاصة بنا. محادثاتك وملاحظاتك وجهات اتصالك ووقت شاشتك لا تغادر هاتفك أبدًا. الطقس من MET Norway. تقارير أعطال مجهولة وإحصاءات استخدام تساعدنا على التحسين، ويمكنك إيقاف إحصاءات الاستخدام. كل إذن اختياري ومرتبط بميزة واحدة. عُد إلى لانشرك القديم متى شئت.
 
 نزّل Minimalista، اللانشر البسيط لوقت شاشة أقل وديتوكس رقمي أكثر، بدءًا من شاشتك الرئيسية.
 
@@ -217,12 +217,12 @@ Du willst die Ruhe eines Dumbphones, brauchst aber Karten, Banking und Chats? De
 ━━━━━━━━━━━━━━━━━━━━
 KOSTENLOS, MIT PREMIUM ZUM TESTEN
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista und der Classic-Startbildschirm sind kostenlos. Jede neue Installation erhält 7 Tage Premium: keine Karte, nichts zu kündigen. Premium bringt die anderen Startbildschirme, Themes, Hintergründe, Inbox, Zeitpläne für Modi, Fokus-Tools, App-Limits, ruhige Zusammenfassung und Fahren. Wähle ein Jahresabo oder einen einmaligen Lifetime-Kauf.
+Minimalista und der Classic-Startbildschirm sind kostenlos. Jede neue Installation erhält 3 Tage Premium: keine Karte, nichts zu kündigen. Premium bringt die anderen Startbildschirme, Themes, Hintergründe, Inbox, Zeitpläne für Modi, Fokus-Tools, App-Limits, ruhige Zusammenfassung und Fahren. Wähle ein Jahresabo oder einen einmaligen Lifetime-Kauf.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVAT VON GRUND AUF
 ━━━━━━━━━━━━━━━━━━━━
-Keine Konten, keine Werbung, keine eigenen Server. Deine Chats, Notizen, Kontakte und Bildschirmzeit verlassen nie dein Handy. Das Wetter kommt von Open-Meteo. Anonyme Absturzberichte und Nutzungszahlen helfen uns, besser zu werden, und die Nutzungszahlen kannst du ausschalten. Jede Berechtigung ist optional und gehört zu einer Funktion. Wechsle jederzeit zurück zu deinem alten Launcher.
+Keine Konten, keine Werbung, keine eigenen Server. Deine Chats, Notizen, Kontakte und Bildschirmzeit verlassen nie dein Handy. Das Wetter kommt von MET Norway. Anonyme Absturzberichte und Nutzungszahlen helfen uns, besser zu werden, und die Nutzungszahlen kannst du ausschalten. Jede Berechtigung ist optional und gehört zu einer Funktion. Wechsle jederzeit zurück zu deinem alten Launcher.
 
 Lade Minimalista herunter, den minimalistischen Launcher für weniger Bildschirmzeit und mehr Digital Detox, angefangen bei deinem Startbildschirm.
 
@@ -293,12 +293,12 @@ UN LAUNCHER MINIMALISTA SIN DISTRACCIONES QUE LO HACE TODO
 ━━━━━━━━━━━━━━━━━━━━
 GRATIS, CON PREMIUM PARA PROBAR
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista y el inicio Classic son gratis. Cada instalación nueva tiene 7 días de Premium: sin tarjeta, nada que cancelar. Premium añade los demás inicios, temas, fondos, Bandeja, horarios de modos, herramientas de foco, límites de apps, Resumen tranquilo y Conducción. Elige un plan anual o una compra única de por vida.
+Minimalista y el inicio Classic son gratis. Cada instalación nueva tiene 3 días de Premium: sin tarjeta, nada que cancelar. Premium añade los demás inicios, temas, fondos, Bandeja, horarios de modos, herramientas de foco, límites de apps, Resumen tranquilo y Conducción. Elige un plan anual o una compra única de por vida.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVADO POR DISEÑO
 ━━━━━━━━━━━━━━━━━━━━
-Sin cuentas, sin anuncios, sin servidores propios. Tus chats, notas, contactos y tiempo de pantalla nunca salen de tu teléfono. El tiempo viene de Open-Meteo. Informes de fallos anónimos y recuentos de uso nos ayudan a mejorar, y puedes desactivar los recuentos de uso. Cada permiso es opcional y va ligado a una función. Vuelve a tu launcher anterior cuando quieras.
+Sin cuentas, sin anuncios, sin servidores propios. Tus chats, notas, contactos y tiempo de pantalla nunca salen de tu teléfono. El tiempo viene de MET Norway. Informes de fallos anónimos y recuentos de uso nos ayudan a mejorar, y puedes desactivar los recuentos de uso. Cada permiso es opcional y va ligado a una función. Vuelve a tu launcher anterior cuando quieras.
 
 Descarga Minimalista, el launcher minimalista para menos tiempo de pantalla y más desintoxicación digital, empezando por tu pantalla de inicio.
 
@@ -369,12 +369,12 @@ Envie du calme d'un dumbphone mais besoin des cartes, de la banque et des messag
 ━━━━━━━━━━━━━━━━━━━━
 GRATUIT, AVEC PREMIUM À ESSAYER
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista et l'accueil Classic sont gratuits. Chaque nouvelle installation reçoit 7 jours de Premium : sans carte, rien à résilier. Premium ajoute les autres accueils, thèmes, fonds d'écran, la Boîte de réception, les programmes des modes, les outils de focus, les limites d'apps, le Résumé calme et la Conduite. Choisissez un abonnement annuel ou un achat unique à vie.
+Minimalista et l'accueil Classic sont gratuits. Chaque nouvelle installation reçoit 3 jours de Premium : sans carte, rien à résilier. Premium ajoute les autres accueils, thèmes, fonds d'écran, la Boîte de réception, les programmes des modes, les outils de focus, les limites d'apps, le Résumé calme et la Conduite. Choisissez un abonnement annuel ou un achat unique à vie.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVÉ PAR CONCEPTION
 ━━━━━━━━━━━━━━━━━━━━
-Pas de compte, pas de pub, pas de serveurs à nous. Vos conversations, notes, contacts et temps d'écran ne quittent jamais votre téléphone. La météo vient d'Open-Meteo. Des rapports de plantage anonymes et des statistiques d'utilisation nous aident à progresser, et vous pouvez désactiver les statistiques. Chaque autorisation est facultative et liée à une seule fonction. Revenez à votre ancien launcher quand vous voulez.
+Pas de compte, pas de pub, pas de serveurs à nous. Vos conversations, notes, contacts et temps d'écran ne quittent jamais votre téléphone. La météo vient de MET Norway. Des rapports de plantage anonymes et des statistiques d'utilisation nous aident à progresser, et vous pouvez désactiver les statistiques. Chaque autorisation est facultative et liée à une seule fonction. Revenez à votre ancien launcher quand vous voulez.
 
 Téléchargez Minimalista, le launcher minimaliste pour moins de temps d'écran et plus de détox digitale, à commencer par votre écran d'accueil.
 
@@ -445,12 +445,12 @@ Minimalista एक मिनिमलिस्ट लॉन्चर है ज�
 ━━━━━━━━━━━━━━━━━━━━
 मुफ़्त, आज़माने के लिए Premium के साथ
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista और Classic होम मुफ़्त हैं। हर नए इंस्टॉल को 7 दिन का Premium मिलता है: न कार्ड, न कुछ रद्द करना। Premium में बाकी होम, थीम, वॉलपेपर, इनबॉक्स, मोड शेड्यूल, फ़ोकस टूल, ऐप लिमिट, शांत डाइजेस्ट और ड्राइविंग जुड़ते हैं। सालाना प्लान या एक बार की लाइफ़टाइम ख़रीद चुनें।
+Minimalista और Classic होम मुफ़्त हैं। हर नए इंस्टॉल को 3 दिन का Premium मिलता है: न कार्ड, न कुछ रद्द करना। Premium में बाकी होम, थीम, वॉलपेपर, इनबॉक्स, मोड शेड्यूल, फ़ोकस टूल, ऐप लिमिट, शांत डाइजेस्ट और ड्राइविंग जुड़ते हैं। सालाना प्लान या एक बार की लाइफ़टाइम ख़रीद चुनें।
 
 ━━━━━━━━━━━━━━━━━━━━
 डिज़ाइन से ही निजी
 ━━━━━━━━━━━━━━━━━━━━
-न अकाउंट, न विज्ञापन, न हमारे अपने सर्वर। आपकी चैट, नोट्स, संपर्क और स्क्रीन टाइम कभी आपका फ़ोन नहीं छोड़ते। मौसम Open-Meteo से आता है। गुमनाम क्रैश रिपोर्ट और उपयोग गिनती हमें बेहतर बनाने में मदद करती हैं, और उपयोग गिनती आप बंद कर सकते हैं। हर अनुमति वैकल्पिक है और एक फ़ीचर से जुड़ी है। कभी भी अपने पुराने लॉन्चर पर लौटें।
+न अकाउंट, न विज्ञापन, न हमारे अपने सर्वर। आपकी चैट, नोट्स, संपर्क और स्क्रीन टाइम कभी आपका फ़ोन नहीं छोड़ते। मौसम MET Norway से आता है। गुमनाम क्रैश रिपोर्ट और उपयोग गिनती हमें बेहतर बनाने में मदद करती हैं, और उपयोग गिनती आप बंद कर सकते हैं। हर अनुमति वैकल्पिक है और एक फ़ीचर से जुड़ी है। कभी भी अपने पुराने लॉन्चर पर लौटें।
 
 Minimalista डाउनलोड करें, कम स्क्रीन टाइम और ज़्यादा डिजिटल डिटॉक्स वाला मिनिमलिस्ट लॉन्चर, आपकी होम स्क्रीन से शुरू।
 
@@ -521,12 +521,12 @@ Ingin ketenangan dumb phone tapi tetap butuh peta, bank, dan chat? Mode Essentia
 ━━━━━━━━━━━━━━━━━━━━
 GRATIS, DENGAN PREMIUM UNTUK DICOBA
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista dan beranda Classic gratis. Setiap instalasi baru mendapat 7 hari Premium: tanpa kartu, tidak ada yang perlu dibatalkan. Premium menambahkan beranda lain, tema, wallpaper, Kotak masuk, jadwal mode, alat fokus, batas aplikasi, Ringkasan tenang, dan Berkendara. Pilih paket tahunan atau pembelian seumur hidup sekali bayar.
+Minimalista dan beranda Classic gratis. Setiap instalasi baru mendapat 3 hari Premium: tanpa kartu, tidak ada yang perlu dibatalkan. Premium menambahkan beranda lain, tema, wallpaper, Kotak masuk, jadwal mode, alat fokus, batas aplikasi, Ringkasan tenang, dan Berkendara. Pilih paket tahunan atau pembelian seumur hidup sekali bayar.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVAT SEJAK AWAL
 ━━━━━━━━━━━━━━━━━━━━
-Tanpa akun, tanpa iklan, tanpa server milik kami. Obrolan, catatan, kontak, dan screen time-mu tidak pernah meninggalkan ponsel. Cuaca dari Open-Meteo. Laporan crash anonim dan hitungan penggunaan membantu kami berkembang, dan kamu bisa mematikan hitungan penggunaan. Setiap izin opsional dan terkait satu fitur. Kembali ke launcher lamamu kapan saja.
+Tanpa akun, tanpa iklan, tanpa server milik kami. Obrolan, catatan, kontak, dan screen time-mu tidak pernah meninggalkan ponsel. Cuaca dari MET Norway. Laporan crash anonim dan hitungan penggunaan membantu kami berkembang, dan kamu bisa mematikan hitungan penggunaan. Setiap izin opsional dan terkait satu fitur. Kembali ke launcher lamamu kapan saja.
 
 Unduh Minimalista, launcher minimalis untuk screen time lebih sedikit dan digital detox lebih banyak, dimulai dari layar utamamu.
 
@@ -597,12 +597,12 @@ Vuoi la calma di un dumb phone ma ti servono mappe, banca e chat? La modalità E
 ━━━━━━━━━━━━━━━━━━━━
 GRATIS, CON PREMIUM DA PROVARE
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista e la home Classic sono gratis. Ogni nuova installazione ha 7 giorni di Premium: nessuna carta, niente da annullare. Premium aggiunge le altre home, temi, sfondi, Inbox, programmazione delle modalità, strumenti focus, limiti per le app, Riepilogo calmo e Guida. Scegli un piano annuale o un acquisto unico a vita.
+Minimalista e la home Classic sono gratis. Ogni nuova installazione ha 3 giorni di Premium: nessuna carta, niente da annullare. Premium aggiunge le altre home, temi, sfondi, Inbox, programmazione delle modalità, strumenti focus, limiti per le app, Riepilogo calmo e Guida. Scegli un piano annuale o un acquisto unico a vita.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVATO PER SCELTA
 ━━━━━━━━━━━━━━━━━━━━
-Niente account, niente pubblicità, nessun server nostro. Chat, note, contatti e tempo di utilizzo non lasciano mai il tuo telefono. Il meteo arriva da Open-Meteo. Report anonimi sui crash e conteggi di utilizzo ci aiutano a migliorare, e puoi disattivare i conteggi di utilizzo. Ogni permesso è facoltativo e legato a una sola funzione. Torna al tuo vecchio launcher quando vuoi.
+Niente account, niente pubblicità, nessun server nostro. Chat, note, contatti e tempo di utilizzo non lasciano mai il tuo telefono. Il meteo arriva da MET Norway. Report anonimi sui crash e conteggi di utilizzo ci aiutano a migliorare, e puoi disattivare i conteggi di utilizzo. Ogni permesso è facoltativo e legato a una sola funzione. Torna al tuo vecchio launcher quando vuoi.
 
 Scarica Minimalista, il launcher minimalista per meno tempo davanti allo schermo e più digital detox, a partire dalla tua home.
 
@@ -673,12 +673,12 @@ Minimalistaは、美しいホーム画面はそのままに、スクリーンタ
 ━━━━━━━━━━━━━━━━━━━━
 無料。Premiumもお試しできます
 ━━━━━━━━━━━━━━━━━━━━
-MinimalistaとClassicホームは無料です。新しくインストールすると7日間Premiumを利用できます。カード不要、解約の手続きもありません。Premiumでは、ほかのホーム、テーマ、壁紙、受信トレイ、モードのスケジュール、集中ツール、アプリ制限、静かなダイジェスト、運転が使えます。年間プランか、1回限りの買い切りを選べます。
+MinimalistaとClassicホームは無料です。新しくインストールすると3日間Premiumを利用できます。カード不要、解約の手続きもありません。Premiumでは、ほかのホーム、テーマ、壁紙、受信トレイ、モードのスケジュール、集中ツール、アプリ制限、静かなダイジェスト、運転が使えます。年間プランか、1回限りの買い切りを選べます。
 
 ━━━━━━━━━━━━━━━━━━━━
 プライバシーを第一に
 ━━━━━━━━━━━━━━━━━━━━
-アカウントなし、広告なし、自社サーバーなし。チャット、メモ、連絡先、スクリーンタイムがスマホの外に出ることはありません。天気はOpen-Meteoから取得します。匿名のクラッシュレポートと利用回数は改善に役立てており、利用回数はオフにできます。すべての権限は任意で、1つの機能にだけ使われます。いつでも元のランチャーに戻せます。
+アカウントなし、広告なし、自社サーバーなし。チャット、メモ、連絡先、スクリーンタイムがスマホの外に出ることはありません。天気はMET Norwayから取得します。匿名のクラッシュレポートと利用回数は改善に役立てており、利用回数はオフにできます。すべての権限は任意で、1つの機能にだけ使われます。いつでも元のランチャーに戻せます。
 
 Minimalistaをダウンロードして、ホーム画面からスクリーンタイムを減らし、デジタルデトックスを始めましょう。
 
@@ -749,12 +749,12 @@ Minimalista는 아름다운 홈 화면은 그대로 두고 스크린 타임을 �
 ━━━━━━━━━━━━━━━━━━━━
 무료, Premium은 체험 가능
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista와 Classic 홈은 무료입니다. 새로 설치하면 Premium 7일이 제공됩니다: 카드 불필요, 해지할 것도 없음. Premium에는 다른 홈, 테마, 배경화면, 받은편지함, 모드 일정, 집중 도구, 앱 사용 제한, 차분한 요약, 운전이 포함됩니다. 연간 플랜 또는 평생 1회 구매 중에서 선택하세요.
+Minimalista와 Classic 홈은 무료입니다. 새로 설치하면 Premium 3일이 제공됩니다: 카드 불필요, 해지할 것도 없음. Premium에는 다른 홈, 테마, 배경화면, 받은편지함, 모드 일정, 집중 도구, 앱 사용 제한, 차분한 요약, 운전이 포함됩니다. 연간 플랜 또는 평생 1회 구매 중에서 선택하세요.
 
 ━━━━━━━━━━━━━━━━━━━━
 처음부터 프라이빗하게
 ━━━━━━━━━━━━━━━━━━━━
-계정 없음, 광고 없음, 자체 서버 없음. 채팅, 메모, 연락처, 스크린 타임은 절대 휴대폰을 떠나지 않습니다. 날씨는 Open-Meteo에서 가져옵니다. 익명 오류 보고와 사용 횟수는 개선에 쓰이며, 사용 횟수는 끌 수 있습니다. 모든 권한은 선택 사항이며 기능 하나에만 연결됩니다. 언제든 이전 런처로 돌아갈 수 있습니다.
+계정 없음, 광고 없음, 자체 서버 없음. 채팅, 메모, 연락처, 스크린 타임은 절대 휴대폰을 떠나지 않습니다. 날씨는 MET Norway에서 가져옵니다. 익명 오류 보고와 사용 횟수는 개선에 쓰이며, 사용 횟수는 끌 수 있습니다. 모든 권한은 선택 사항이며 기능 하나에만 연결됩니다. 언제든 이전 런처로 돌아갈 수 있습니다.
 
 Minimalista를 다운로드하고, 홈 화면부터 스크린 타임은 줄이고 디지털 디톡스는 늘려 보세요.
 
@@ -825,12 +825,12 @@ Wil je de rust van een dumbphone maar heb je kaarten, bankieren en chat nodig? E
 ━━━━━━━━━━━━━━━━━━━━
 GRATIS, MET PREMIUM OM TE PROBEREN
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista en het Classic-startscherm zijn gratis. Elke nieuwe installatie krijgt 7 dagen Premium: geen kaart, niets op te zeggen. Premium voegt de andere startschermen, thema's, achtergronden, Inbox, schema's voor modi, focustools, app-limieten, Rustig overzicht en Rijden toe. Kies een jaarabonnement of een eenmalige aankoop voor altijd.
+Minimalista en het Classic-startscherm zijn gratis. Elke nieuwe installatie krijgt 3 dagen Premium: geen kaart, niets op te zeggen. Premium voegt de andere startschermen, thema's, achtergronden, Inbox, schema's voor modi, focustools, app-limieten, Rustig overzicht en Rijden toe. Kies een jaarabonnement of een eenmalige aankoop voor altijd.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVÉ VANAF HET BEGIN
 ━━━━━━━━━━━━━━━━━━━━
-Geen accounts, geen advertenties, geen eigen servers. Je chats, notities, contacten en schermtijd verlaten nooit je telefoon. Het weer komt van Open-Meteo. Anonieme crashrapporten en gebruikstellingen helpen ons verbeteren, en je kunt de gebruikstellingen uitzetten. Elke toestemming is optioneel en hoort bij één functie. Ga wanneer je wilt terug naar je oude launcher.
+Geen accounts, geen advertenties, geen eigen servers. Je chats, notities, contacten en schermtijd verlaten nooit je telefoon. Het weer komt van MET Norway. Anonieme crashrapporten en gebruikstellingen helpen ons verbeteren, en je kunt de gebruikstellingen uitzetten. Elke toestemming is optioneel en hoort bij één functie. Ga wanneer je wilt terug naar je oude launcher.
 
 Download Minimalista, de minimalistische launcher voor minder schermtijd en meer digital detox, te beginnen bij je startscherm.
 
@@ -901,12 +901,12 @@ Chcesz spokoju dumbphone'a, ale potrzebujesz map, banku i czatu? Tryb Essential 
 ━━━━━━━━━━━━━━━━━━━━
 ZA DARMO, Z PREMIUM DO WYPRÓBOWANIA
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista i ekran Classic są darmowe. Każda nowa instalacja dostaje 7 dni Premium: bez karty, nic do anulowania. Premium dodaje pozostałe ekrany, motywy, tapety, Skrzynkę, harmonogramy trybów, narzędzia skupienia, limity aplikacji, Spokojne podsumowanie i Jazdę. Wybierz plan roczny lub jednorazowy zakup na zawsze.
+Minimalista i ekran Classic są darmowe. Każda nowa instalacja dostaje 3 dni Premium: bez karty, nic do anulowania. Premium dodaje pozostałe ekrany, motywy, tapety, Skrzynkę, harmonogramy trybów, narzędzia skupienia, limity aplikacji, Spokojne podsumowanie i Jazdę. Wybierz plan roczny lub jednorazowy zakup na zawsze.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRYWATNY Z ZAŁOŻENIA
 ━━━━━━━━━━━━━━━━━━━━
-Bez kont, bez reklam, bez własnych serwerów. Twoje czaty, notatki, kontakty i czas przed ekranem nigdy nie opuszczają telefonu. Pogoda pochodzi z Open-Meteo. Anonimowe raporty awarii i liczniki użycia pomagają nam się rozwijać, a liczniki użycia możesz wyłączyć. Każde uprawnienie jest opcjonalne i służy jednej funkcji. Wróć do starego launchera, kiedy chcesz.
+Bez kont, bez reklam, bez własnych serwerów. Twoje czaty, notatki, kontakty i czas przed ekranem nigdy nie opuszczają telefonu. Pogoda pochodzi z MET Norway. Anonimowe raporty awarii i liczniki użycia pomagają nam się rozwijać, a liczniki użycia możesz wyłączyć. Każde uprawnienie jest opcjonalne i służy jednej funkcji. Wróć do starego launchera, kiedy chcesz.
 
 Pobierz Minimalista, minimalistyczny launcher na mniej czasu przed ekranem i więcej cyfrowego detoksu, zaczynając od ekranu głównego.
 
@@ -977,12 +977,12 @@ Quer a calma de um dumb phone, mas precisa de mapas, banco e chat? O modo Essent
 ━━━━━━━━━━━━━━━━━━━━
 GRÁTIS, COM PREMIUM PARA TESTAR
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista e a tela Classic são grátis. Toda nova instalação ganha 7 dias de Premium: sem cartão, nada para cancelar. O Premium adiciona as outras telas, temas, papéis de parede, Caixa de entrada, horários dos modos, ferramentas de foco, limites de apps, Resumo tranquilo e Direção. Escolha um plano anual ou uma compra única vitalícia.
+Minimalista e a tela Classic são grátis. Toda nova instalação ganha 3 dias de Premium: sem cartão, nada para cancelar. O Premium adiciona as outras telas, temas, papéis de parede, Caixa de entrada, horários dos modos, ferramentas de foco, limites de apps, Resumo tranquilo e Direção. Escolha um plano anual ou uma compra única vitalícia.
 
 ━━━━━━━━━━━━━━━━━━━━
 PRIVADO POR PADRÃO
 ━━━━━━━━━━━━━━━━━━━━
-Sem contas, sem anúncios, sem servidores próprios. Suas conversas, notas, contatos e tempo de tela nunca saem do seu celular. O clima vem do Open-Meteo. Relatórios de falhas anônimos e contagens de uso nos ajudam a melhorar, e você pode desativar as contagens de uso. Cada permissão é opcional e ligada a um recurso. Volte para o seu launcher antigo quando quiser.
+Sem contas, sem anúncios, sem servidores próprios. Suas conversas, notas, contatos e tempo de tela nunca saem do seu celular. O clima vem do MET Norway. Relatórios de falhas anônimos e contagens de uso nos ajudam a melhorar, e você pode desativar as contagens de uso. Cada permissão é opcional e ligada a um recurso. Volte para o seu launcher antigo quando quiser.
 
 Baixe o Minimalista, o launcher minimalista para menos tempo de tela e mais detox digital, começando pela sua tela inicial.
 
@@ -1053,12 +1053,12 @@ Minimalista — минималистичный лаунчер, который п
 ━━━━━━━━━━━━━━━━━━━━
 БЕСПЛАТНО, PREMIUM МОЖНО ПОПРОБОВАТЬ
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista и экран Classic бесплатны. Каждая новая установка получает 7 дней Premium: без карты, отменять ничего не нужно. Premium добавляет остальные экраны, темы, обои, Входящие, расписания режимов, инструменты фокуса, лимиты приложений, Спокойную сводку и Вождение. Выберите годовой план или разовую покупку навсегда.
+Minimalista и экран Classic бесплатны. Каждая новая установка получает 3 дня Premium: без карты, отменять ничего не нужно. Premium добавляет остальные экраны, темы, обои, Входящие, расписания режимов, инструменты фокуса, лимиты приложений, Спокойную сводку и Вождение. Выберите годовой план или разовую покупку навсегда.
 
 ━━━━━━━━━━━━━━━━━━━━
 ПРИВАТНОСТЬ В ОСНОВЕ
 ━━━━━━━━━━━━━━━━━━━━
-Без аккаунтов, без рекламы, без собственных серверов. Ваши чаты, заметки, контакты и экранное время никогда не покидают телефон. Погода — от Open-Meteo. Анонимные отчёты о сбоях и счётчики использования помогают нам улучшать приложение, а счётчики использования можно отключить. Каждое разрешение необязательно и нужно только для одной функции. Вернуться к старому лаунчеру можно в любой момент.
+Без аккаунтов, без рекламы, без собственных серверов. Ваши чаты, заметки, контакты и экранное время никогда не покидают телефон. Погода — от MET Norway. Анонимные отчёты о сбоях и счётчики использования помогают нам улучшать приложение, а счётчики использования можно отключить. Каждое разрешение необязательно и нужно только для одной функции. Вернуться к старому лаунчеру можно в любой момент.
 
 Скачайте Minimalista — минималистичный лаунчер для меньшего экранного времени и цифрового детокса, начиная с главного экрана.
 
@@ -1129,12 +1129,12 @@ Tuşlu bir telefonun (dumb phone) sakinliğini istiyor ama harita, banka ve sohb
 ━━━━━━━━━━━━━━━━━━━━
 ÜCRETSİZ, DENEMEK İÇİN PREMIUM
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista ve Classic ana ekranı ücretsizdir. Her yeni kurulum 7 gün Premium alır: kart yok, iptal edecek bir şey yok. Premium diğer ana ekranları, temaları, duvar kâğıtlarını, Gelen kutusunu, mod zamanlamalarını, odak araçlarını, uygulama limitlerini, Sakin özeti ve Sürüşü ekler. Yıllık plan ya da tek seferlik ömür boyu satın alma seç.
+Minimalista ve Classic ana ekranı ücretsizdir. Her yeni kurulum 3 gün Premium alır: kart yok, iptal edecek bir şey yok. Premium diğer ana ekranları, temaları, duvar kâğıtlarını, Gelen kutusunu, mod zamanlamalarını, odak araçlarını, uygulama limitlerini, Sakin özeti ve Sürüşü ekler. Yıllık plan ya da tek seferlik ömür boyu satın alma seç.
 
 ━━━━━━━━━━━━━━━━━━━━
 TASARIMDAN GELEN GİZLİLİK
 ━━━━━━━━━━━━━━━━━━━━
-Hesap yok, reklam yok, kendi sunucumuz yok. Sohbetlerin, notların, kişilerin ve ekran süren asla telefonundan çıkmaz. Hava durumu Open-Meteo'dan gelir. Anonim çökme raporları ve kullanım sayıları gelişmemize yardım eder, kullanım sayılarını kapatabilirsin. Her izin isteğe bağlıdır ve tek bir özelliğe bağlıdır. İstediğin zaman eski launcher'ına dön.
+Hesap yok, reklam yok, kendi sunucumuz yok. Sohbetlerin, notların, kişilerin ve ekran süren asla telefonundan çıkmaz. Hava durumu MET Norway'dan gelir. Anonim çökme raporları ve kullanım sayıları gelişmemize yardım eder, kullanım sayılarını kapatabilirsin. Her izin isteğe bağlıdır ve tek bir özelliğe bağlıdır. İstediğin zaman eski launcher'ına dön.
 
 Minimalista'yı indir: daha az ekran süresi ve daha çok dijital detoks için minimalist launcher, ana ekranından başlayarak.
 
@@ -1205,12 +1205,12 @@ Minimalista — мінімалістичний лаунчер, який допо
 ━━━━━━━━━━━━━━━━━━━━
 БЕЗКОШТОВНО, PREMIUM МОЖНА СПРОБУВАТИ
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista й екран Classic безкоштовні. Кожне нове встановлення отримує 7 днів Premium: без картки, нічого не треба скасовувати. Premium додає інші екрани, теми, шпалери, Вхідні, розклади режимів, інструменти фокусу, ліміти додатків, Спокійне зведення й Водіння. Оберіть річний план або разову покупку назавжди.
+Minimalista й екран Classic безкоштовні. Кожне нове встановлення отримує 3 дні Premium: без картки, нічого не треба скасовувати. Premium додає інші екрани, теми, шпалери, Вхідні, розклади режимів, інструменти фокусу, ліміти додатків, Спокійне зведення й Водіння. Оберіть річний план або разову покупку назавжди.
 
 ━━━━━━━━━━━━━━━━━━━━
 ПРИВАТНІСТЬ В ОСНОВІ
 ━━━━━━━━━━━━━━━━━━━━
-Без акаунтів, без реклами, без власних серверів. Ваші чати, нотатки, контакти й екранний час ніколи не залишають телефон. Погода — від Open-Meteo. Анонімні звіти про збої та лічильники використання допомагають нам покращувати додаток, а лічильники використання можна вимкнути. Кожен дозвіл необов'язковий і потрібен лише для однієї функції. Повернутися до старого лаунчера можна будь-коли.
+Без акаунтів, без реклами, без власних серверів. Ваші чати, нотатки, контакти й екранний час ніколи не залишають телефон. Погода — від MET Norway. Анонімні звіти про збої та лічильники використання допомагають нам покращувати додаток, а лічильники використання можна вимкнути. Кожен дозвіл необов'язковий і потрібен лише для однієї функції. Повернутися до старого лаунчера можна будь-коли.
 
 Завантажте Minimalista — мінімалістичний лаунчер для меншого екранного часу й цифрового детоксу, починаючи з головного екрана.
 
@@ -1281,12 +1281,12 @@ Muốn sự yên tĩnh của một chiếc điện thoại "cục gạch" (dumb 
 ━━━━━━━━━━━━━━━━━━━━
 MIỄN PHÍ, CÓ PREMIUM ĐỂ DÙNG THỬ
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista và màn hình Classic miễn phí. Mỗi lượt cài đặt mới được 7 ngày Premium: không cần thẻ, không có gì phải hủy. Premium thêm các màn hình chính khác, chủ đề, hình nền, Hộp thư, lịch chế độ, công cụ tập trung, giới hạn ứng dụng, Tóm tắt yên tĩnh và Lái xe. Chọn gói hằng năm hoặc mua một lần dùng trọn đời.
+Minimalista và màn hình Classic miễn phí. Mỗi lượt cài đặt mới được 3 ngày Premium: không cần thẻ, không có gì phải hủy. Premium thêm các màn hình chính khác, chủ đề, hình nền, Hộp thư, lịch chế độ, công cụ tập trung, giới hạn ứng dụng, Tóm tắt yên tĩnh và Lái xe. Chọn gói hằng năm hoặc mua một lần dùng trọn đời.
 
 ━━━━━━━━━━━━━━━━━━━━
 RIÊNG TƯ NGAY TỪ THIẾT KẾ
 ━━━━━━━━━━━━━━━━━━━━
-Không tài khoản, không quảng cáo, không máy chủ riêng của chúng tôi. Tin nhắn, ghi chú, danh bạ và thời gian dùng màn hình không bao giờ rời khỏi điện thoại. Thời tiết lấy từ Open-Meteo. Báo cáo sự cố ẩn danh và số liệu sử dụng giúp chúng tôi cải thiện, và bạn có thể tắt số liệu sử dụng. Mọi quyền đều không bắt buộc và chỉ gắn với một tính năng. Quay lại launcher cũ bất cứ lúc nào.
+Không tài khoản, không quảng cáo, không máy chủ riêng của chúng tôi. Tin nhắn, ghi chú, danh bạ và thời gian dùng màn hình không bao giờ rời khỏi điện thoại. Thời tiết lấy từ MET Norway. Báo cáo sự cố ẩn danh và số liệu sử dụng giúp chúng tôi cải thiện, và bạn có thể tắt số liệu sử dụng. Mọi quyền đều không bắt buộc và chỉ gắn với một tính năng. Quay lại launcher cũ bất cứ lúc nào.
 
 Tải Minimalista, launcher tối giản để giảm thời gian dùng màn hình và cai nghiện kỹ thuật số, bắt đầu từ màn hình chính.
 
@@ -1357,12 +1357,12 @@ Minimalista 是一款极简桌面启动器，帮你减少屏幕使用时间、�
 ━━━━━━━━━━━━━━━━━━━━
 免费使用，Premium 可试用
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista 和 Classic 主屏免费。每次新安装都可获得 7 天 Premium：无需绑卡，也无需取消。Premium 包括其他主屏、主题、壁纸、收件箱、模式定时、专注工具、应用限时、安静摘要和驾驶。可选择年度方案或一次性终身购买。
+Minimalista 和 Classic 主屏免费。每次新安装都可获得 3 天 Premium：无需绑卡，也无需取消。Premium 包括其他主屏、主题、壁纸、收件箱、模式定时、专注工具、应用限时、安静摘要和驾驶。可选择年度方案或一次性终身购买。
 
 ━━━━━━━━━━━━━━━━━━━━
 从设计上保护隐私
 ━━━━━━━━━━━━━━━━━━━━
-无需账号，没有广告，我们没有自己的服务器。你的聊天、笔记、联系人和屏幕使用时间从不离开手机。天气数据来自 Open-Meteo。匿名崩溃报告和使用计数帮助我们改进，使用计数可以关闭。每项权限都是可选的，只用于一个功能。随时可以切回原来的启动器。
+无需账号，没有广告，我们没有自己的服务器。你的聊天、笔记、联系人和屏幕使用时间从不离开手机。天气数据来自 MET Norway。匿名崩溃报告和使用计数帮助我们改进，使用计数可以关闭。每项权限都是可选的，只用于一个功能。随时可以切回原来的启动器。
 
 下载 Minimalista，从主屏开始，减少屏幕时间，开启数字排毒。
 
@@ -1433,12 +1433,12 @@ Minimalista 是一款極簡桌面啟動器，幫你減少螢幕使用時間、�
 ━━━━━━━━━━━━━━━━━━━━
 免費使用，Premium 可試用
 ━━━━━━━━━━━━━━━━━━━━
-Minimalista 和 Classic 主畫面免費。每次新安裝都可獲得 7 天 Premium：不需綁卡，也不需取消。Premium 包括其他主畫面、主題、桌布、收件匣、模式排程、專注工具、應用程式限時、安靜摘要和駕駛。可選擇年度方案或一次性終身購買。
+Minimalista 和 Classic 主畫面免費。每次新安裝都可獲得 3 天 Premium：不需綁卡，也不需取消。Premium 包括其他主畫面、主題、桌布、收件匣、模式排程、專注工具、應用程式限時、安靜摘要和駕駛。可選擇年度方案或一次性終身購買。
 
 ━━━━━━━━━━━━━━━━━━━━
 從設計上保護隱私
 ━━━━━━━━━━━━━━━━━━━━
-不需帳號，沒有廣告，我們沒有自己的伺服器。你的聊天、筆記、聯絡人和螢幕使用時間從不離開手機。天氣資料來自 Open-Meteo。匿名當機報告和使用次數幫助我們改進，使用次數可以關閉。每項權限都是選用的，只用於一個功能。隨時可以切回原本的啟動器。
+不需帳號，沒有廣告，我們沒有自己的伺服器。你的聊天、筆記、聯絡人和螢幕使用時間從不離開手機。天氣資料來自 MET Norway。匿名當機報告和使用次數幫助我們改進，使用次數可以關閉。每項權限都是選用的，只用於一個功能。隨時可以切回原本的啟動器。
 
 下載 Minimalista，從主畫面開始，減少螢幕時間，開啟數位排毒。
 

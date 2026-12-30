@@ -152,7 +152,7 @@
       <p class="sub">Minimalista is a minimalist Android home-screen launcher, built to be private by default — no accounts, no ads, no advertising trackers, and no servers of our own. Almost everything happens on your device; the exceptions are weather requests, anonymous crash reports, and anonymous usage statistics you can turn off.</p>
       <div class="meta">
         <span>Effective&nbsp;<b>5 September 2026</b></span>
-        <span>Last updated&nbsp;<b>20 December 2026</b></span>
+        <span>Last updated&nbsp;<b>29 December 2026</b></span>
         <span>App&nbsp;<b>com.minimalista.launcher</b></span>
       </div>
     </div>
@@ -197,7 +197,7 @@
     </section>
 
     <div class="card accent" style="margin-top:6px">
-      <p style="margin:0"><strong>The short version.</strong> Three things leave your phone, all over encrypted (HTTPS) connections: a <strong>weather request</strong> — your approximate location or a city name you type — sent to Open-Meteo for a forecast; <strong>anonymous crash reports</strong> sent to Firebase Crashlytics (Google) so we can fix bugs; and <strong>anonymous usage statistics</strong> (which features are used) sent to Firebase Analytics (Google), which you can turn off in Settings → Privacy. We run no servers of our own and never sell your data or share the contents of your notes, contacts, or screens.</p>
+      <p style="margin:0"><strong>The short version.</strong> Three things leave your phone, all over encrypted (HTTPS) connections: a <strong>weather request</strong> — your approximate location or the coordinates of a city you type — sent to MET Norway for a forecast; <strong>anonymous crash reports</strong> sent to Firebase Crashlytics (Google) so we can fix bugs; and <strong>anonymous usage statistics</strong> (which features are used) sent to Firebase Analytics (Google), which you can turn off in Settings → Privacy. We run no servers of our own and never sell your data or share the contents of your notes, contacts, or screens.</p>
       <div class="pill-row">
         <span class="pill">No ads</span>
         <span class="pill">No data selling</span>
@@ -223,24 +223,24 @@
           <div class="perm">
             <span class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
             <div class="body">
-              <div class="top"><span class="name">Approximate location</span><code>ACCESS_COARSE_LOCATION</code><span class="tag sent">Sent to Open-Meteo</span></div>
+              <div class="top"><span class="name">Approximate location</span><code>ACCESS_COARSE_LOCATION</code><span class="tag sent">Sent to MET Norway</span></div>
               <p class="why">Shows the current weather for where you are, under the clock and on the weather card.</p>
-              <p class="where">Coarse coordinates are sent to Open-Meteo to fetch a forecast. Not stored by us; not linked to any identity.</p>
+              <p class="where">Coarse coordinates are sent to MET Norway to fetch a forecast. Not stored by us; not linked to any identity.</p>
             </div>
           </div>
           <div class="perm">
             <span class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></span>
             <div class="body">
-              <div class="top"><span class="name">Weather city names you type</span><span class="tag sent">Sent to Open-Meteo</span></div>
+              <div class="top"><span class="name">Weather city names you type</span><span class="tag sent">Looked up by your phone</span></div>
               <p class="why">Adds a weather card for a specific city.</p>
-              <p class="where">The city name is sent to Open-Meteo’s geocoding API to look up its coordinates.</p>
+              <p class="where">The city name is looked up by your phone’s own location service (on most phones, Google’s); only the resulting coordinates are sent to MET Norway.</p>
             </div>
           </div>
           <div class="perm">
             <span class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20Z"/></svg></span>
             <div class="body">
               <div class="top"><span class="name">Internet</span><code>INTERNET</code><span class="tag sent">Network</span></div>
-              <p class="why">Used to request weather forecasts from Open-Meteo, and to send crash reports and anonymous usage statistics to Firebase (Google). Purchases go through Google Play.</p>
+              <p class="why">Used to request weather forecasts from MET Norway, and to send crash reports and anonymous usage statistics to Firebase (Google). Purchases go through Google Play.</p>
               <p class="where">The app makes no other network calls.</p>
             </div>
           </div>
@@ -280,7 +280,7 @@
             <span class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span>
             <div class="body">
               <div class="top"><span class="name">Notification access</span><code>BIND_NOTIFICATION_LISTENER_SERVICE</code><span class="tag local">Stays on device</span></div>
-              <p class="why">Powers Focus Mode’s notification filter (dismissing alerts from apps that aren’t allow-listed), shows / controls the media card, and — only if you turn on Quiet Digest — holds notifications from the apps you choose until your chosen delivery times. While Driving mode is on and set to hold notifications, it holds them from every app until you park. When a held message offers a reply, you can answer it from the Digest. With Premium, and only after you turn Inbox on from its explanation card, it also powers Inbox, which gathers chat messages from your messenger apps into one list so you can read and reply in one place.</p>
+              <p class="why">Powers Focus Mode’s notification filter (dismissing alerts from apps that aren’t allow-listed), shows / controls the media card, and — only if you turn on Quiet Digest — holds notifications from the apps you choose until your chosen delivery times. While Driving mode is on and set to hold notifications, it holds them from every app until you park. With Premium, Low Battery Home can hold notifications from your distracting apps (never calls or chat messages) until you charge. When a held message offers a reply, you can answer it from the Digest. With Premium, and only after you turn Inbox on from its explanation card, it also powers Inbox, which gathers chat messages from your messenger apps into one list so you can read and reply in one place.</p>
               <p class="where">Notifications are processed on your device only and never transmitted off it. With Quiet Digest on, the title and text of notifications from the apps you chose are kept in Minimalista’s private storage until you view or clear them, or turn Quiet Digest off. Nothing is kept for any other app, and Quiet Digest is off unless you turn it on. While Driving mode holds notifications, they are kept the same way and delivered when the car disconnects. A reply you write is handed straight to the app that sent the message, using Android’s own notification reply action. That app sends it, and Minimalista keeps no copy. Suggested replies come from Android, on your device.</p>
               <p class="where"><strong>Inbox.</strong> Inbox is off until you turn it on. Once on, for chat notifications only (conversation-style notifications from messaging apps), Inbox keeps the chat name, the sender name, the message text and its time in Minimalista’s private storage on your device, plus the replies you send from Inbox. Photos and other attachments are not saved; they show as “Photo”. Messages are deleted automatically after the period you choose in Inbox settings (1 day, 7 days, 30 days, 1 year, or forever; kept until you delete them by default), and you can delete everything at once with Clear Inbox now. Uninstalling the app also deletes them. Inbox messages are never uploaded to any server, and they are excluded from Android backups and phone-to-phone transfers. A reply you write in Inbox is handed to the messaging app through Android’s notification reply action, and that app sends it.</p>
             </div>
@@ -369,7 +369,7 @@
             <span class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg></span>
             <div class="body">
               <div class="top"><span class="name">Billing</span><code>com.android.vending.BILLING</code><span class="tag sent">Google Play</span></div>
-              <p class="why">Offers Minimalista Premium — the yearly subscription and the one-time lifetime purchase. The 7-day free trial starts by itself when you finish setting up the app and needs no payment.</p>
+              <p class="why">Offers Minimalista Premium — the yearly subscription and the one-time lifetime purchase. The 3-day free trial starts by itself when you finish setting up the app and needs no payment.</p>
               <p class="where">Purchases are processed entirely by Google Play Billing. We never see or store your payment details. See “Purchases”.</p>
             </div>
           </div>
@@ -390,6 +390,8 @@
           <li><strong>Focus Score, “Your week” and the learned rhythm.</strong> Built from usage access (see above) and calculated entirely on your phone. The Glow home screen uses the learned rhythm to change its colours through the day. Nothing is sent to us or to anyone else.</li>
           <li><strong>Next alarm.</strong> The Glow home screen’s evening card shows the time of your next alarm, and the learned rhythm can use it as a hint for your bedtime. Android provides this to any app without a permission. It is read on the phone only.</li>
           <li><strong>Year, day and battery.</strong> The Classic rings, the Daybook lines, the Liquid beads and Essential’s status line show how far through the year and the day you are, and your battery level. Tapping one shows more, such as battery status and temperature. Minimalista reads these from your phone’s clock and Android’s battery status when it shows them. Nothing is stored or sent.</li>
+          <li><strong>Low Battery Home.</strong> When the battery reaches 20%, the app offers a plain black home. It reads the battery level, whether the phone is charging, whether Battery Saver is on and, on Android 12 and newer, Android’s estimate of the time left. All of it is used on your phone only and nothing is sent.</li>
+          <li><strong>Saved forecasts.</strong> The last weather forecast for each place is kept in the app’s temporary cache, so it isn’t requested again before it expires.</li>
           <li><strong>Routines.</strong> A routine runs steps you choose, all on your phone: start a Focus session, silence the phone, hold notifications, resume your music, or open an app.</li>
           <li><strong>Distraction Check.</strong> Before an app you marked as distracting opens, a pause screen appears (on every open, or only when you keep reopening it). The facts it shows come from Android’s usage data on your phone. Nothing is uploaded.</li>
           <li><strong>Scroll Detector.</strong> Optional and off by default. Uses the Accessibility service described above only to notice nonstop scrolling in your distracting apps. It never reads your screen, and nothing leaves your phone.</li>
@@ -405,7 +407,7 @@
       <!-- 3 purchases -->
       <section id="purchases">
         <div class="sec-head"><span class="sec-num">3</span><h2>Purchases (Minimalista Premium)</h2></div>
-        <p>Minimalista is free to use. Premium unlocks the Today page and its widgets, the Daybook, Essential, Glow and Liquid homes, Distraction Check (with Scroll Detector), Daily Time, more daily Unlocks than the free three, and customisation such as themes, fonts, clocks and layout. Wallpapers are free. The 7-day free trial starts automatically when you finish setting up the app: no payment method or Google account details are involved, and its dates are kept only on your device. When the trial ends, the launcher keeps working and your current look stays; only changing Premium features requires a plan.</p>
+        <p>Minimalista is free to use. Premium unlocks the Today page and its widgets, the Daybook, Essential, Glow and Liquid homes, Distraction Check (with Scroll Detector), Daily Time, more daily Unlocks than the free three, and customisation such as themes, fonts, clocks and layout. Wallpapers are free. The 3-day free trial starts automatically when you finish setting up the app: no payment method or Google account details are involved, and its dates are kept only on your device. When the trial ends, the launcher keeps working and your current look stays; only changing Premium features requires a plan.</p>
         <p><strong>Cancelling.</strong> The trial needs nothing cancelled — it simply ends. A yearly subscription can be cancelled anytime in the <strong>Google Play Store → Profile → Payments &amp; subscriptions → Subscriptions → Minimalista → Cancel subscription</strong>; you keep Premium until the end of the period you paid for. Uninstalling the app does not cancel a subscription. The lifetime purchase is a one-time payment with nothing to cancel. Refunds are handled by Google Play under its refund policy.</p>
         <p>Premium is sold through <strong>Google Play Billing</strong>. When you subscribe or buy the lifetime plan, <strong>Google</strong> — not Minimalista — handles the transaction and your payment method. We receive only the entitlement result (whether a plan is active), stored on your device to unlock premium features. Your card, billing address, and Google account details are never shared with us. Google’s handling of your purchase is governed by the <a class="link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
       </section>
@@ -413,8 +415,8 @@
       <!-- 4 third parties -->
       <section id="third">
         <div class="sec-head"><span class="sec-num">4</span><h2>Third-party services</h2></div>
-        <h3>Open-Meteo — weather</h3>
-        <p>Forecasts are provided by <a class="link" href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. When you use weather, your approximate location or a typed city name is sent to Open-Meteo over HTTPS so it can return a forecast. Weather data is used under the <a class="link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> license. See Open-Meteo’s <a class="link" href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">terms &amp; privacy</a>.</p>
+        <h3>MET Norway — weather</h3>
+        <p>Forecasts are provided by <a class="link" href="https://api.met.no/" target="_blank" rel="noopener">MET Norway</a>. When you use weather, your approximate location (or the coordinates of a city you typed), rounded to about 1 km, is sent to MET Norway, the Norwegian Meteorological Institute, over HTTPS so it can return a forecast. City names are looked up by your phone’s own location service. Weather data is used under the <a class="link" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 (CC BY 4.0)</a> license. See MET Norway’s <a class="link" href="https://api.met.no/doc/TermsOfService" target="_blank" rel="noopener">terms &amp; privacy</a>.</p>
         <h3>Google Play</h3>
         <p>App distribution and in-app purchases are handled by Google Play / Google Play Billing. See the <a class="link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
         <h3>Google Play In-App Review — feedback prompt</h3>
@@ -436,7 +438,7 @@
           <div class="ds-row"><span class="k">Data collected by us (on our servers)</span><span class="v no">None</span></div>
           <div class="ds-row"><span class="k">Data shared or sold to data brokers</span><span class="v no">None</span></div>
           <div class="ds-row"><span class="k">Data used for advertising or tracking</span><span class="v no">None</span></div>
-          <div class="ds-row"><span class="k">Location / city sent to Open-Meteo for weather</span><span class="v">Not stored, not linked to you</span></div>
+          <div class="ds-row"><span class="k">Approximate location sent to MET Norway for weather</span><span class="v">Not stored, not linked to you</span></div>
           <div class="ds-row"><span class="k">Crash &amp; diagnostic data sent to Firebase Crashlytics (Google)</span><span class="v">Anonymous, not linked to you</span></div>
           <div class="ds-row"><span class="k">App interactions sent to Firebase Analytics (Google)</span><span class="v">Anonymous, optional — can be turned off</span></div>
           <div class="ds-row"><span class="k">Encryption in transit</span><span class="v">Yes — HTTPS</span></div>
@@ -480,7 +482,7 @@
       <!-- 10 international -->
       <section id="international">
         <div class="sec-head"><span class="sec-num">10</span><h2>International users</h2></div>
-        <p>Minimalista does not transfer your personal data internationally, because it does not collect it on any server of ours. Weather requests you initiate are sent directly from your device to Open-Meteo; crash reports and usage statistics are sent to Firebase (Google); and your purchases are processed by Google. These providers may process data on servers outside your country, governed by their own policies, linked above.</p>
+        <p>Minimalista does not transfer your personal data internationally, because it does not collect it on any server of ours. Weather requests you initiate are sent directly from your device to MET Norway; crash reports and usage statistics are sent to Firebase (Google); and your purchases are processed by Google. These providers may process data on servers outside your country, governed by their own policies, linked above.</p>
       </section>
 
       <!-- 11 changes -->
@@ -505,7 +507,7 @@
     <div class="foot-inner">
       <span>© <span id="yr">2025</span> Minimalista. Private by default.</span>
       <span><a href="terms.html">Terms of service</a></span>
-      <span>Weather by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0) · Built with Jetpack Compose</span>
+      <span>Weather by <a href="https://api.met.no/" target="_blank" rel="noopener">MET Norway</a> (CC BY 4.0) · Built with Jetpack Compose</span>
     </div>
   </footer>
   <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
